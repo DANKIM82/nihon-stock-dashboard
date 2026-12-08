@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08T09:15:11.707840+00:00",
+  "asOf": "2026-12-08T19:44:46.995741+00:00",
   "source": "yfinance",
   "counts": {
     "stocks": 245,
@@ -11,12 +11,13 @@
       "symbol": "N225",
       "nameKo": "닛케이 225",
       "nameEn": "Nikkei 225",
-      "value": 60012.33,
-      "change": 388.97,
-      "changePercent": 0.65,
+      "value": 59623.36,
+      "change": -321.37,
+      "changePercent": -0.54,
       "high52w": 72831.73,
       "low52w": 48643.78,
       "sparkline": [
+        58775.5,
         60459.58,
         61248.59,
         60819.36,
@@ -35,17 +36,16 @@
         60632.73,
         61609.9,
         59944.73,
-        59623.36,
-        60012.33
+        59623.36
       ]
     },
     {
       "symbol": "1306",
       "nameKo": "토픽스 (ETF 1306)",
       "nameEn": "TOPIX (NEXT FUNDS ETF)",
-      "value": 409.6,
-      "change": 0.4,
-      "changePercent": 0.1,
+      "value": null,
+      "change": null,
+      "changePercent": null,
       "high52w": 442.0,
       "low52w": 36.74,
       "sparkline": [
@@ -68,16 +68,16 @@
         418.8,
         411.2,
         409.2,
-        409.6
+        null
       ]
     },
     {
       "symbol": "1591",
       "nameKo": "JPX 니케이 400 (ETF)",
       "nameEn": "JPX-Nikkei 400 (NEXT FUNDS ETF)",
-      "value": 35560.0,
-      "change": -10.0,
-      "changePercent": -0.03,
+      "value": null,
+      "change": null,
+      "changePercent": null,
       "high52w": 38480.0,
       "low52w": 30220.0,
       "sparkline": [
@@ -100,16 +100,16 @@
         36300.0,
         35780.0,
         35570.0,
-        35560.0
+        null
       ]
     },
     {
       "symbol": "2516",
       "nameKo": "도쿄 그로스 (ETF)",
       "nameEn": "Tokyo Growth 250 (NEXT FUNDS ETF)",
-      "value": 544.2,
-      "change": 0.7,
-      "changePercent": 0.13,
+      "value": null,
+      "change": null,
+      "changePercent": null,
       "high52w": 675.0,
       "low52w": 504.7,
       "sparkline": [
@@ -132,7 +132,7 @@
         570.9,
         548.9,
         543.5,
-        544.2
+        null
       ]
     }
   ],
@@ -158,7 +158,7 @@
       "revenueGrowthYoY": 8.6,
       "epsGrowthYoY": -10.1,
       "belowBook": false,
-      "perf1Y": 13.86,
+      "perf1Y": 13.63,
       "sparkline": [
         3414.0,
         3435.0,
@@ -179,9 +179,9 @@
         3447.0,
         3474.0,
         3484.0,
-        3419.0
+        null
       ],
-      "advValueB": 71.048,
+      "advValueB": 71.931,
       "advSharesM": 20.84,
       "sharesOutM": 11736.05,
       "freeFloatPct": 92.5,
@@ -272,7 +272,7 @@
       "revenueGrowthYoY": 10.3,
       "epsGrowthYoY": 27.3,
       "belowBook": false,
-      "perf1Y": -1.47,
+      "perf1Y": -1.6,
       "sparkline": [
         4237.0,
         4200.0,
@@ -293,9 +293,9 @@
         4339.0,
         4247.0,
         4237.0,
-        4186.0
+        null
       ],
-      "advValueB": 77.39,
+      "advValueB": 78.707,
       "advSharesM": 17.858,
       "sharesOutM": 5815.09,
       "freeFloatPct": 100.4,
@@ -372,7 +372,7 @@
       "revenueGrowthYoY": 15.6,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": -32.95,
+      "perf1Y": -33.47,
       "sparkline": [
         3872.0,
         3855.0,
@@ -393,9 +393,9 @@
         3409.0,
         3169.0,
         3127.0,
-        3362.0
+        null
       ],
-      "advValueB": 280.152,
+      "advValueB": 274.926,
       "advSharesM": 85.866,
       "sharesOutM": 5699.31,
       "freeFloatPct": 56.9,
@@ -450,7 +450,7 @@
       "revenueGrowthYoY": 36.8,
       "epsGrowthYoY": 47.9,
       "belowBook": false,
-      "perf1Y": 39.58,
+      "perf1Y": 40.92,
       "sparkline": [
         15040.0,
         15144.0,
@@ -471,9 +471,9 @@
         15955.0,
         15400.0,
         15290.0,
-        15290.0
+        null
       ],
-      "advValueB": 41.366,
+      "advValueB": 41.607,
       "advSharesM": 2.768,
       "sharesOutM": 1212.62,
       "freeFloatPct": 77.2,
@@ -526,7 +526,7 @@
       "change": 26.0,
       "changePercent": 0.8,
       "marketCapB": 36616.49,
-      "per": 13.53,
+      "per": 13.35,
       "pbr": 1.61,
       "dividendYield": 3.19,
       "roe": 9.55,
@@ -536,7 +536,7 @@
       "revenueGrowthYoY": 21.0,
       "epsGrowthYoY": 11.4,
       "belowBook": false,
-      "perf1Y": 29.2,
+      "perf1Y": 29.85,
       "sparkline": [
         3435.0,
         3502.0,
@@ -557,9 +557,9 @@
         3354.0,
         3271.0,
         3228.0,
-        3257.0
+        null
       ],
-      "advValueB": 112.692,
+      "advValueB": 114.101,
       "advSharesM": 34.43,
       "sharesOutM": 11242.4,
       "freeFloatPct": 100.1,
@@ -577,9 +577,9 @@
       "marginRatio": 19.73,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.11,
-      "perZ": -0.23,
+      "perZ": -0.24,
       "roeZ": -0.34,
-      "valZ": -0.06,
+      "valZ": -0.07,
       "catalysts": [
         {
           "date": "2026-12-01",
@@ -605,12 +605,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 37,
+      "activistScore": 38,
       "activistSub": {
         "value": 1,
         "cash": 100,
         "prof": 0,
-        "payout": 14,
+        "payout": 15,
         "float": 100
       },
       "activistCandidate": false
@@ -622,7 +622,7 @@
       "nameJp": "日本電信電話",
       "sector": "Communication",
       "segment": "Prime",
-      "price": 173.39999389648438,
+      "price": 173.4,
       "change": 0.3,
       "changePercent": 0.17,
       "marketCapB": 13973.34,
@@ -636,7 +636,7 @@
       "revenueGrowthYoY": 6.7,
       "epsGrowthYoY": -31.7,
       "belowBook": false,
-      "perf1Y": 12.25,
+      "perf1Y": 12.61,
       "sparkline": [
         164.5,
         162.2,
@@ -657,9 +657,9 @@
         169.6,
         173.5,
         173.2,
-        173.4
+        null
       ],
-      "advValueB": 31.177,
+      "advValueB": 31.055,
       "advSharesM": 184.715,
       "sharesOutM": 80584.41,
       "freeFloatPct": 60.8,
@@ -736,7 +736,7 @@
       "revenueGrowthYoY": 18.3,
       "epsGrowthYoY": 118.7,
       "belowBook": false,
-      "perf1Y": 39.83,
+      "perf1Y": 40.16,
       "sparkline": [
         5311.0,
         5263.0,
@@ -757,9 +757,9 @@
         5422.0,
         5335.0,
         5340.0,
-        5286.0
+        null
       ],
-      "advValueB": 47.768,
+      "advValueB": 48.223,
       "advSharesM": 9.177,
       "sharesOutM": 3663.36,
       "freeFloatPct": 99.9,
@@ -829,7 +829,7 @@
       "revenueGrowthYoY": 48.4,
       "epsGrowthYoY": 73.9,
       "belowBook": false,
-      "perf1Y": 25.68,
+      "perf1Y": 24.07,
       "sparkline": [
         9006.0,
         9272.0,
@@ -850,9 +850,9 @@
         9170.0,
         8536.0,
         8335.0,
-        8783.0
+        null
       ],
-      "advValueB": 190.334,
+      "advValueB": 189.74,
       "advSharesM": 21.903,
       "sharesOutM": 2263.57,
       "freeFloatPct": 99.3,
@@ -870,7 +870,7 @@
       "marginRatio": 9.32,
       "marginAsOf": "2026-12-04",
       "pbrZ": 1.55,
-      "perZ": 2.1,
+      "perZ": 2.11,
       "roeZ": 1.67,
       "valZ": 1.83,
       "catalysts": [
@@ -922,7 +922,7 @@
       "revenueGrowthYoY": 19.7,
       "epsGrowthYoY": 67.8,
       "belowBook": false,
-      "perf1Y": 106.52,
+      "perf1Y": 106.93,
       "sparkline": [
         17960.0,
         17705.0,
@@ -943,9 +943,9 @@
         17280.0,
         16980.0,
         16720.0,
-        17360.0
+        null
       ],
-      "advValueB": 78.339,
+      "advValueB": 78.742,
       "advSharesM": 4.525,
       "sharesOutM": 1387.15,
       "freeFloatPct": 97.9,
@@ -1033,7 +1033,7 @@
       "change": 37.0,
       "changePercent": 1.2,
       "marketCapB": 23527.5,
-      "per": 14.14,
+      "per": 14.34,
       "pbr": 1.49,
       "dividendYield": 3.21,
       "roe": 8.11,
@@ -1043,7 +1043,7 @@
       "revenueGrowthYoY": 0.6,
       "epsGrowthYoY": -8.5,
       "belowBook": false,
-      "perf1Y": 25.26,
+      "perf1Y": 26.79,
       "sparkline": [
         3228.0,
         3292.0,
@@ -1064,9 +1064,9 @@
         3205.0,
         3125.0,
         3074.0,
-        3111.0
+        null
       ],
-      "advValueB": 66.443,
+      "advValueB": 66.538,
       "advSharesM": 21.286,
       "sharesOutM": 7562.68,
       "freeFloatPct": 100.2,
@@ -1084,9 +1084,9 @@
       "marginRatio": 21.34,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.0,
-      "perZ": -0.2,
+      "perZ": -0.18,
       "roeZ": -0.6,
-      "valZ": -0.1,
+      "valZ": -0.09,
       "catalysts": [
         {
           "date": "2026-12-01",
@@ -1103,7 +1103,7 @@
         "value": 2,
         "cash": 100,
         "prof": 0,
-        "payout": 9,
+        "payout": 8,
         "float": 100
       },
       "activistCandidate": false
@@ -1119,7 +1119,7 @@
       "change": 104.0,
       "changePercent": 1.83,
       "marketCapB": 10503.34,
-      "per": 21.31,
+      "per": 22.05,
       "pbr": 2.33,
       "dividendYield": 2.01,
       "roe": 11.75,
@@ -1129,7 +1129,7 @@
       "revenueGrowthYoY": 15.6,
       "epsGrowthYoY": 21.7,
       "belowBook": false,
-      "perf1Y": 18.65,
+      "perf1Y": 19.22,
       "sparkline": [
         5658.0,
         5709.0,
@@ -1150,9 +1150,9 @@
         6186.0,
         5979.0,
         5707.0,
-        5783.0
+        null
       ],
-      "advValueB": 35.009,
+      "advValueB": 34.685,
       "advSharesM": 6.12,
       "sharesOutM": 1816.24,
       "freeFloatPct": 99.9,
@@ -1170,9 +1170,9 @@
       "marginRatio": 13.0,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.99,
-      "perZ": 1.06,
+      "perZ": 1.16,
       "roeZ": -0.1,
-      "valZ": 1.02,
+      "valZ": 1.07,
       "catalysts": [
         {
           "date": "2026-12-02",
@@ -1224,7 +1224,7 @@
         "value": 0,
         "cash": 32,
         "prof": 0,
-        "payout": 14,
+        "payout": 11,
         "float": 100
       },
       "activistCandidate": false
@@ -1240,7 +1240,7 @@
       "change": 216.0,
       "changePercent": 2.79,
       "marketCapB": 19162.17,
-      "per": 13.77,
+      "per": 13.35,
       "pbr": 1.72,
       "dividendYield": 2.52,
       "roe": 13.08,
@@ -1250,7 +1250,7 @@
       "revenueGrowthYoY": 17.8,
       "epsGrowthYoY": 21.7,
       "belowBook": false,
-      "perf1Y": 36.87,
+      "perf1Y": 37.31,
       "sparkline": [
         7907.0,
         8155.0,
@@ -1271,9 +1271,9 @@
         8264.0,
         8000.0,
         7755.0,
-        7951.0
+        null
       ],
-      "advValueB": 74.449,
+      "advValueB": 74.75,
       "advSharesM": 9.455,
       "sharesOutM": 2410.03,
       "freeFloatPct": 100.2,
@@ -1291,7 +1291,7 @@
       "marginRatio": 9.39,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.21,
-      "perZ": -0.22,
+      "perZ": -0.24,
       "roeZ": 0.3,
       "valZ": -0.01,
       "catalysts": [
@@ -1317,7 +1317,7 @@
         "value": 0,
         "cash": 100,
         "prof": 0,
-        "payout": 31,
+        "payout": 33,
         "float": 100
       },
       "activistCandidate": false
@@ -1343,7 +1343,7 @@
       "revenueGrowthYoY": -15.0,
       "epsGrowthYoY": -27.9,
       "belowBook": false,
-      "perf1Y": -31.1,
+      "perf1Y": -28.66,
       "sparkline": [
         8452.0,
         8371.0,
@@ -1364,9 +1364,9 @@
         8544.0,
         8641.0,
         8489.0,
-        8401.0
+        null
       ],
-      "advValueB": 87.727,
+      "advValueB": 88.736,
       "advSharesM": 9.982,
       "sharesOutM": 1152.92,
       "freeFloatPct": 100.0,
@@ -1384,9 +1384,9 @@
       "marginRatio": 9.49,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.09,
-      "perZ": 0.54,
+      "perZ": 0.53,
       "roeZ": -0.08,
-      "valZ": 0.32,
+      "valZ": 0.31,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -1411,7 +1411,7 @@
       "change": -18.0,
       "changePercent": -0.63,
       "marketCapB": 10391.21,
-      "per": 15.2,
+      "per": 15.01,
       "pbr": 2.08,
       "dividendYield": 2.98,
       "roe": 14.51,
@@ -1421,7 +1421,7 @@
       "revenueGrowthYoY": 5.8,
       "epsGrowthYoY": -8.3,
       "belowBook": false,
-      "perf1Y": 6.1,
+      "perf1Y": 5.9,
       "sparkline": [
         2839.0,
         2800.0,
@@ -1442,9 +1442,9 @@
         2818.5,
         2802.0,
         2843.5,
-        2821.0
+        null
       ],
-      "advValueB": 30.037,
+      "advValueB": 30.292,
       "advSharesM": 10.619,
       "sharesOutM": 3683.52,
       "freeFloatPct": 79.3,
@@ -1462,9 +1462,9 @@
       "marginRatio": 1.8,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.55,
-      "perZ": -0.7,
+      "perZ": -0.74,
       "roeZ": -0.19,
-      "valZ": -0.62,
+      "valZ": -0.65,
       "catalysts": [
         {
           "date": "2026-11-06",
@@ -1492,10 +1492,10 @@
       "recentCatalyst": false,
       "activistScore": 15,
       "activistSub": {
-        "value": 12,
+        "value": 13,
         "cash": 0,
         "prof": 0,
-        "payout": 9,
+        "payout": 11,
         "float": 99
       },
       "activistCandidate": false
@@ -1521,7 +1521,7 @@
       "revenueGrowthYoY": 12.9,
       "epsGrowthYoY": -41.7,
       "belowBook": true,
-      "perf1Y": 22.7,
+      "perf1Y": 22.98,
       "sparkline": [
         1853.0,
         1769.0,
@@ -1542,9 +1542,9 @@
         1821.0,
         1834.0,
         1875.5,
-        1850.5
+        null
       ],
-      "advValueB": 26.219,
+      "advValueB": 26.2,
       "advSharesM": 14.512,
       "sharesOutM": 3893.02,
       "freeFloatPct": 100.0,
@@ -1598,7 +1598,7 @@
       "revenueGrowthYoY": 9.9,
       "epsGrowthYoY": 33.6,
       "belowBook": false,
-      "perf1Y": 24.32,
+      "perf1Y": 21.96,
       "sparkline": [
         2356.0,
         2374.5,
@@ -1619,9 +1619,9 @@
         2360.5,
         2356.0,
         2328.0,
-        2284.0
+        null
       ],
-      "advValueB": 34.722,
+      "advValueB": 34.837,
       "advSharesM": 14.921,
       "sharesOutM": 6878.76,
       "freeFloatPct": 93.4,
@@ -1639,9 +1639,9 @@
       "marginRatio": 5.85,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.06,
-      "perZ": -0.16,
+      "perZ": -0.15,
       "roeZ": 0.33,
-      "valZ": -0.05,
+      "valZ": -0.04,
       "catalysts": [
         {
           "date": "2026-12-03",
@@ -1712,7 +1712,7 @@
       "revenueGrowthYoY": 14.8,
       "epsGrowthYoY": -17.7,
       "belowBook": false,
-      "perf1Y": 15.15,
+      "perf1Y": 15.17,
       "sparkline": [
         4864.0,
         4950.0,
@@ -1733,9 +1733,9 @@
         5768.0,
         5682.0,
         5655.0,
-        5559.0
+        null
       ],
-      "advValueB": 62.123,
+      "advValueB": 62.589,
       "advSharesM": 11.944,
       "sharesOutM": 4434.48,
       "freeFloatPct": 98.5,
@@ -1812,7 +1812,7 @@
       "revenueGrowthYoY": 6.7,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 65.6,
+      "perf1Y": 64.27,
       "sparkline": [
         6593.0,
         6673.0,
@@ -1833,9 +1833,9 @@
         7413.0,
         7394.0,
         7384.0,
-        7247.0
+        null
       ],
-      "advValueB": 38.166,
+      "advValueB": 38.923,
       "advSharesM": 5.365,
       "sharesOutM": 1597.45,
       "freeFloatPct": 98.8,
@@ -1890,7 +1890,7 @@
       "revenueGrowthYoY": 14.9,
       "epsGrowthYoY": 22.8,
       "belowBook": false,
-      "perf1Y": 9.93,
+      "perf1Y": 9.19,
       "sparkline": [
         4979.0,
         5026.0,
@@ -1911,9 +1911,9 @@
         4795.0,
         4770.0,
         4704.0,
-        4632.0
+        null
       ],
-      "advValueB": 31.388,
+      "advValueB": 31.591,
       "advSharesM": 6.59,
       "sharesOutM": 2818.52,
       "freeFloatPct": 88.1,
@@ -1990,7 +1990,7 @@
       "revenueGrowthYoY": 14.6,
       "epsGrowthYoY": 24.0,
       "belowBook": false,
-      "perf1Y": 41.59,
+      "perf1Y": 42.81,
       "sparkline": [
         81570.0,
         80480.0,
@@ -2011,9 +2011,9 @@
         79000.0,
         78890.0,
         79500.0,
-        78300.0
+        null
       ],
-      "advValueB": 106.959,
+      "advValueB": 108.494,
       "advSharesM": 1.296,
       "sharesOutM": 306.87,
       "freeFloatPct": 62.5,
@@ -2031,7 +2031,7 @@
       "marginRatio": 1.61,
       "marginAsOf": "2026-12-04",
       "pbrZ": 2.5,
-      "perZ": 2.47,
+      "perZ": 2.48,
       "roeZ": 0.92,
       "valZ": 2.49,
       "catalysts": [
@@ -2076,7 +2076,7 @@
       "revenueGrowthYoY": 8.5,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": -24.12,
+      "perf1Y": -23.97,
       "sparkline": [
         1736.0,
         1794.0,
@@ -2097,9 +2097,9 @@
         1656.0,
         1589.0,
         1589.0,
-        1581.0
+        null
       ],
-      "advValueB": 12.991,
+      "advValueB": 13.202,
       "advSharesM": 7.865,
       "sharesOutM": 1147.98,
       "freeFloatPct": 78.2,
@@ -2143,7 +2143,7 @@
       "change": -75.0,
       "changePercent": -1.47,
       "marketCapB": 4174.95,
-      "per": 12.65,
+      "per": 12.67,
       "pbr": 1.25,
       "dividendYield": 3.19,
       "roe": 11.03,
@@ -2153,7 +2153,7 @@
       "revenueGrowthYoY": 4.9,
       "epsGrowthYoY": 25.2,
       "belowBook": false,
-      "perf1Y": 11.45,
+      "perf1Y": 10.03,
       "sparkline": [
         4735.0,
         4690.0,
@@ -2174,9 +2174,9 @@
         5079.0,
         5092.0,
         5100.0,
-        5010.0
+        null
       ],
-      "advValueB": 16.254,
+      "advValueB": 16.397,
       "advSharesM": 3.305,
       "sharesOutM": 833.32,
       "freeFloatPct": 95.3,
@@ -2194,7 +2194,7 @@
       "marginRatio": 1.59,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.54,
-      "perZ": -0.91,
+      "perZ": -0.92,
       "roeZ": -0.3,
       "valZ": -0.73,
       "catalysts": [],
@@ -2231,7 +2231,7 @@
       "revenueGrowthYoY": 20.1,
       "epsGrowthYoY": 26.0,
       "belowBook": false,
-      "perf1Y": 49.58,
+      "perf1Y": 48.61,
       "sparkline": [
         2621.0,
         2634.5,
@@ -2252,9 +2252,9 @@
         2990.0,
         2977.0,
         3002.0,
-        2936.5
+        null
       ],
-      "advValueB": 20.343,
+      "advValueB": 20.477,
       "advSharesM": 7.163,
       "sharesOutM": 1793.12,
       "freeFloatPct": 100.0,
@@ -2309,7 +2309,7 @@
       "revenueGrowthYoY": 8.7,
       "epsGrowthYoY": 22.6,
       "belowBook": false,
-      "perf1Y": 0.15,
+      "perf1Y": -0.1,
       "sparkline": [
         3944.0,
         3884.0,
@@ -2330,9 +2330,9 @@
         3974.0,
         3981.0,
         3945.0,
-        3888.0
+        null
       ],
-      "advValueB": 14.806,
+      "advValueB": 14.97,
       "advSharesM": 3.698,
       "sharesOutM": 1128.87,
       "freeFloatPct": 96.1,
@@ -2381,11 +2381,11 @@
       "nameJp": "日本製鉄",
       "sector": "Materials",
       "segment": "Prime",
-      "price": 695.2000122070312,
+      "price": 695.2,
       "change": -1.1,
       "changePercent": -0.16,
       "marketCapB": 3633.3,
-      "per": 10.08,
+      "per": 10.16,
       "pbr": 0.63,
       "dividendYield": 3.45,
       "roe": 7.08,
@@ -2395,7 +2395,7 @@
       "revenueGrowthYoY": 15.1,
       "epsGrowthYoY": 95.7,
       "belowBook": true,
-      "perf1Y": 11.12,
+      "perf1Y": 12.19,
       "sparkline": [
         687.9,
         697.6,
@@ -2416,9 +2416,9 @@
         693.7,
         683.7,
         697.7,
-        695.2
+        null
       ],
-      "advValueB": 21.007,
+      "advValueB": 21.492,
       "advSharesM": 30.437,
       "sharesOutM": 5226.27,
       "freeFloatPct": 100.0,
@@ -2428,7 +2428,7 @@
       "shortSharesM": 139.84,
       "shortDtc": 4.6,
       "shortReporters": 3,
-      "shortPctChange": -0.12,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 25.38,
@@ -2436,7 +2436,7 @@
       "marginRatio": 19.4,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.58,
-      "perZ": -0.44,
+      "perZ": -0.43,
       "roeZ": -0.5,
       "valZ": -0.51,
       "catalysts": [
@@ -2495,7 +2495,7 @@
       "revenueGrowthYoY": null,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": -28.23,
+      "perf1Y": -29.21,
       "sparkline": [
         3151.0,
         3138.0,
@@ -2516,9 +2516,9 @@
         3109.0,
         3037.0,
         3020.0,
-        3007.0
+        null
       ],
-      "advValueB": 76.59,
+      "advValueB": 77.642,
       "advSharesM": 26.311,
       "sharesOutM": 3361.48,
       "freeFloatPct": 98.8,
@@ -2595,7 +2595,7 @@
       "revenueGrowthYoY": null,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 7.26,
+      "perf1Y": 6.6,
       "sparkline": [
         5500.0,
         5562.0,
@@ -2616,9 +2616,9 @@
         6119.0,
         6088.0,
         6172.0,
-        6052.0
+        null
       ],
-      "advValueB": 80.769,
+      "advValueB": 83.363,
       "advSharesM": 14.159,
       "sharesOutM": 1775.43,
       "freeFloatPct": 61.8,
@@ -2681,7 +2681,7 @@
       "revenueGrowthYoY": 10.2,
       "epsGrowthYoY": -1.2,
       "belowBook": false,
-      "perf1Y": 27.63,
+      "perf1Y": 29.74,
       "sparkline": [
         3729.0,
         3690.0,
@@ -2702,9 +2702,9 @@
         3781.0,
         3775.0,
         3691.0,
-        3562.0
+        null
       ],
-      "advValueB": 21.104,
+      "advValueB": 20.968,
       "advSharesM": 5.569,
       "sharesOutM": 1640.12,
       "freeFloatPct": 70.3,
@@ -2795,7 +2795,7 @@
       "revenueGrowthYoY": 12.9,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": -51.43,
+      "perf1Y": -51.79,
       "sparkline": [
         1283.5,
         1248.0,
@@ -2816,9 +2816,9 @@
         1173.0,
         1170.0,
         1141.0,
-        1119.0
+        null
       ],
-      "advValueB": 11.947,
+      "advValueB": 11.951,
       "advSharesM": 9.842,
       "sharesOutM": 2768.1,
       "freeFloatPct": 92.5,
@@ -2863,7 +2863,7 @@
       "change": -29.0,
       "changePercent": -1.46,
       "marketCapB": 4896.91,
-      "per": 12.41,
+      "per": 12.4,
       "pbr": 0.95,
       "dividendYield": 3.79,
       "roe": 8.93,
@@ -2873,7 +2873,7 @@
       "revenueGrowthYoY": 5.1,
       "epsGrowthYoY": 8.4,
       "belowBook": true,
-      "perf1Y": -1.95,
+      "perf1Y": -2.6,
       "sparkline": [
         1911.0,
         1880.5,
@@ -2894,9 +2894,9 @@
         1978.0,
         1977.0,
         1983.0,
-        1951.0
+        null
       ],
-      "advValueB": 15.421,
+      "advValueB": 15.458,
       "advSharesM": 7.945,
       "sharesOutM": 2509.95,
       "freeFloatPct": 33.9,
@@ -2987,7 +2987,7 @@
       "revenueGrowthYoY": 20.9,
       "epsGrowthYoY": 28.3,
       "belowBook": false,
-      "perf1Y": 60.43,
+      "perf1Y": 60.34,
       "sparkline": [
         5274.0,
         5457.0,
@@ -3008,9 +3008,9 @@
         5912.0,
         5618.0,
         5453.0,
-        5489.0
+        null
       ],
-      "advValueB": 120.021,
+      "advValueB": 120.538,
       "advSharesM": 22.916,
       "sharesOutM": 1806.66,
       "freeFloatPct": 95.7,
@@ -3087,7 +3087,7 @@
       "revenueGrowthYoY": -25.5,
       "epsGrowthYoY": -43.4,
       "belowBook": false,
-      "perf1Y": 15.43,
+      "perf1Y": 11.39,
       "sparkline": [
         34990.0,
         37200.0,
@@ -3108,9 +3108,9 @@
         39090.0,
         36940.0,
         36660.0,
-        38050.0
+        null
       ],
-      "advValueB": 190.522,
+      "advValueB": 187.588,
       "advSharesM": 5.522,
       "sharesOutM": 89.71,
       "freeFloatPct": 87.2,
@@ -3128,9 +3128,9 @@
       "marginRatio": 2.78,
       "marginAsOf": "2026-12-04",
       "pbrZ": 2.94,
-      "perZ": 2.1,
+      "perZ": 2.12,
       "roeZ": 1.43,
-      "valZ": 2.52,
+      "valZ": 2.53,
       "catalysts": [
         {
           "date": "2026-10-22",
@@ -3170,7 +3170,7 @@
       "change": 220.0,
       "changePercent": 0.79,
       "marketCapB": 20244.18,
-      "per": 33.4,
+      "per": 35.58,
       "pbr": 17.67,
       "dividendYield": 0.35,
       "roe": 65.35,
@@ -3180,7 +3180,7 @@
       "revenueGrowthYoY": 81.7,
       "epsGrowthYoY": 145.0,
       "belowBook": false,
-      "perf1Y": 37.19,
+      "perf1Y": 37.15,
       "sparkline": [
         29690.0,
         31440.0,
@@ -3201,9 +3201,9 @@
         29680.0,
         27950.0,
         27780.0,
-        28035.0
+        null
       ],
-      "advValueB": 653.974,
+      "advValueB": 655.288,
       "advSharesM": 23.718,
       "sharesOutM": 722.1,
       "freeFloatPct": 99.9,
@@ -3221,9 +3221,9 @@
       "marginRatio": 1.77,
       "marginAsOf": "2026-12-04",
       "pbrZ": 3.86,
-      "perZ": 0.79,
+      "perZ": 0.98,
       "roeZ": 4.4,
-      "valZ": 2.33,
+      "valZ": 2.42,
       "catalysts": [
         {
           "date": "2026-12-08",
@@ -3282,7 +3282,7 @@
         "value": 0,
         "cash": 4,
         "prof": 0,
-        "payout": 77,
+        "payout": 75,
         "float": 100
       },
       "activistCandidate": false
@@ -3308,7 +3308,7 @@
       "revenueGrowthYoY": 7.7,
       "epsGrowthYoY": -23.7,
       "belowBook": false,
-      "perf1Y": 34.36,
+      "perf1Y": 33.65,
       "sparkline": [
         2936.5,
         3015.0,
@@ -3329,9 +3329,9 @@
         3003.0,
         2917.0,
         2889.5,
-        2875.5
+        null
       ],
-      "advValueB": 14.807,
+      "advValueB": 14.964,
       "advSharesM": 5.142,
       "sharesOutM": 1264.37,
       "freeFloatPct": 98.3,
@@ -3415,7 +3415,7 @@
       "revenueGrowthYoY": 14.7,
       "epsGrowthYoY": 90.5,
       "belowBook": false,
-      "perf1Y": 6.97,
+      "perf1Y": 7.62,
       "sparkline": [
         4908.0,
         4917.0,
@@ -3436,9 +3436,9 @@
         5098.0,
         5009.0,
         4943.0,
-        4954.0
+        null
       ],
-      "advValueB": 34.669,
+      "advValueB": 35.171,
       "advSharesM": 7.267,
       "sharesOutM": 2090.2,
       "freeFloatPct": 94.6,
@@ -3508,7 +3508,7 @@
       "revenueGrowthYoY": 34.8,
       "epsGrowthYoY": 78.9,
       "belowBook": false,
-      "perf1Y": 10.49,
+      "perf1Y": 9.77,
       "sparkline": [
         8437.0,
         8777.0,
@@ -3529,9 +3529,9 @@
         8399.0,
         7718.0,
         7555.0,
-        7936.0
+        null
       ],
-      "advValueB": 22.669,
+      "advValueB": 22.19,
       "advSharesM": 2.863,
       "sharesOutM": 189.29,
       "freeFloatPct": 97.9,
@@ -3541,7 +3541,7 @@
       "shortSharesM": 1.09,
       "shortDtc": 0.4,
       "shortReporters": 1,
-      "shortPctChange": -0.11,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 1.24,
@@ -3549,7 +3549,7 @@
       "marginRatio": 12.68,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.11,
-      "perZ": -0.69,
+      "perZ": -0.7,
       "roeZ": 0.52,
       "valZ": -0.4,
       "catalysts": [],
@@ -3586,7 +3586,7 @@
       "revenueGrowthYoY": 9.4,
       "epsGrowthYoY": -30.4,
       "belowBook": false,
-      "perf1Y": 22.87,
+      "perf1Y": 28.11,
       "sparkline": [
         6689.0,
         6717.0,
@@ -3607,9 +3607,9 @@
         8001.0,
         8238.0,
         8737.0,
-        8526.0
+        null
       ],
-      "advValueB": 11.612,
+      "advValueB": 11.459,
       "advSharesM": 1.52,
       "sharesOutM": 129.79,
       "freeFloatPct": 94.4,
@@ -3619,7 +3619,7 @@
       "shortSharesM": 3.23,
       "shortDtc": 2.1,
       "shortReporters": 2,
-      "shortPctChange": -0.03,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.42,
@@ -3672,7 +3672,7 @@
       "revenueGrowthYoY": 3.7,
       "epsGrowthYoY": -51.8,
       "belowBook": false,
-      "perf1Y": -1.7,
+      "perf1Y": -2.69,
       "sparkline": [
         3440.0,
         3500.0,
@@ -3693,9 +3693,9 @@
         3731.0,
         3931.0,
         3985.0,
-        3936.0
+        null
       ],
-      "advValueB": 26.467,
+      "advValueB": 26.241,
       "advSharesM": 7.386,
       "sharesOutM": 1718.62,
       "freeFloatPct": 95.2,
@@ -3762,7 +3762,7 @@
       "change": 54.0,
       "changePercent": 2.24,
       "marketCapB": 4680.34,
-      "per": 12.59,
+      "per": 12.06,
       "pbr": 2.01,
       "dividendYield": 1.83,
       "roe": 12.41,
@@ -3772,7 +3772,7 @@
       "revenueGrowthYoY": 26.6,
       "epsGrowthYoY": 37.0,
       "belowBook": false,
-      "perf1Y": -1.49,
+      "perf1Y": 1.15,
       "sparkline": [
         2257.0,
         2365.5,
@@ -3793,9 +3793,9 @@
         2631.0,
         2468.5,
         2409.5,
-        2465.5
+        null
       ],
-      "advValueB": 28.389,
+      "advValueB": 28.522,
       "advSharesM": 12.084,
       "sharesOutM": 1898.33,
       "freeFloatPct": 100.0,
@@ -3813,9 +3813,9 @@
       "marginRatio": 10.83,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.34,
-      "perZ": -0.92,
+      "perZ": -0.97,
       "roeZ": -0.18,
-      "valZ": -0.63,
+      "valZ": -0.66,
       "catalysts": [
         {
           "date": "2026-10-30",
@@ -3832,7 +3832,7 @@
         "value": 13,
         "cash": 7,
         "prof": 0,
-        "payout": 54,
+        "payout": 56,
         "float": 100
       },
       "activistCandidate": false
@@ -3858,7 +3858,7 @@
       "revenueGrowthYoY": 7.2,
       "epsGrowthYoY": 16.0,
       "belowBook": false,
-      "perf1Y": -3.1,
+      "perf1Y": -3.17,
       "sparkline": [
         3446.0,
         3474.0,
@@ -3879,9 +3879,9 @@
         3825.0,
         3718.0,
         3721.0,
-        3668.0
+        null
       ],
-      "advValueB": 11.474,
+      "advValueB": 11.532,
       "advSharesM": 3.18,
       "sharesOutM": 658.19,
       "freeFloatPct": 97.6,
@@ -3940,7 +3940,7 @@
       "price": 5675.0,
       "change": 140.0,
       "changePercent": 2.53,
-      "marketCapB": 5248.88,
+      "marketCapB": 5233.66,
       "per": 26.57,
       "pbr": 2.77,
       "dividendYield": 2.26,
@@ -3951,7 +3951,7 @@
       "revenueGrowthYoY": 14.9,
       "epsGrowthYoY": 47.4,
       "belowBook": false,
-      "perf1Y": -6.72,
+      "perf1Y": -10.61,
       "sparkline": [
         5530.0,
         5670.0,
@@ -3972,12 +3972,12 @@
         5764.0,
         5526.0,
         5510.0,
-        5675.0
+        null
       ],
-      "advValueB": 29.154,
+      "advValueB": 29.267,
       "advSharesM": 5.39,
-      "sharesOutM": 924.91,
-      "freeFloatPct": 100.0,
+      "sharesOutM": 922.23,
+      "freeFloatPct": 100.3,
       "netCashB": 787.09,
       "netCashPct": 15.0,
       "shortPct": null,
@@ -4058,7 +4058,7 @@
       "revenueGrowthYoY": 30.0,
       "epsGrowthYoY": 245.9,
       "belowBook": false,
-      "perf1Y": 31.52,
+      "perf1Y": 29.03,
       "sparkline": [
         2743.0,
         2922.0,
@@ -4079,9 +4079,9 @@
         2958.5,
         2809.5,
         2762.5,
-        2788.5
+        null
       ],
-      "advValueB": 32.709,
+      "advValueB": 32.742,
       "advSharesM": 12.103,
       "sharesOutM": 1827.49,
       "freeFloatPct": 94.0,
@@ -4126,7 +4126,7 @@
       "change": -29.0,
       "changePercent": -0.55,
       "marketCapB": 7006.2,
-      "per": 22.36,
+      "per": 21.92,
       "pbr": 3.11,
       "dividendYield": 0.76,
       "roe": 14.47,
@@ -4136,7 +4136,7 @@
       "revenueGrowthYoY": 9.4,
       "epsGrowthYoY": 25.3,
       "belowBook": false,
-      "perf1Y": -6.51,
+      "perf1Y": -5.55,
       "sparkline": [
         4408.0,
         4523.0,
@@ -4157,9 +4157,9 @@
         5052.0,
         5179.0,
         5313.0,
-        5278.0
+        null
       ],
-      "advValueB": 34.635,
+      "advValueB": 34.451,
       "advSharesM": 7.493,
       "sharesOutM": 1327.43,
       "freeFloatPct": 95.1,
@@ -4177,9 +4177,9 @@
       "marginRatio": 7.79,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.04,
-      "perZ": -0.12,
+      "perZ": -0.15,
       "roeZ": -0.01,
-      "valZ": -0.08,
+      "valZ": -0.1,
       "catalysts": [
         {
           "date": "2026-11-12",
@@ -4198,12 +4198,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 20,
+      "activistScore": 21,
       "activistSub": {
         "value": 2,
         "cash": 0,
         "prof": 0,
-        "payout": 66,
+        "payout": 67,
         "float": 100
       },
       "activistCandidate": false
@@ -4219,7 +4219,7 @@
       "change": 7.0,
       "changePercent": 0.13,
       "marketCapB": 7611.79,
-      "per": 11.86,
+      "per": 11.85,
       "pbr": 1.18,
       "dividendYield": 2.6,
       "roe": 7.1,
@@ -4229,7 +4229,7 @@
       "revenueGrowthYoY": -18.8,
       "epsGrowthYoY": -86.0,
       "belowBook": false,
-      "perf1Y": 50.54,
+      "perf1Y": 50.33,
       "sparkline": [
         5149.0,
         5217.0,
@@ -4250,9 +4250,9 @@
         5430.0,
         5454.0,
         5394.0,
-        5385.0
+        null
       ],
-      "advValueB": 22.359,
+      "advValueB": 22.378,
       "advSharesM": 4.193,
       "sharesOutM": 1413.52,
       "freeFloatPct": 95.5,
@@ -4322,7 +4322,7 @@
       "nameJp": "東京海上ホールディングス",
       "sector": "Financials",
       "segment": "Prime",
-      "price": 593.2999877929688,
+      "price": 593.3,
       "change": -3.7,
       "changePercent": -0.62,
       "marketCapB": 16634.72,
@@ -4336,7 +4336,7 @@
       "revenueGrowthYoY": 18.6,
       "epsGrowthYoY": -1.7,
       "belowBook": false,
-      "perf1Y": 59.4,
+      "perf1Y": 61.06,
       "sparkline": [
         584.3,
         591.9,
@@ -4357,9 +4357,9 @@
         604.9,
         605.1,
         595.5,
-        593.3
+        null
       ],
-      "advValueB": 45.755,
+      "advValueB": 46.108,
       "advSharesM": 77.124,
       "sharesOutM": 28037.62,
       "freeFloatPct": 99.0,
@@ -4449,7 +4449,7 @@
       "revenueGrowthYoY": 2.7,
       "epsGrowthYoY": -24.7,
       "belowBook": false,
-      "perf1Y": 46.21,
+      "perf1Y": 46.27,
       "sparkline": [
         1802.0,
         1835.5,
@@ -4470,9 +4470,9 @@
         1855.5,
         1816.0,
         1802.0,
-        1796.5
+        null
       ],
-      "advValueB": 15.849,
+      "advValueB": 16.08,
       "advSharesM": 8.796,
       "sharesOutM": 3603.59,
       "freeFloatPct": 88.7,
@@ -4517,7 +4517,7 @@
       "change": -14.0,
       "changePercent": -0.19,
       "marketCapB": 6390.39,
-      "per": 72.2,
+      "per": 71.54,
       "pbr": 1.2,
       "dividendYield": 2.75,
       "roe": 9.66,
@@ -4527,7 +4527,7 @@
       "revenueGrowthYoY": 9.8,
       "epsGrowthYoY": -86.0,
       "belowBook": false,
-      "perf1Y": 45.05,
+      "perf1Y": 43.65,
       "sparkline": [
         7164.0,
         7160.0,
@@ -4548,9 +4548,9 @@
         7238.0,
         7367.0,
         7299.0,
-        7268.0
+        null
       ],
-      "advValueB": 22.071,
+      "advValueB": 22.38,
       "advSharesM": 3.072,
       "sharesOutM": 879.25,
       "freeFloatPct": 92.1,
@@ -4568,9 +4568,9 @@
       "marginRatio": 4.77,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.26,
-      "perZ": 3.17,
+      "perZ": 3.15,
       "roeZ": -0.32,
-      "valZ": 1.46,
+      "valZ": 1.44,
       "catalysts": [
         {
           "date": "2026-11-19",
@@ -4634,7 +4634,7 @@
       "revenueGrowthYoY": 2.1,
       "epsGrowthYoY": 263.3,
       "belowBook": false,
-      "perf1Y": 25.24,
+      "perf1Y": 25.01,
       "sparkline": [
         5209.0,
         5347.0,
@@ -4655,9 +4655,9 @@
         5614.0,
         5458.0,
         5398.0,
-        5460.0
+        null
       ],
-      "advValueB": 21.507,
+      "advValueB": 21.96,
       "advSharesM": 3.951,
       "sharesOutM": 1068.12,
       "freeFloatPct": 100.0,
@@ -4741,7 +4741,7 @@
       "revenueGrowthYoY": 215.0,
       "epsGrowthYoY": 7.4,
       "belowBook": false,
-      "perf1Y": 27.54,
+      "perf1Y": 27.58,
       "sparkline": [
         1741.0,
         1782.0,
@@ -4762,9 +4762,9 @@
         1771.5,
         1703.5,
         1690.5,
-        1706.5
+        null
       ],
-      "advValueB": 8.629,
+      "advValueB": 8.647,
       "advSharesM": 4.964,
       "sharesOutM": 1388.57,
       "freeFloatPct": 99.1,
@@ -4782,7 +4782,7 @@
       "marginRatio": 39.72,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.18,
-      "perZ": -0.34,
+      "perZ": -0.33,
       "roeZ": -0.11,
       "valZ": -0.26,
       "catalysts": [],
@@ -4819,7 +4819,7 @@
       "revenueGrowthYoY": 17.9,
       "epsGrowthYoY": 13.6,
       "belowBook": false,
-      "perf1Y": 14.81,
+      "perf1Y": 15.76,
       "sparkline": [
         1505.0,
         1538.0,
@@ -4840,9 +4840,9 @@
         1472.5,
         1424.5,
         1399.0,
-        1405.0
+        null
       ],
-      "advValueB": 13.204,
+      "advValueB": 13.344,
       "advSharesM": 9.063,
       "sharesOutM": 2922.59,
       "freeFloatPct": 95.4,
@@ -4897,7 +4897,7 @@
       "revenueGrowthYoY": 41.9,
       "epsGrowthYoY": 59.2,
       "belowBook": false,
-      "perf1Y": 31.06,
+      "perf1Y": 30.03,
       "sparkline": [
         2145.5,
         2179.0,
@@ -4918,9 +4918,9 @@
         2297.5,
         2256.5,
         2232.0,
-        2225.0
+        null
       ],
-      "advValueB": 6.994,
+      "advValueB": 7.022,
       "advSharesM": 3.207,
       "sharesOutM": 1009.21,
       "freeFloatPct": 100.8,
@@ -4938,9 +4938,9 @@
       "marginRatio": 0.62,
       "marginAsOf": "2026-12-04",
       "pbrZ": 4.62,
-      "perZ": 3.2,
+      "perZ": 3.22,
       "roeZ": 3.39,
-      "valZ": 3.91,
+      "valZ": 3.92,
       "catalysts": [
         {
           "date": "2026-10-27",
@@ -4979,8 +4979,8 @@
       "price": 3000.0,
       "change": -61.0,
       "changePercent": -1.99,
-      "marketCapB": 10685.96,
-      "per": 16.32,
+      "marketCapB": 10657.64,
+      "per": 16.06,
       "pbr": 1.15,
       "dividendYield": 6.6,
       "roe": 7.21,
@@ -4990,7 +4990,7 @@
       "revenueGrowthYoY": 16.6,
       "epsGrowthYoY": 51.0,
       "belowBook": false,
-      "perf1Y": 53.27,
+      "perf1Y": 49.8,
       "sparkline": [
         3123.0,
         3200.0,
@@ -5011,14 +5011,14 @@
         3161.0,
         3099.0,
         3050.0,
-        3000.0
+        null
       ],
-      "advValueB": 18.589,
+      "advValueB": 18.627,
       "advSharesM": 6.035,
-      "sharesOutM": 3561.99,
-      "freeFloatPct": 49.9,
+      "sharesOutM": 3552.55,
+      "freeFloatPct": 50.0,
       "netCashB": 30849.45,
-      "netCashPct": 288.7,
+      "netCashPct": 289.5,
       "shortPct": null,
       "shortSharesM": null,
       "shortDtc": null,
@@ -5031,9 +5031,9 @@
       "marginRatio": 16.03,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.31,
-      "perZ": -0.07,
+      "perZ": -0.08,
       "roeZ": -0.77,
-      "valZ": -0.19,
+      "valZ": -0.2,
       "catalysts": [
         {
           "date": "2026-11-17",
@@ -5052,7 +5052,7 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 35,
+      "activistScore": 36,
       "activistSub": {
         "value": 15,
         "cash": 100,
@@ -5083,7 +5083,7 @@
       "revenueGrowthYoY": 5.9,
       "epsGrowthYoY": 2.2,
       "belowBook": true,
-      "perf1Y": -21.44,
+      "perf1Y": -21.23,
       "sparkline": [
         2853.0,
         2885.0,
@@ -5104,9 +5104,9 @@
         2765.0,
         2670.0,
         2650.5,
-        2661.5
+        null
       ],
-      "advValueB": 11.37,
+      "advValueB": 11.494,
       "advSharesM": 4.128,
       "sharesOutM": 646.5,
       "freeFloatPct": 89.9,
@@ -5190,7 +5190,7 @@
       "revenueGrowthYoY": 28.0,
       "epsGrowthYoY": 30.7,
       "belowBook": false,
-      "perf1Y": 33.14,
+      "perf1Y": 34.35,
       "sparkline": [
         2292.0,
         2310.5,
@@ -5211,9 +5211,9 @@
         2152.5,
         2094.0,
         2069.0,
-        2098.0
+        null
       ],
-      "advValueB": 19.827,
+      "advValueB": 20.157,
       "advSharesM": 9.322,
       "sharesOutM": 2221.14,
       "freeFloatPct": 100.5,
@@ -5297,7 +5297,7 @@
       "revenueGrowthYoY": 3.2,
       "epsGrowthYoY": -2.4,
       "belowBook": true,
-      "perf1Y": 0.46,
+      "perf1Y": -0.2,
       "sparkline": [
         4320.0,
         4277.0,
@@ -5318,9 +5318,9 @@
         4390.0,
         4391.0,
         4396.0,
-        4267.0
+        null
       ],
-      "advValueB": 12.179,
+      "advValueB": 12.322,
       "advSharesM": 2.764,
       "sharesOutM": 949.38,
       "freeFloatPct": 98.3,
@@ -5337,10 +5337,10 @@
       "marginShortM": 0.39,
       "marginRatio": 0.66,
       "marginAsOf": "2026-12-04",
-      "pbrZ": -0.44,
+      "pbrZ": -0.45,
       "perZ": -0.44,
       "roeZ": -0.21,
-      "valZ": -0.44,
+      "valZ": -0.45,
       "catalysts": [
         {
           "date": "2026-11-30",
@@ -5375,7 +5375,7 @@
       "recentCatalyst": true,
       "activistScore": 38,
       "activistSub": {
-        "value": 49,
+        "value": 50,
         "cash": 0,
         "prof": 0,
         "payout": 88,
@@ -5394,7 +5394,7 @@
       "change": -46.0,
       "changePercent": -1.44,
       "marketCapB": 1432.33,
-      "per": 12.65,
+      "per": 12.62,
       "pbr": 1.14,
       "dividendYield": 3.21,
       "roe": 8.96,
@@ -5404,7 +5404,7 @@
       "revenueGrowthYoY": 2.3,
       "epsGrowthYoY": -7.7,
       "belowBook": false,
-      "perf1Y": 4.26,
+      "perf1Y": 4.29,
       "sparkline": [
         3287.0,
         3256.0,
@@ -5425,9 +5425,9 @@
         3207.0,
         3192.0,
         3185.0,
-        3147.0
+        null
       ],
-      "advValueB": 8.774,
+      "advValueB": 8.898,
       "advSharesM": 2.683,
       "sharesOutM": 455.14,
       "freeFloatPct": 98.7,
@@ -5490,7 +5490,7 @@
       "revenueGrowthYoY": 33.8,
       "epsGrowthYoY": 185.3,
       "belowBook": true,
-      "perf1Y": 44.08,
+      "perf1Y": 42.9,
       "sparkline": [
         6624.0,
         6718.0,
@@ -5511,9 +5511,9 @@
         6985.0,
         6923.0,
         6929.0,
-        6923.0
+        null
       ],
-      "advValueB": 14.686,
+      "advValueB": 14.859,
       "advSharesM": 2.167,
       "sharesOutM": 403.61,
       "freeFloatPct": 99.8,
@@ -5580,7 +5580,7 @@
       "change": -80.0,
       "changePercent": -1.15,
       "marketCapB": 2357.62,
-      "per": 8.43,
+      "per": 8.54,
       "pbr": 0.78,
       "dividendYield": 3.14,
       "roe": 9.66,
@@ -5590,7 +5590,7 @@
       "revenueGrowthYoY": 24.5,
       "epsGrowthYoY": 86.6,
       "belowBook": true,
-      "perf1Y": 55.84,
+      "perf1Y": 54.55,
       "sparkline": [
         6485.0,
         6625.0,
@@ -5611,9 +5611,9 @@
         6980.0,
         6898.0,
         6896.0,
-        6856.0
+        null
       ],
-      "advValueB": 15.549,
+      "advValueB": 15.731,
       "advSharesM": 2.321,
       "sharesOutM": 343.88,
       "freeFloatPct": 99.8,
@@ -5631,9 +5631,9 @@
       "marginRatio": 3.76,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.44,
-      "perZ": -0.42,
+      "perZ": -0.41,
       "roeZ": -0.35,
-      "valZ": -0.43,
+      "valZ": -0.42,
       "catalysts": [
         {
           "date": "2026-12-01",
@@ -5661,10 +5661,10 @@
       "recentCatalyst": true,
       "activistScore": 31,
       "activistSub": {
-        "value": 48,
+        "value": 47,
         "cash": 0,
         "prof": 0,
-        "payout": 47,
+        "payout": 46,
         "float": 100
       },
       "activistCandidate": false
@@ -5690,7 +5690,7 @@
       "revenueGrowthYoY": 23.3,
       "epsGrowthYoY": 176.4,
       "belowBook": false,
-      "perf1Y": 56.19,
+      "perf1Y": 54.22,
       "sparkline": [
         2994.0,
         3055.0,
@@ -5711,9 +5711,9 @@
         3281.0,
         3261.0,
         3251.0,
-        3210.0
+        null
       ],
-      "advValueB": 10.134,
+      "advValueB": 10.3,
       "advSharesM": 3.25,
       "sharesOutM": 587.82,
       "freeFloatPct": 80.8,
@@ -5797,7 +5797,7 @@
       "revenueGrowthYoY": 13.6,
       "epsGrowthYoY": 16.4,
       "belowBook": false,
-      "perf1Y": 20.66,
+      "perf1Y": 20.37,
       "sparkline": [
         6130.0,
         6235.0,
@@ -5818,9 +5818,9 @@
         6203.0,
         6045.0,
         6075.0,
-        6102.0
+        null
       ],
-      "advValueB": 16.486,
+      "advValueB": 16.77,
       "advSharesM": 2.765,
       "sharesOutM": 885.86,
       "freeFloatPct": 98.6,
@@ -5890,7 +5890,7 @@
       "revenueGrowthYoY": 5.1,
       "epsGrowthYoY": 4.7,
       "belowBook": true,
-      "perf1Y": 9.67,
+      "perf1Y": 10.47,
       "sparkline": [
         2548.5,
         2532.0,
@@ -5911,9 +5911,9 @@
         2507.5,
         2470.5,
         2478.5,
-        2431.0
+        null
       ],
-      "advValueB": 9.863,
+      "advValueB": 10.006,
       "advSharesM": 4.028,
       "sharesOutM": 1126.39,
       "freeFloatPct": 98.5,
@@ -5931,7 +5931,7 @@
       "marginRatio": 3.29,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.37,
-      "perZ": -0.36,
+      "perZ": -0.35,
       "roeZ": -0.26,
       "valZ": -0.36,
       "catalysts": [
@@ -6004,7 +6004,7 @@
       "revenueGrowthYoY": 17.3,
       "epsGrowthYoY": 22.6,
       "belowBook": false,
-      "perf1Y": 22.12,
+      "perf1Y": 23.74,
       "sparkline": [
         22930.0,
         23235.0,
@@ -6025,9 +6025,9 @@
         24300.0,
         24300.0,
         24130.0,
-        23830.0
+        null
       ],
-      "advValueB": 27.339,
+      "advValueB": 27.847,
       "advSharesM": 1.154,
       "sharesOutM": 278.21,
       "freeFloatPct": 100.0,
@@ -6090,7 +6090,7 @@
       "revenueGrowthYoY": 6.5,
       "epsGrowthYoY": -18.2,
       "belowBook": false,
-      "perf1Y": -20.32,
+      "perf1Y": -23.6,
       "sparkline": [
         1963.0,
         1971.0,
@@ -6111,9 +6111,9 @@
         1806.0,
         1771.5,
         1746.5,
-        1798.5
+        null
       ],
-      "advValueB": 29.72,
+      "advValueB": 30.184,
       "advSharesM": 17.298,
       "sharesOutM": 873.55,
       "freeFloatPct": 95.2,
@@ -6123,7 +6123,7 @@
       "shortSharesM": 7.12,
       "shortDtc": 0.4,
       "shortReporters": 1,
-      "shortPctChange": 0.06,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 17.18,
@@ -6158,7 +6158,7 @@
       "change": 60.5,
       "changePercent": 2.37,
       "marketCapB": 2768.43,
-      "per": 14.56,
+      "per": 14.82,
       "pbr": 3.83,
       "dividendYield": 0.82,
       "roe": 29.5,
@@ -6168,7 +6168,7 @@
       "revenueGrowthYoY": 7.7,
       "epsGrowthYoY": -29.0,
       "belowBook": false,
-      "perf1Y": -16.2,
+      "perf1Y": -16.12,
       "sparkline": [
         2449.5,
         2471.0,
@@ -6189,9 +6189,9 @@
         2609.5,
         2561.0,
         2555.0,
-        2609.5
+        null
       ],
-      "advValueB": 24.972,
+      "advValueB": 25.273,
       "advSharesM": 10.468,
       "sharesOutM": 1060.9,
       "freeFloatPct": 96.7,
@@ -6201,7 +6201,7 @@
       "shortSharesM": 32.99,
       "shortDtc": 3.2,
       "shortReporters": 2,
-      "shortPctChange": -0.06,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": true,
       "marginLongM": 8.85,
@@ -6209,7 +6209,7 @@
       "marginRatio": 16.39,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.56,
-      "perZ": -0.21,
+      "perZ": -0.2,
       "roeZ": 2.34,
       "valZ": 0.18,
       "catalysts": [
@@ -6254,7 +6254,7 @@
       "revenueGrowthYoY": 41.3,
       "epsGrowthYoY": 39.2,
       "belowBook": false,
-      "perf1Y": 6.53,
+      "perf1Y": 6.63,
       "sparkline": [
         60160.0,
         61010.0,
@@ -6275,9 +6275,9 @@
         63650.0,
         60990.0,
         60510.0,
-        63210.0
+        null
       ],
-      "advValueB": 24.582,
+      "advValueB": 24.699,
       "advSharesM": 0.411,
       "sharesOutM": 62.31,
       "freeFloatPct": 88.4,
@@ -6347,7 +6347,7 @@
       "revenueGrowthYoY": 6.1,
       "epsGrowthYoY": -17.1,
       "belowBook": false,
-      "perf1Y": 8.74,
+      "perf1Y": 8.27,
       "sparkline": [
         5117.0,
         5154.0,
@@ -6368,9 +6368,9 @@
         5095.0,
         4972.0,
         5002.0,
-        5005.0
+        null
       ],
-      "advValueB": 4.385,
+      "advValueB": 4.391,
       "advSharesM": 0.882,
       "sharesOutM": 206.76,
       "freeFloatPct": 65.9,
@@ -6447,7 +6447,7 @@
       "revenueGrowthYoY": 26.0,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 9.16,
+      "perf1Y": 8.44,
       "sparkline": [
         5089.0,
         5215.0,
@@ -6468,9 +6468,9 @@
         4838.0,
         4781.0,
         4730.0,
-        4744.0
+        null
       ],
-      "advValueB": 19.079,
+      "advValueB": 19.32,
       "advSharesM": 3.979,
       "sharesOutM": 1620.09,
       "freeFloatPct": 100.0,
@@ -6554,7 +6554,7 @@
       "revenueGrowthYoY": 12.6,
       "epsGrowthYoY": 23.7,
       "belowBook": false,
-      "perf1Y": 28.82,
+      "perf1Y": 28.37,
       "sparkline": [
         1705.5,
         1747.5,
@@ -6575,9 +6575,9 @@
         1687.0,
         1648.0,
         1628.0,
-        1630.0
+        null
       ],
-      "advValueB": 15.234,
+      "advValueB": 15.502,
       "advSharesM": 9.351,
       "sharesOutM": 4725.55,
       "freeFloatPct": 98.7,
@@ -6640,7 +6640,7 @@
       "revenueGrowthYoY": 28.0,
       "epsGrowthYoY": 61.1,
       "belowBook": false,
-      "perf1Y": 22.52,
+      "perf1Y": 21.64,
       "sparkline": [
         6690.0,
         6857.0,
@@ -6661,9 +6661,9 @@
         6520.0,
         6300.0,
         6229.0,
-        6248.0
+        null
       ],
-      "advValueB": 13.37,
+      "advValueB": 13.579,
       "advSharesM": 2.137,
       "sharesOutM": 937.77,
       "freeFloatPct": 74.5,
@@ -6718,7 +6718,7 @@
       "revenueGrowthYoY": 3.5,
       "epsGrowthYoY": -26.8,
       "belowBook": true,
-      "perf1Y": -14.63,
+      "perf1Y": -13.69,
       "sparkline": [
         1642.5,
         1534.0,
@@ -6739,9 +6739,9 @@
         1538.0,
         1548.5,
         1525.5,
-        1518.0
+        null
       ],
-      "advValueB": 4.595,
+      "advValueB": 4.624,
       "advSharesM": 2.928,
       "sharesOutM": 558.69,
       "freeFloatPct": 98.6,
@@ -6759,7 +6759,7 @@
       "marginRatio": 15.78,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.4,
-      "perZ": -0.38,
+      "perZ": -0.37,
       "roeZ": -0.38,
       "valZ": -0.39,
       "catalysts": [
@@ -6794,7 +6794,7 @@
       "change": -64.0,
       "changePercent": -1.94,
       "marketCapB": 1367.18,
-      "per": 10.61,
+      "per": 10.62,
       "pbr": 0.97,
       "dividendYield": 1.85,
       "roe": 12.41,
@@ -6804,7 +6804,7 @@
       "revenueGrowthYoY": 13.1,
       "epsGrowthYoY": -0.2,
       "belowBook": true,
-      "perf1Y": 14.93,
+      "perf1Y": 15.9,
       "sparkline": [
         3363.0,
         3312.0,
@@ -6825,9 +6825,9 @@
         3249.0,
         3252.0,
         3313.0,
-        3242.0
+        null
       ],
-      "advValueB": 14.437,
+      "advValueB": 14.643,
       "advSharesM": 4.369,
       "sharesOutM": 421.71,
       "freeFloatPct": 95.8,
@@ -6837,7 +6837,7 @@
       "shortSharesM": 9.16,
       "shortDtc": 2.1,
       "shortReporters": 2,
-      "shortPctChange": -0.04,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.39,
@@ -6904,7 +6904,7 @@
       "revenueGrowthYoY": 13.1,
       "epsGrowthYoY": -15.6,
       "belowBook": false,
-      "perf1Y": 26.23,
+      "perf1Y": 26.43,
       "sparkline": [
         3468.0,
         3441.0,
@@ -6925,9 +6925,9 @@
         3520.0,
         3525.0,
         3588.0,
-        3522.0
+        null
       ],
-      "advValueB": 8.63,
+      "advValueB": 8.768,
       "advSharesM": 2.449,
       "sharesOutM": 429.95,
       "freeFloatPct": 98.2,
@@ -6982,7 +6982,7 @@
       "revenueGrowthYoY": 23.2,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -6.32,
+      "perf1Y": -7.1,
       "sparkline": [
         1150.0,
         1143.5,
@@ -7003,9 +7003,9 @@
         1039.0,
         1034.5,
         1053.0,
-        1044.0
+        null
       ],
-      "advValueB": 7.333,
+      "advValueB": 7.459,
       "advSharesM": 6.73,
       "sharesOutM": 631.08,
       "freeFloatPct": 94.9,
@@ -7015,7 +7015,7 @@
       "shortSharesM": 27.6,
       "shortDtc": 4.1,
       "shortReporters": 3,
-      "shortPctChange": -0.39,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 5.69,
@@ -7060,7 +7060,7 @@
       "revenueGrowthYoY": 16.8,
       "epsGrowthYoY": -22.8,
       "belowBook": false,
-      "perf1Y": -7.06,
+      "perf1Y": -6.8,
       "sparkline": [
         2248.0,
         2188.0,
@@ -7081,9 +7081,9 @@
         2183.5,
         2137.0,
         2166.0,
-        2152.5
+        null
       ],
-      "advValueB": 16.787,
+      "advValueB": 17.02,
       "advSharesM": 7.637,
       "sharesOutM": 1929.38,
       "freeFloatPct": 95.0,
@@ -7136,7 +7136,7 @@
       "change": -68.0,
       "changePercent": -2.4,
       "marketCapB": 1905.14,
-      "per": 18.9,
+      "per": 18.78,
       "pbr": 0.69,
       "dividendYield": 4.22,
       "roe": 3.72,
@@ -7146,7 +7146,7 @@
       "revenueGrowthYoY": 7.8,
       "epsGrowthYoY": 55.0,
       "belowBook": true,
-      "perf1Y": -13.75,
+      "perf1Y": -15.57,
       "sparkline": [
         2821.5,
         2736.0,
@@ -7167,9 +7167,9 @@
         2798.5,
         2799.0,
         2844.5,
-        2763.5
+        null
       ],
-      "advValueB": 11.245,
+      "advValueB": 11.191,
       "advSharesM": 4.04,
       "sharesOutM": 689.39,
       "freeFloatPct": 76.5,
@@ -7187,7 +7187,7 @@
       "marginRatio": 4.52,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.57,
-      "perZ": 0.06,
+      "perZ": 0.05,
       "roeZ": -0.89,
       "valZ": -0.26,
       "catalysts": [
@@ -7239,7 +7239,7 @@
       "nameJp": "日産自動車",
       "sector": "ConsumerDiscretionary",
       "segment": "Prime",
-      "price": 231.8000030517578,
+      "price": 231.8,
       "change": -5.1,
       "changePercent": -2.15,
       "marketCapB": 811.32,
@@ -7253,7 +7253,7 @@
       "revenueGrowthYoY": 8.2,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -38.56,
+      "perf1Y": -40.42,
       "sparkline": [
         282.1,
         277.8,
@@ -7274,9 +7274,9 @@
         252.0,
         241.0,
         234.7,
-        231.8
+        null
       ],
-      "advValueB": 13.956,
+      "advValueB": 14.159,
       "advSharesM": 53.802,
       "sharesOutM": 3500.08,
       "freeFloatPct": 78.3,
@@ -7286,7 +7286,7 @@
       "shortSharesM": 268.74,
       "shortDtc": 5.0,
       "shortReporters": 4,
-      "shortPctChange": -0.79,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 81.15,
@@ -7320,7 +7320,7 @@
       "change": -9.0,
       "changePercent": -0.49,
       "marketCapB": 1757.3,
-      "per": 6.11,
+      "per": 6.15,
       "pbr": 1.39,
       "dividendYield": 3.87,
       "roe": 13.48,
@@ -7330,7 +7330,7 @@
       "revenueGrowthYoY": 13.4,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 57.8,
+      "perf1Y": 58.62,
       "sparkline": [
         1799.0,
         1788.0,
@@ -7351,9 +7351,9 @@
         1844.5,
         1816.0,
         1821.0,
-        1810.5
+        null
       ],
-      "advValueB": 8.246,
+      "advValueB": 8.351,
       "advSharesM": 4.604,
       "sharesOutM": 970.62,
       "freeFloatPct": 95.0,
@@ -7363,7 +7363,7 @@
       "shortSharesM": 14.53,
       "shortDtc": 3.2,
       "shortReporters": 1,
-      "shortPctChange": 0.26,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.82,
@@ -7390,7 +7390,7 @@
         "value": 14,
         "cash": 0,
         "prof": 0,
-        "payout": 53,
+        "payout": 52,
         "float": 100
       },
       "activistCandidate": false
@@ -7402,7 +7402,7 @@
       "nameJp": "楽天グループ",
       "sector": "ConsumerDiscretionary",
       "segment": "Prime",
-      "price": 528.9000244140625,
+      "price": 528.9,
       "change": 16.7,
       "changePercent": 3.26,
       "marketCapB": 1154.05,
@@ -7416,7 +7416,7 @@
       "revenueGrowthYoY": 10.9,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": -45.74,
+      "perf1Y": -46.64,
       "sparkline": [
         650.0,
         645.5,
@@ -7437,9 +7437,9 @@
         540.0,
         520.0,
         511.5,
-        528.9
+        null
       ],
-      "advValueB": 13.727,
+      "advValueB": 13.757,
       "advSharesM": 24.002,
       "sharesOutM": 2181.99,
       "freeFloatPct": 66.8,
@@ -7483,7 +7483,7 @@
       "change": -28.5,
       "changePercent": -1.28,
       "marketCapB": 4987.58,
-      "per": 17.83,
+      "per": 17.57,
       "pbr": 1.35,
       "dividendYield": 2.73,
       "roe": 8.08,
@@ -7493,7 +7493,7 @@
       "revenueGrowthYoY": 5.9,
       "epsGrowthYoY": -3.3,
       "belowBook": false,
-      "perf1Y": 7.52,
+      "perf1Y": 7.36,
       "sparkline": [
         2180.5,
         2135.0,
@@ -7514,9 +7514,9 @@
         2248.5,
         2216.0,
         2223.5,
-        2200.0
+        null
       ],
-      "advValueB": 19.278,
+      "advValueB": 19.46,
       "advSharesM": 8.79,
       "sharesOutM": 2267.08,
       "freeFloatPct": 79.9,
@@ -7526,7 +7526,7 @@
       "shortSharesM": 110.59,
       "shortDtc": 12.6,
       "shortReporters": 1,
-      "shortPctChange": -0.12,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 1.57,
@@ -7534,9 +7534,9 @@
       "marginRatio": 1.77,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.3,
-      "perZ": -0.04,
+      "perZ": -0.06,
       "roeZ": -0.46,
-      "valZ": -0.17,
+      "valZ": -0.18,
       "catalysts": [
         {
           "date": "2026-11-19",
@@ -7548,12 +7548,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 11,
+      "activistScore": 12,
       "activistSub": {
-        "value": 3,
+        "value": 4,
         "cash": 0,
         "prof": 0,
-        "payout": 3,
+        "payout": 4,
         "float": 100
       },
       "activistCandidate": false
@@ -7579,7 +7579,7 @@
       "revenueGrowthYoY": 4.4,
       "epsGrowthYoY": 20.8,
       "belowBook": false,
-      "perf1Y": 27.67,
+      "perf1Y": 27.38,
       "sparkline": [
         3405.0,
         3418.0,
@@ -7600,9 +7600,9 @@
         3674.0,
         3647.0,
         3578.0,
-        3452.0
+        null
       ],
-      "advValueB": 9.658,
+      "advValueB": 9.665,
       "advSharesM": 2.675,
       "sharesOutM": 565.06,
       "freeFloatPct": 78.2,
@@ -7612,7 +7612,7 @@
       "shortSharesM": 7.01,
       "shortDtc": 2.6,
       "shortReporters": 2,
-      "shortPctChange": 0.03,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.53,
@@ -7657,7 +7657,7 @@
       "revenueGrowthYoY": 8.6,
       "epsGrowthYoY": 71.7,
       "belowBook": false,
-      "perf1Y": -3.25,
+      "perf1Y": -2.54,
       "sparkline": [
         1773.5,
         1752.5,
@@ -7678,9 +7678,9 @@
         2004.0,
         2001.0,
         2011.0,
-        1988.0
+        null
       ],
-      "advValueB": 8.307,
+      "advValueB": 8.376,
       "advSharesM": 4.365,
       "sharesOutM": 1062.85,
       "freeFloatPct": 98.7,
@@ -7724,7 +7724,7 @@
       "price": 1618.0,
       "change": -15.5,
       "changePercent": -0.95,
-      "marketCapB": 902.62,
+      "marketCapB": 895.86,
       "per": 10.56,
       "pbr": 0.79,
       "dividendYield": 2.72,
@@ -7735,7 +7735,7 @@
       "revenueGrowthYoY": 5.9,
       "epsGrowthYoY": 128.7,
       "belowBook": true,
-      "perf1Y": 18.46,
+      "perf1Y": 17.66,
       "sparkline": [
         1674.0,
         1671.5,
@@ -7756,14 +7756,14 @@
         1647.5,
         1637.5,
         1636.0,
-        1618.0
+        null
       ],
-      "advValueB": 3.007,
+      "advValueB": 3.042,
       "advSharesM": 1.828,
-      "sharesOutM": 557.86,
-      "freeFloatPct": 75.6,
+      "sharesOutM": 553.69,
+      "freeFloatPct": 76.1,
       "netCashB": -342.06,
-      "netCashPct": -37.9,
+      "netCashPct": -38.2,
       "shortPct": 0.55,
       "shortSharesM": 3.14,
       "shortDtc": 1.7,
@@ -7817,7 +7817,7 @@
         "cash": 0,
         "prof": 3,
         "payout": 43,
-        "float": 91
+        "float": 92
       },
       "activistCandidate": false
     },
@@ -7842,7 +7842,7 @@
       "revenueGrowthYoY": 2.2,
       "epsGrowthYoY": -6.8,
       "belowBook": false,
-      "perf1Y": 35.66,
+      "perf1Y": 36.79,
       "sparkline": [
         3060.0,
         3011.0,
@@ -7863,9 +7863,9 @@
         3178.0,
         3207.0,
         3203.0,
-        3160.0
+        null
       ],
-      "advValueB": 10.167,
+      "advValueB": 10.298,
       "advSharesM": 3.256,
       "sharesOutM": 788.3,
       "freeFloatPct": 96.7,
@@ -7942,7 +7942,7 @@
       "revenueGrowthYoY": 6.2,
       "epsGrowthYoY": 40.6,
       "belowBook": true,
-      "perf1Y": 3.89,
+      "perf1Y": 3.53,
       "sparkline": [
         1737.5,
         1709.5,
@@ -7963,9 +7963,9 @@
         1801.5,
         1827.5,
         1818.0,
-        1794.5
+        null
       ],
-      "advValueB": 12.512,
+      "advValueB": 12.518,
       "advSharesM": 6.986,
       "sharesOutM": 1462.66,
       "freeFloatPct": 100.0,
@@ -7975,7 +7975,7 @@
       "shortSharesM": 31.3,
       "shortDtc": 4.5,
       "shortReporters": 2,
-      "shortPctChange": 0.31,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 1.04,
@@ -7983,9 +7983,9 @@
       "marginRatio": 11.43,
       "marginAsOf": "2026-12-04",
       "pbrZ": -1.25,
-      "perZ": -0.58,
+      "perZ": -0.57,
       "roeZ": -0.92,
-      "valZ": -0.92,
+      "valZ": -0.91,
       "catalysts": [
         {
           "date": "2026-12-07",
@@ -8028,7 +8028,7 @@
       "revenueGrowthYoY": 11.8,
       "epsGrowthYoY": 98.5,
       "belowBook": false,
-      "perf1Y": 20.03,
+      "perf1Y": 20.88,
       "sparkline": [
         4345.0,
         4264.0,
@@ -8049,9 +8049,9 @@
         4470.0,
         4344.0,
         4267.0,
-        4337.0
+        null
       ],
-      "advValueB": 20.435,
+      "advValueB": 20.761,
       "advSharesM": 4.841,
       "sharesOutM": 950.33,
       "freeFloatPct": 96.1,
@@ -8135,7 +8135,7 @@
       "revenueGrowthYoY": 11.2,
       "epsGrowthYoY": 21.4,
       "belowBook": false,
-      "perf1Y": 27.69,
+      "perf1Y": 25.82,
       "sparkline": [
         1664.5,
         1671.5,
@@ -8156,9 +8156,9 @@
         1762.5,
         1778.0,
         1761.5,
-        1699.0
+        null
       ],
-      "advValueB": 8.783,
+      "advValueB": 8.953,
       "advSharesM": 4.994,
       "sharesOutM": 926.85,
       "freeFloatPct": 83.1,
@@ -8246,7 +8246,7 @@
       "change": -55.0,
       "changePercent": -1.92,
       "marketCapB": 804.71,
-      "per": 18.07,
+      "per": 17.84,
       "pbr": 1.51,
       "dividendYield": 2.5,
       "roe": 8.94,
@@ -8256,7 +8256,7 @@
       "revenueGrowthYoY": 9.1,
       "epsGrowthYoY": -22.9,
       "belowBook": false,
-      "perf1Y": -0.62,
+      "perf1Y": -0.17,
       "sparkline": [
         3132.0,
         2900.0,
@@ -8277,9 +8277,9 @@
         2849.5,
         2886.0,
         2863.5,
-        2802.5
+        null
       ],
-      "advValueB": 4.82,
+      "advValueB": 4.919,
       "advSharesM": 1.671,
       "sharesOutM": 287.14,
       "freeFloatPct": 74.3,
@@ -8297,7 +8297,7 @@
       "marginRatio": 1.41,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.62,
-      "perZ": -0.46,
+      "perZ": -0.47,
       "roeZ": -0.21,
       "valZ": -0.54,
       "catalysts": [],
@@ -8308,7 +8308,7 @@
         "value": 11,
         "cash": 0,
         "prof": 0,
-        "payout": 10,
+        "payout": 11,
         "float": 89
       },
       "activistCandidate": false
@@ -8334,7 +8334,7 @@
       "revenueGrowthYoY": 5.8,
       "epsGrowthYoY": 14.8,
       "belowBook": false,
-      "perf1Y": 34.22,
+      "perf1Y": 34.29,
       "sparkline": [
         3913.0,
         3925.0,
@@ -8355,9 +8355,9 @@
         4227.0,
         4236.0,
         4181.0,
-        4186.0
+        null
       ],
-      "advValueB": 12.96,
+      "advValueB": 13.034,
       "advSharesM": 3.185,
       "sharesOutM": 904.76,
       "freeFloatPct": 87.3,
@@ -8367,7 +8367,7 @@
       "shortSharesM": 31.88,
       "shortDtc": 10.0,
       "shortReporters": 4,
-      "shortPctChange": -0.7,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.2,
@@ -8401,7 +8401,7 @@
       "price": 4291.0,
       "change": -62.0,
       "changePercent": -1.42,
-      "marketCapB": 1714.76,
+      "marketCapB": 1714.79,
       "per": 34.38,
       "pbr": 2.74,
       "dividendYield": 1.4,
@@ -8412,7 +8412,7 @@
       "revenueGrowthYoY": 8.1,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 86.86,
+      "perf1Y": 91.55,
       "sparkline": [
         3876.0,
         3988.0,
@@ -8433,9 +8433,9 @@
         4401.0,
         4352.0,
         4350.0,
-        4291.0
+        null
       ],
-      "advValueB": 12.254,
+      "advValueB": 12.473,
       "advSharesM": 2.896,
       "sharesOutM": 399.62,
       "freeFloatPct": 94.9,
@@ -8445,7 +8445,7 @@
       "shortSharesM": 33.39,
       "shortDtc": 11.5,
       "shortReporters": 5,
-      "shortPctChange": 0.02,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.53,
@@ -8498,7 +8498,7 @@
       "revenueGrowthYoY": 2.5,
       "epsGrowthYoY": 20.9,
       "belowBook": false,
-      "perf1Y": 44.04,
+      "perf1Y": 43.26,
       "sparkline": [
         4295.0,
         4222.0,
@@ -8519,9 +8519,9 @@
         4725.0,
         4776.0,
         4782.0,
-        4748.0
+        null
       ],
-      "advValueB": 6.981,
+      "advValueB": 7.0,
       "advSharesM": 1.511,
       "sharesOutM": 271.18,
       "freeFloatPct": 94.5,
@@ -8598,7 +8598,7 @@
       "revenueGrowthYoY": 5.3,
       "epsGrowthYoY": -15.8,
       "belowBook": false,
-      "perf1Y": 22.0,
+      "perf1Y": 22.44,
       "sparkline": [
         1090.0,
         1094.5,
@@ -8619,9 +8619,9 @@
         1079.0,
         1089.5,
         1089.5,
-        1072.5
+        null
       ],
-      "advValueB": 6.08,
+      "advValueB": 6.2,
       "advSharesM": 5.515,
       "sharesOutM": 1720.8,
       "freeFloatPct": 67.4,
@@ -8676,7 +8676,7 @@
       "revenueGrowthYoY": 18.3,
       "epsGrowthYoY": 85.9,
       "belowBook": false,
-      "perf1Y": -12.31,
+      "perf1Y": -13.34,
       "sparkline": [
         2804.5,
         2770.0,
@@ -8697,9 +8697,9 @@
         2879.5,
         2941.5,
         3007.0,
-        3021.0
+        null
       ],
-      "advValueB": 17.996,
+      "advValueB": 17.823,
       "advSharesM": 6.306,
       "sharesOutM": 1822.07,
       "freeFloatPct": 100.0,
@@ -8743,7 +8743,7 @@
       "price": 7326.0,
       "change": -130.0,
       "changePercent": -1.74,
-      "marketCapB": 12056.86,
+      "marketCapB": 12055.5,
       "per": 23.93,
       "pbr": 5.77,
       "dividendYield": 1.8,
@@ -8754,7 +8754,7 @@
       "revenueGrowthYoY": 21.5,
       "epsGrowthYoY": 29.1,
       "belowBook": false,
-      "perf1Y": -9.46,
+      "perf1Y": -9.05,
       "sparkline": [
         7162.0,
         7146.0,
@@ -8775,11 +8775,11 @@
         7435.0,
         7454.0,
         7446.0,
-        7326.0
+        null
       ],
-      "advValueB": 17.671,
+      "advValueB": 17.687,
       "advSharesM": 2.424,
-      "sharesOutM": 1645.76,
+      "sharesOutM": 1645.58,
       "freeFloatPct": 38.9,
       "netCashB": 868.99,
       "netCashPct": 7.2,
@@ -8832,7 +8832,7 @@
       "revenueGrowthYoY": 19.4,
       "epsGrowthYoY": 15.1,
       "belowBook": false,
-      "perf1Y": 19.39,
+      "perf1Y": 18.98,
       "sparkline": [
         5010.0,
         5025.0,
@@ -8853,9 +8853,9 @@
         5654.0,
         5599.0,
         5579.0,
-        5503.0
+        null
       ],
-      "advValueB": 7.06,
+      "advValueB": 7.147,
       "advSharesM": 1.31,
       "sharesOutM": 281.89,
       "freeFloatPct": 96.6,
@@ -8910,7 +8910,7 @@
       "revenueGrowthYoY": 11.3,
       "epsGrowthYoY": -13.7,
       "belowBook": false,
-      "perf1Y": 46.62,
+      "perf1Y": 45.99,
       "sparkline": [
         11980.0,
         12055.0,
@@ -8931,9 +8931,9 @@
         13135.0,
         13315.0,
         13460.0,
-        13100.0
+        null
       ],
-      "advValueB": 14.622,
+      "advValueB": 14.594,
       "advSharesM": 1.151,
       "sharesOutM": 523.65,
       "freeFloatPct": 84.7,
@@ -8993,7 +8993,7 @@
       "change": -28.0,
       "changePercent": -0.8,
       "marketCapB": 2940.8,
-      "per": 12.0,
+      "per": 12.2,
       "pbr": 1.68,
       "dividendYield": 2.66,
       "roe": 15.18,
@@ -9003,7 +9003,7 @@
       "revenueGrowthYoY": 65.3,
       "epsGrowthYoY": -50.6,
       "belowBook": false,
-      "perf1Y": 30.2,
+      "perf1Y": 24.48,
       "sparkline": [
         3040.0,
         3056.0,
@@ -9024,9 +9024,9 @@
         3386.0,
         3441.0,
         3496.0,
-        3455.0
+        null
       ],
-      "advValueB": 10.62,
+      "advValueB": 10.298,
       "advSharesM": 3.239,
       "sharesOutM": 851.17,
       "freeFloatPct": 100.0,
@@ -9036,7 +9036,7 @@
       "shortSharesM": 6.39,
       "shortDtc": 2.0,
       "shortReporters": 1,
-      "shortPctChange": 0.06,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.34,
@@ -9070,7 +9070,7 @@
         "value": 11,
         "cash": 0,
         "prof": 0,
-        "payout": 36,
+        "payout": 35,
         "float": 100
       },
       "activistCandidate": false
@@ -9096,7 +9096,7 @@
       "revenueGrowthYoY": 2.1,
       "epsGrowthYoY": 29.3,
       "belowBook": false,
-      "perf1Y": 7.6,
+      "perf1Y": 8.03,
       "sparkline": [
         2511.0,
         2501.0,
@@ -9117,9 +9117,9 @@
         2714.5,
         2706.0,
         2711.5,
-        2645.5
+        null
       ],
-      "advValueB": 3.018,
+      "advValueB": 3.033,
       "advSharesM": 1.151,
       "sharesOutM": 523.59,
       "freeFloatPct": 44.8,
@@ -9129,7 +9129,7 @@
       "shortSharesM": 4.12,
       "shortDtc": 3.6,
       "shortReporters": 1,
-      "shortPctChange": null,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.11,
@@ -9174,7 +9174,7 @@
       "revenueGrowthYoY": 7.6,
       "epsGrowthYoY": 2.9,
       "belowBook": false,
-      "perf1Y": 18.18,
+      "perf1Y": 17.15,
       "sparkline": [
         3469.0,
         3524.0,
@@ -9195,9 +9195,9 @@
         3900.0,
         3942.0,
         3874.0,
-        3838.0
+        null
       ],
-      "advValueB": 15.617,
+      "advValueB": 15.753,
       "advSharesM": 4.175,
       "sharesOutM": 1196.08,
       "freeFloatPct": 99.9,
@@ -9252,7 +9252,7 @@
       "revenueGrowthYoY": 12.1,
       "epsGrowthYoY": -34.0,
       "belowBook": false,
-      "perf1Y": 54.4,
+      "perf1Y": 52.45,
       "sparkline": [
         2127.0,
         2071.0,
@@ -9273,9 +9273,9 @@
         2198.5,
         2205.5,
         2236.5,
-        2198.5
+        null
       ],
-      "advValueB": 5.34,
+      "advValueB": 5.474,
       "advSharesM": 2.496,
       "sharesOutM": 602.07,
       "freeFloatPct": 84.8,
@@ -9352,7 +9352,7 @@
       "revenueGrowthYoY": 13.7,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 7.55,
+      "perf1Y": 8.47,
       "sparkline": [
         2511.0,
         2516.0,
@@ -9373,9 +9373,9 @@
         2517.5,
         2529.0,
         2548.5,
-        2502.0
+        null
       ],
-      "advValueB": 16.585,
+      "advValueB": 16.794,
       "advSharesM": 6.524,
       "sharesOutM": 1475.23,
       "freeFloatPct": 98.0,
@@ -9445,7 +9445,7 @@
       "revenueGrowthYoY": 29.7,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": -29.85,
+      "perf1Y": -31.91,
       "sparkline": [
         1107.0,
         1075.0,
@@ -9466,9 +9466,9 @@
         1224.0,
         1163.0,
         1134.0,
-        1038.0
+        null
       ],
-      "advValueB": 1.033,
+      "advValueB": 1.001,
       "advSharesM": 0.923,
       "sharesOutM": 128.57,
       "freeFloatPct": 74.2,
@@ -9478,7 +9478,7 @@
       "shortSharesM": 1.68,
       "shortDtc": 1.8,
       "shortReporters": 2,
-      "shortPctChange": 0.04,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 1.84,
@@ -9512,7 +9512,7 @@
       "change": -13.0,
       "changePercent": -0.8,
       "marketCapB": 2154.76,
-      "per": 11.07,
+      "per": 11.25,
       "pbr": 1.03,
       "dividendYield": 2.97,
       "roe": 9.69,
@@ -9522,7 +9522,7 @@
       "revenueGrowthYoY": 15.4,
       "epsGrowthYoY": 5.6,
       "belowBook": false,
-      "perf1Y": 19.2,
+      "perf1Y": 17.36,
       "sparkline": [
         1580.5,
         1598.5,
@@ -9543,9 +9543,9 @@
         1721.0,
         1664.5,
         1633.0,
-        1615.5
+        null
       ],
-      "advValueB": 7.294,
+      "advValueB": 7.387,
       "advSharesM": 4.567,
       "sharesOutM": 1333.81,
       "freeFloatPct": 97.2,
@@ -9563,9 +9563,9 @@
       "marginRatio": 4.46,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.21,
-      "perZ": -0.31,
+      "perZ": -0.28,
       "roeZ": -0.28,
-      "valZ": -0.26,
+      "valZ": -0.24,
       "catalysts": [
         {
           "date": "2026-11-12",
@@ -9591,12 +9591,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 23,
+      "activistScore": 22,
       "activistSub": {
         "value": 25,
         "cash": 0,
         "prof": 0,
-        "payout": 34,
+        "payout": 33,
         "float": 100
       },
       "activistCandidate": false
@@ -9622,7 +9622,7 @@
       "revenueGrowthYoY": 12.5,
       "epsGrowthYoY": -64.1,
       "belowBook": true,
-      "perf1Y": 28.02,
+      "perf1Y": 28.9,
       "sparkline": [
         1051.0,
         1075.0,
@@ -9643,9 +9643,9 @@
         1148.5,
         1102.5,
         1103.0,
-        1107.5
+        null
       ],
-      "advValueB": 5.734,
+      "advValueB": 5.752,
       "advSharesM": 5.38,
       "sharesOutM": 1358.75,
       "freeFloatPct": 100.0,
@@ -9700,7 +9700,7 @@
       "nameJp": "住友化学",
       "sector": "Materials",
       "segment": "Prime",
-      "price": 472.3999938964844,
+      "price": 472.4,
       "change": 3.7,
       "changePercent": 0.79,
       "marketCapB": 785.35,
@@ -9714,7 +9714,7 @@
       "revenueGrowthYoY": 4.5,
       "epsGrowthYoY": -6.1,
       "belowBook": true,
-      "perf1Y": 2.09,
+      "perf1Y": 1.69,
       "sparkline": [
         503.0,
         512.8,
@@ -9735,9 +9735,9 @@
         489.5,
         471.0,
         469.7,
-        472.4
+        null
       ],
-      "advValueB": 5.516,
+      "advValueB": 5.569,
       "advSharesM": 11.376,
       "sharesOutM": 1662.47,
       "freeFloatPct": 98.0,
@@ -9800,7 +9800,7 @@
       "revenueGrowthYoY": 20.3,
       "epsGrowthYoY": 789.1,
       "belowBook": true,
-      "perf1Y": 7.52,
+      "perf1Y": 6.83,
       "sparkline": [
         2447.0,
         2497.0,
@@ -9821,9 +9821,9 @@
         2537.5,
         2483.0,
         2480.0,
-        2496.5
+        null
       ],
-      "advValueB": 3.193,
+      "advValueB": 3.226,
       "advSharesM": 1.292,
       "sharesOutM": 307.99,
       "freeFloatPct": 98.1,
@@ -9900,7 +9900,7 @@
       "revenueGrowthYoY": 27.8,
       "epsGrowthYoY": -91.9,
       "belowBook": true,
-      "perf1Y": 15.62,
+      "perf1Y": 18.16,
       "sparkline": [
         7500.0,
         7452.0,
@@ -9921,9 +9921,9 @@
         6622.0,
         6273.0,
         6323.0,
-        6464.0
+        null
       ],
-      "advValueB": 24.096,
+      "advValueB": 24.558,
       "advSharesM": 3.716,
       "sharesOutM": 268.49,
       "freeFloatPct": 94.5,
@@ -9982,7 +9982,7 @@
       "price": 1463.0,
       "change": 9.0,
       "changePercent": 0.62,
-      "marketCapB": 2131.45,
+      "marketCapB": 2124.57,
       "per": 19.23,
       "pbr": 1.15,
       "dividendYield": 1.37,
@@ -9993,7 +9993,7 @@
       "revenueGrowthYoY": 12.9,
       "epsGrowthYoY": 98.6,
       "belowBook": false,
-      "perf1Y": 48.0,
+      "perf1Y": 47.47,
       "sparkline": [
         1320.0,
         1391.5,
@@ -10014,14 +10014,14 @@
         1520.0,
         1477.0,
         1460.0,
-        1463.0
+        null
       ],
-      "advValueB": 9.724,
+      "advValueB": 9.89,
       "advSharesM": 6.982,
-      "sharesOutM": 1456.9,
-      "freeFloatPct": 99.9,
+      "sharesOutM": 1452.2,
+      "freeFloatPct": 100.3,
       "netCashB": -571.9,
-      "netCashPct": -26.8,
+      "netCashPct": -26.9,
       "shortPct": null,
       "shortSharesM": null,
       "shortDtc": null,
@@ -10093,7 +10093,7 @@
       "revenueGrowthYoY": 10.2,
       "epsGrowthYoY": 36.3,
       "belowBook": false,
-      "perf1Y": 24.29,
+      "perf1Y": 23.93,
       "sparkline": [
         4242.0,
         4154.0,
@@ -10114,9 +10114,9 @@
         4378.0,
         4367.0,
         4400.0,
-        4358.0
+        null
       ],
-      "advValueB": 17.166,
+      "advValueB": 17.458,
       "advSharesM": 3.964,
       "sharesOutM": 1234.12,
       "freeFloatPct": 97.3,
@@ -10126,7 +10126,7 @@
       "shortSharesM": 22.34,
       "shortDtc": 5.6,
       "shortReporters": 1,
-      "shortPctChange": 0.23,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.35,
@@ -10134,9 +10134,9 @@
       "marginRatio": 0.69,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.19,
-      "perZ": 0.83,
+      "perZ": 0.84,
       "roeZ": -0.07,
-      "valZ": 0.51,
+      "valZ": 0.52,
       "catalysts": [
         {
           "date": "2026-09-18",
@@ -10169,7 +10169,7 @@
       "change": 63.5,
       "changePercent": 5.2,
       "marketCapB": 735.48,
-      "per": 5.82,
+      "per": 6.58,
       "pbr": 1.67,
       "dividendYield": 2.8,
       "roe": 28.28,
@@ -10179,7 +10179,7 @@
       "revenueGrowthYoY": 17.5,
       "epsGrowthYoY": -9.2,
       "belowBook": false,
-      "perf1Y": -33.4,
+      "perf1Y": -31.97,
       "sparkline": [
         1752.5,
         1669.5,
@@ -10200,9 +10200,9 @@
         1424.5,
         1282.5,
         1224.5,
-        1285.5
+        null
       ],
-      "advValueB": 23.857,
+      "advValueB": 24.04,
       "advSharesM": 17.968,
       "sharesOutM": 572.14,
       "freeFloatPct": 96.7,
@@ -10212,7 +10212,7 @@
       "shortSharesM": 4.07,
       "shortDtc": 0.2,
       "shortReporters": 1,
-      "shortPctChange": -0.1,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 13.08,
@@ -10220,9 +10220,9 @@
       "marginRatio": 37.61,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.38,
-      "perZ": -1.01,
+      "perZ": -0.91,
       "roeZ": 1.34,
-      "valZ": -0.32,
+      "valZ": -0.27,
       "catalysts": [
         {
           "date": "2026-11-10",
@@ -10234,12 +10234,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 22,
+      "activistScore": 21,
       "activistSub": {
-        "value": 6,
+        "value": 5,
         "cash": 0,
         "prof": 0,
-        "payout": 67,
+        "payout": 63,
         "float": 100
       },
       "activistCandidate": false
@@ -10265,7 +10265,7 @@
       "revenueGrowthYoY": 13.9,
       "epsGrowthYoY": 6.0,
       "belowBook": false,
-      "perf1Y": 11.17,
+      "perf1Y": 10.51,
       "sparkline": [
         233.8,
         233.9,
@@ -10286,9 +10286,9 @@
         237.7,
         240.8,
         240.8,
-        241.0
+        null
       ],
-      "advValueB": 19.076,
+      "advValueB": 19.347,
       "advSharesM": 80.087,
       "sharesOutM": 47918.02,
       "freeFloatPct": 59.5,
@@ -10306,7 +10306,7 @@
       "marginRatio": 7.82,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.34,
-      "perZ": 0.34,
+      "perZ": 0.33,
       "roeZ": -0.13,
       "valZ": 0.34,
       "catalysts": [],
@@ -10343,7 +10343,7 @@
       "revenueGrowthYoY": -5.6,
       "epsGrowthYoY": -63.4,
       "belowBook": false,
-      "perf1Y": 8.49,
+      "perf1Y": 9.64,
       "sparkline": [
         2666.0,
         2537.5,
@@ -10364,9 +10364,9 @@
         2624.0,
         2626.0,
         2632.5,
-        2661.0
+        null
       ],
-      "advValueB": 2.389,
+      "advValueB": 2.366,
       "advSharesM": 0.918,
       "sharesOutM": 92.51,
       "freeFloatPct": 49.1,
@@ -10376,7 +10376,7 @@
       "shortSharesM": 6.14,
       "shortDtc": 6.7,
       "shortReporters": 5,
-      "shortPctChange": -0.77,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-03",
       "shortCandidate": false,
       "marginLongM": 1.16,
@@ -10429,7 +10429,7 @@
       "revenueGrowthYoY": 16.6,
       "epsGrowthYoY": 2.4,
       "belowBook": false,
-      "perf1Y": -13.54,
+      "perf1Y": -14.41,
       "sparkline": [
         2897.0,
         3038.0,
@@ -10450,9 +10450,9 @@
         3274.0,
         3236.0,
         3262.0,
-        3272.0
+        null
       ],
-      "advValueB": 7.161,
+      "advValueB": 7.278,
       "advSharesM": 2.26,
       "sharesOutM": 779.55,
       "freeFloatPct": 40.7,
@@ -10493,7 +10493,7 @@
       "nameJp": "LYコーポレーション",
       "sector": "Communication",
       "segment": "Prime",
-      "price": 506.20001220703125,
+      "price": 506.2,
       "change": -8.3,
       "changePercent": -1.61,
       "marketCapB": 3487.53,
@@ -10507,7 +10507,7 @@
       "revenueGrowthYoY": 11.5,
       "epsGrowthYoY": -61.1,
       "belowBook": false,
-      "perf1Y": 22.68,
+      "perf1Y": 24.16,
       "sparkline": [
         530.5,
         517.2,
@@ -10528,9 +10528,9 @@
         521.3,
         517.1,
         514.5,
-        506.2
+        null
       ],
-      "advValueB": 8.045,
+      "advValueB": 8.073,
       "advSharesM": 15.526,
       "sharesOutM": 6889.64,
       "freeFloatPct": 37.3,
@@ -10597,7 +10597,7 @@
       "change": -89.0,
       "changePercent": -2.06,
       "marketCapB": 1773.77,
-      "per": 25.44,
+      "per": 25.29,
       "pbr": 5.92,
       "dividendYield": 1.08,
       "roe": 25.78,
@@ -10607,7 +10607,7 @@
       "revenueGrowthYoY": 41.6,
       "epsGrowthYoY": 35.4,
       "belowBook": false,
-      "perf1Y": 16.42,
+      "perf1Y": 17.77,
       "sparkline": [
         4415.0,
         4389.0,
@@ -10628,9 +10628,9 @@
         4347.0,
         4359.0,
         4340.0,
-        4240.0
+        null
       ],
-      "advValueB": 10.069,
+      "advValueB": 10.196,
       "advSharesM": 2.279,
       "sharesOutM": 418.34,
       "freeFloatPct": 79.0,
@@ -10648,9 +10648,9 @@
       "marginRatio": 0.99,
       "marginAsOf": "2026-12-04",
       "pbrZ": 1.55,
-      "perZ": 1.21,
+      "perZ": 1.18,
       "roeZ": 1.33,
-      "valZ": 1.38,
+      "valZ": 1.36,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -10685,7 +10685,7 @@
       "revenueGrowthYoY": 39.6,
       "epsGrowthYoY": 75.1,
       "belowBook": false,
-      "perf1Y": 36.5,
+      "perf1Y": 38.46,
       "sparkline": [
         28975.0,
         28150.0,
@@ -10706,9 +10706,9 @@
         30470.0,
         30900.0,
         31430.0,
-        31070.0
+        null
       ],
-      "advValueB": 20.705,
+      "advValueB": 20.922,
       "advSharesM": 0.686,
       "sharesOutM": 135.56,
       "freeFloatPct": 70.4,
@@ -10761,7 +10761,7 @@
       "change": -75.0,
       "changePercent": -1.06,
       "marketCapB": 4507.17,
-      "per": 28.01,
+      "per": 28.07,
       "pbr": 4.82,
       "dividendYield": 0.68,
       "roe": 18.23,
@@ -10771,7 +10771,7 @@
       "revenueGrowthYoY": 16.5,
       "epsGrowthYoY": 20.3,
       "belowBook": false,
-      "perf1Y": 63.41,
+      "perf1Y": 65.88,
       "sparkline": [
         6649.0,
         6821.0,
@@ -10792,9 +10792,9 @@
         7228.0,
         7135.0,
         7131.0,
-        7031.0
+        null
       ],
-      "advValueB": 21.456,
+      "advValueB": 21.667,
       "advSharesM": 3.028,
       "sharesOutM": 641.04,
       "freeFloatPct": 83.5,
@@ -10812,7 +10812,7 @@
       "marginRatio": 2.15,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.95,
-      "perZ": 1.69,
+      "perZ": 1.7,
       "roeZ": 0.31,
       "valZ": 1.32,
       "catalysts": [],
@@ -10849,7 +10849,7 @@
       "revenueGrowthYoY": 19.2,
       "epsGrowthYoY": 24.1,
       "belowBook": true,
-      "perf1Y": 16.05,
+      "perf1Y": 16.27,
       "sparkline": [
         1245.5,
         1237.5,
@@ -10870,9 +10870,9 @@
         1267.0,
         1239.0,
         1258.0,
-        1240.5
+        null
       ],
-      "advValueB": 12.375,
+      "advValueB": 12.504,
       "advSharesM": 10.158,
       "sharesOutM": 2611.21,
       "freeFloatPct": 100.5,
@@ -10890,9 +10890,9 @@
       "marginRatio": 18.56,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.97,
-      "perZ": -1.29,
+      "perZ": -1.27,
       "roeZ": 0.45,
-      "valZ": -0.16,
+      "valZ": -0.15,
       "catalysts": [
         {
           "date": "2026-11-11",
@@ -10946,7 +10946,7 @@
       "change": -49.0,
       "changePercent": -1.43,
       "marketCapB": 3855.44,
-      "per": 7.76,
+      "per": 7.56,
       "pbr": 0.79,
       "dividendYield": 3.31,
       "roe": 11.17,
@@ -10956,7 +10956,7 @@
       "revenueGrowthYoY": -9.1,
       "epsGrowthYoY": 113.3,
       "belowBook": true,
-      "perf1Y": 7.42,
+      "perf1Y": 7.75,
       "sparkline": [
         3548.0,
         3571.0,
@@ -10977,9 +10977,9 @@
         3502.0,
         3460.0,
         3447.0,
-        3384.0
+        null
       ],
-      "advValueB": 17.883,
+      "advValueB": 18.132,
       "advSharesM": 5.199,
       "sharesOutM": 1139.32,
       "freeFloatPct": 73.6,
@@ -10989,7 +10989,7 @@
       "shortSharesM": 11.5,
       "shortDtc": 2.2,
       "shortReporters": 1,
-      "shortPctChange": 0.07,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 2.28,
@@ -10997,9 +10997,9 @@
       "marginRatio": 13.06,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.13,
-      "perZ": 0.1,
+      "perZ": 0.04,
       "roeZ": -0.83,
-      "valZ": 0.12,
+      "valZ": 0.09,
       "catalysts": [
         {
           "date": "2026-11-26",
@@ -11025,12 +11025,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 27,
+      "activistScore": 28,
       "activistSub": {
         "value": 38,
         "cash": 0,
         "prof": 0,
-        "payout": 49,
+        "payout": 50,
         "float": 87
       },
       "activistCandidate": false
@@ -11077,9 +11077,9 @@
         1573.0,
         1541.0,
         1542.0,
-        1531.0
+        null
       ],
-      "advValueB": 1.928,
+      "advValueB": 1.97,
       "advSharesM": 1.252,
       "sharesOutM": 256.03,
       "freeFloatPct": 57.8,
@@ -11097,9 +11097,9 @@
       "marginRatio": 22.06,
       "marginAsOf": "2026-12-04",
       "pbrZ": -1.65,
-      "perZ": -0.31,
+      "perZ": -0.29,
       "roeZ": -1.04,
-      "valZ": -0.98,
+      "valZ": -0.97,
       "catalysts": [
         {
           "date": "2026-11-12",
@@ -11113,7 +11113,7 @@
       "recentCatalyst": true,
       "activistScore": 43,
       "activistSub": {
-        "value": 71,
+        "value": 70,
         "cash": 29,
         "prof": 0,
         "payout": 60,
@@ -11128,7 +11128,7 @@
       "nameJp": "東京電力ホールディングス",
       "sector": "Utilities",
       "segment": "Prime",
-      "price": 413.8999938964844,
+      "price": 413.9,
       "change": -1.3,
       "changePercent": -0.31,
       "marketCapB": 663.35,
@@ -11142,7 +11142,7 @@
       "revenueGrowthYoY": 3.8,
       "epsGrowthYoY": -91.7,
       "belowBook": true,
-      "perf1Y": -33.83,
+      "perf1Y": -35.17,
       "sparkline": [
         446.4,
         448.3,
@@ -11163,9 +11163,9 @@
         453.5,
         421.8,
         415.2,
-        413.9
+        null
       ],
-      "advValueB": 10.986,
+      "advValueB": 11.004,
       "advSharesM": 25.409,
       "sharesOutM": 1602.69,
       "freeFloatPct": 94.3,
@@ -11175,7 +11175,7 @@
       "shortSharesM": 114.82,
       "shortDtc": 4.5,
       "shortReporters": 4,
-      "shortPctChange": 0.06,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 61.25,
@@ -11220,7 +11220,7 @@
       "revenueGrowthYoY": 12.5,
       "epsGrowthYoY": -65.7,
       "belowBook": true,
-      "perf1Y": 8.09,
+      "perf1Y": 9.05,
       "sparkline": [
         2669.0,
         2644.5,
@@ -11241,9 +11241,9 @@
         2761.5,
         2734.0,
         2698.0,
-        2681.0
+        null
       ],
-      "advValueB": 8.468,
+      "advValueB": 8.569,
       "advSharesM": 3.193,
       "sharesOutM": 1114.21,
       "freeFloatPct": 89.8,
@@ -11298,7 +11298,7 @@
       "revenueGrowthYoY": 18.1,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 10.67,
+      "perf1Y": 9.97,
       "sparkline": [
         2438.0,
         2464.5,
@@ -11319,9 +11319,9 @@
         2575.5,
         2537.5,
         2525.0,
-        2528.5
+        null
       ],
-      "advValueB": 8.405,
+      "advValueB": 8.508,
       "advSharesM": 3.377,
       "sharesOutM": 755.69,
       "freeFloatPct": 97.7,
@@ -11373,7 +11373,7 @@
       "change": -51.0,
       "changePercent": -0.71,
       "marketCapB": 2324.21,
-      "per": 12.64,
+      "per": 12.57,
       "pbr": 1.32,
       "dividendYield": 1.68,
       "roe": 11.6,
@@ -11383,7 +11383,7 @@
       "revenueGrowthYoY": 0.3,
       "epsGrowthYoY": 141.8,
       "belowBook": false,
-      "perf1Y": 19.71,
+      "perf1Y": 17.73,
       "sparkline": [
         6440.0,
         6471.0,
@@ -11404,9 +11404,9 @@
         7262.0,
         7234.0,
         7198.0,
-        7142.0
+        null
       ],
-      "advValueB": 8.619,
+      "advValueB": 8.622,
       "advSharesM": 1.26,
       "sharesOutM": 325.43,
       "freeFloatPct": 90.3,
@@ -11424,7 +11424,7 @@
       "marginRatio": 2.67,
       "marginAsOf": "2026-12-04",
       "pbrZ": 1.62,
-      "perZ": 0.1,
+      "perZ": 0.09,
       "roeZ": 1.24,
       "valZ": 0.86,
       "catalysts": [
@@ -11483,7 +11483,7 @@
       "revenueGrowthYoY": 12.1,
       "epsGrowthYoY": -30.8,
       "belowBook": false,
-      "perf1Y": 17.93,
+      "perf1Y": 17.42,
       "sparkline": [
         5773.0,
         5780.0,
@@ -11504,9 +11504,9 @@
         6243.0,
         6244.0,
         6223.0,
-        6143.0
+        null
       ],
-      "advValueB": 5.483,
+      "advValueB": 5.475,
       "advSharesM": 0.921,
       "sharesOutM": 375.07,
       "freeFloatPct": 100.3,
@@ -11516,7 +11516,7 @@
       "shortSharesM": 1.95,
       "shortDtc": 2.1,
       "shortReporters": 1,
-      "shortPctChange": null,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.1,
@@ -11524,7 +11524,7 @@
       "marginRatio": 1.25,
       "marginAsOf": "2026-12-04",
       "pbrZ": 1.46,
-      "perZ": 1.0,
+      "perZ": 1.01,
       "roeZ": -0.39,
       "valZ": 1.23,
       "catalysts": [
@@ -11576,14 +11576,14 @@
       "per": 16.45,
       "pbr": 1.73,
       "dividendYield": 1.26,
-      "roe": 13.28,
-      "roa": 3.34,
-      "operatingMargin": 22.05,
-      "debtToEquity": 1.28,
-      "revenueGrowthYoY": 18.5,
+      "roe": 11.01,
+      "roa": 3.06,
+      "operatingMargin": 21.73,
+      "debtToEquity": 1.31,
+      "revenueGrowthYoY": -0.9,
       "epsGrowthYoY": 32.2,
       "belowBook": false,
-      "perf1Y": 4.79,
+      "perf1Y": 6.78,
       "sparkline": [
         4042.0,
         3995.0,
@@ -11604,14 +11604,14 @@
         4072.0,
         3983.0,
         4003.0,
-        3984.0
+        null
       ],
-      "advValueB": 19.738,
+      "advValueB": 19.597,
       "advSharesM": 4.883,
       "sharesOutM": 1193.85,
-      "freeFloatPct": 95.5,
-      "netCashB": -2304.74,
-      "netCashPct": -48.5,
+      "freeFloatPct": 97.6,
+      "netCashB": -3597.55,
+      "netCashPct": -75.6,
       "shortPct": null,
       "shortSharesM": null,
       "shortDtc": null,
@@ -11625,7 +11625,7 @@
       "marginAsOf": "2026-12-04",
       "pbrZ": 1.64,
       "perZ": 1.47,
-      "roeZ": 1.19,
+      "roeZ": 0.36,
       "valZ": 1.55,
       "catalysts": [
         {
@@ -11683,7 +11683,7 @@
       "revenueGrowthYoY": 8.6,
       "epsGrowthYoY": 133.7,
       "belowBook": false,
-      "perf1Y": -15.79,
+      "perf1Y": -14.16,
       "sparkline": [
         1556.0,
         1548.0,
@@ -11704,9 +11704,9 @@
         1522.5,
         1503.5,
         1515.0,
-        1505.0
+        null
       ],
-      "advValueB": 14.195,
+      "advValueB": 14.431,
       "advSharesM": 9.154,
       "sharesOutM": 2692.32,
       "freeFloatPct": 98.4,
@@ -11725,7 +11725,7 @@
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.31,
       "perZ": 1.01,
-      "roeZ": -1.33,
+      "roeZ": -1.34,
       "valZ": 0.35,
       "catalysts": [
         {
@@ -11776,7 +11776,7 @@
       "revenueGrowthYoY": 3.4,
       "epsGrowthYoY": 24.3,
       "belowBook": false,
-      "perf1Y": -7.6,
+      "perf1Y": -7.09,
       "sparkline": [
         3294.0,
         3447.0,
@@ -11797,9 +11797,9 @@
         3534.0,
         3455.0,
         3500.0,
-        3471.0
+        null
       ],
-      "advValueB": 12.596,
+      "advValueB": 12.809,
       "advSharesM": 3.617,
       "sharesOutM": 923.68,
       "freeFloatPct": 91.8,
@@ -11818,7 +11818,7 @@
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.23,
       "perZ": 0.28,
-      "roeZ": -0.57,
+      "roeZ": -0.45,
       "valZ": 0.03,
       "catalysts": [
         {
@@ -11862,7 +11862,7 @@
       "revenueGrowthYoY": -15.3,
       "epsGrowthYoY": -65.2,
       "belowBook": true,
-      "perf1Y": -19.71,
+      "perf1Y": -18.42,
       "sparkline": [
         1190.5,
         1175.0,
@@ -11883,9 +11883,9 @@
         1178.5,
         1164.5,
         1165.0,
-        1174.0
+        null
       ],
-      "advValueB": 3.55,
+      "advValueB": 3.595,
       "advSharesM": 2.976,
       "sharesOutM": 714.27,
       "freeFloatPct": 81.9,
@@ -11904,7 +11904,7 @@
       "marginAsOf": "2026-12-04",
       "pbrZ": -1.43,
       "perZ": -1.0,
-      "roeZ": -0.88,
+      "roeZ": -0.82,
       "valZ": -1.21,
       "catalysts": [],
       "reformDisclosed": null,
@@ -11929,7 +11929,7 @@
       "price": 1917.0,
       "change": -18.5,
       "changePercent": -0.96,
-      "marketCapB": 1455.86,
+      "marketCapB": 1455.62,
       "per": 11.82,
       "pbr": 1.53,
       "dividendYield": 3.81,
@@ -11940,7 +11940,7 @@
       "revenueGrowthYoY": 27.4,
       "epsGrowthYoY": 23.9,
       "belowBook": false,
-      "perf1Y": 13.8,
+      "perf1Y": 15.01,
       "sparkline": [
         1936.5,
         1910.0,
@@ -11961,11 +11961,11 @@
         1960.5,
         1939.0,
         1938.0,
-        1917.0
+        null
       ],
-      "advValueB": 4.835,
+      "advValueB": 4.875,
       "advSharesM": 2.467,
-      "sharesOutM": 759.45,
+      "sharesOutM": 759.32,
       "freeFloatPct": 87.7,
       "netCashB": -2080.15,
       "netCashPct": -142.9,
@@ -11973,7 +11973,7 @@
       "shortSharesM": 13.01,
       "shortDtc": 5.3,
       "shortReporters": 2,
-      "shortPctChange": 0.21,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.47,
@@ -11982,7 +11982,7 @@
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.89,
       "perZ": -0.56,
-      "roeZ": 1.27,
+      "roeZ": 1.69,
       "valZ": 0.16,
       "catalysts": [
         {
@@ -12047,7 +12047,7 @@
       "revenueGrowthYoY": 32.2,
       "epsGrowthYoY": 55.6,
       "belowBook": false,
-      "perf1Y": -3.01,
+      "perf1Y": -1.83,
       "sparkline": [
         3369.0,
         3338.0,
@@ -12068,9 +12068,9 @@
         3335.0,
         3292.0,
         3324.0,
-        3325.0
+        null
       ],
-      "advValueB": 2.904,
+      "advValueB": 2.89,
       "advSharesM": 0.868,
       "sharesOutM": 207.14,
       "freeFloatPct": 99.8,
@@ -12089,7 +12089,7 @@
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.57,
       "perZ": -1.19,
-      "roeZ": 0.31,
+      "roeZ": 0.57,
       "valZ": -0.88,
       "catalysts": [],
       "reformDisclosed": null,
@@ -12125,7 +12125,7 @@
       "revenueGrowthYoY": 9.7,
       "epsGrowthYoY": -21.4,
       "belowBook": false,
-      "perf1Y": -7.52,
+      "perf1Y": -6.01,
       "sparkline": [
         1060.5,
         1073.0,
@@ -12146,9 +12146,9 @@
         1100.0,
         1105.0,
         1119.0,
-        1109.0
+        null
       ],
-      "advValueB": 2.138,
+      "advValueB": 2.173,
       "advSharesM": 1.93,
       "sharesOutM": 303.38,
       "freeFloatPct": 97.3,
@@ -12203,7 +12203,7 @@
       "revenueGrowthYoY": 9.4,
       "epsGrowthYoY": 29.9,
       "belowBook": false,
-      "perf1Y": 33.19,
+      "perf1Y": 32.97,
       "sparkline": [
         5122.0,
         5177.0,
@@ -12224,9 +12224,9 @@
         5768.0,
         5749.0,
         5691.0,
-        5579.0
+        null
       ],
-      "advValueB": 2.24,
+      "advValueB": 2.262,
       "advSharesM": 0.419,
       "sharesOutM": 114.14,
       "freeFloatPct": 88.9,
@@ -12236,7 +12236,7 @@
       "shortSharesM": 0.95,
       "shortDtc": 2.3,
       "shortReporters": 1,
-      "shortPctChange": 0.07,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.02,
@@ -12317,7 +12317,7 @@
       "revenueGrowthYoY": 18.6,
       "epsGrowthYoY": 52.1,
       "belowBook": false,
-      "perf1Y": -16.87,
+      "perf1Y": -18.46,
       "sparkline": [
         11410.0,
         11930.0,
@@ -12338,9 +12338,9 @@
         11870.0,
         11490.0,
         11355.0,
-        11430.0
+        null
       ],
-      "advValueB": 13.578,
+      "advValueB": 13.888,
       "advSharesM": 1.174,
       "sharesOutM": 162.99,
       "freeFloatPct": 92.4,
@@ -12417,7 +12417,7 @@
       "revenueGrowthYoY": 11.8,
       "epsGrowthYoY": -3.5,
       "belowBook": false,
-      "perf1Y": 7.57,
+      "perf1Y": 7.13,
       "sparkline": [
         3112.0,
         3136.0,
@@ -12438,9 +12438,9 @@
         3529.0,
         3459.0,
         3397.0,
-        3378.0
+        null
       ],
-      "advValueB": 11.848,
+      "advValueB": 12.057,
       "advSharesM": 3.548,
       "sharesOutM": 685.49,
       "freeFloatPct": 94.3,
@@ -12493,7 +12493,7 @@
       "change": -19.5,
       "changePercent": -0.88,
       "marketCapB": 1478.48,
-      "per": 7.95,
+      "per": 7.94,
       "pbr": 1.41,
       "dividendYield": 4.29,
       "roe": 19.17,
@@ -12503,7 +12503,7 @@
       "revenueGrowthYoY": 27.2,
       "epsGrowthYoY": 50.5,
       "belowBook": false,
-      "perf1Y": -17.83,
+      "perf1Y": -17.56,
       "sparkline": [
         2160.0,
         2175.5,
@@ -12524,9 +12524,9 @@
         2284.5,
         2221.0,
         2218.5,
-        2202.0
+        null
       ],
-      "advValueB": 8.504,
+      "advValueB": 8.684,
       "advSharesM": 3.894,
       "sharesOutM": 671.42,
       "freeFloatPct": 83.7,
@@ -12628,7 +12628,7 @@
       "change": -23.5,
       "changePercent": -0.93,
       "marketCapB": 666.72,
-      "per": 10.12,
+      "per": 10.19,
       "pbr": 1.14,
       "dividendYield": 3.97,
       "roe": 11.94,
@@ -12638,7 +12638,7 @@
       "revenueGrowthYoY": -6.3,
       "epsGrowthYoY": 26.2,
       "belowBook": false,
-      "perf1Y": -14.73,
+      "perf1Y": -14.96,
       "sparkline": [
         2738.5,
         2710.0,
@@ -12659,9 +12659,9 @@
         2540.5,
         2530.5,
         2550.0,
-        2517.0
+        null
       ],
-      "advValueB": 2.458,
+      "advValueB": 2.513,
       "advSharesM": 0.94,
       "sharesOutM": 264.89,
       "freeFloatPct": 90.0,
@@ -12690,7 +12690,7 @@
         "value": 19,
         "cash": 0,
         "prof": 0,
-        "payout": 20,
+        "payout": 19,
         "float": 100
       },
       "activistCandidate": false
@@ -12716,7 +12716,7 @@
       "revenueGrowthYoY": -4.1,
       "epsGrowthYoY": -19.4,
       "belowBook": false,
-      "perf1Y": -18.0,
+      "perf1Y": -17.71,
       "sparkline": [
         4823.0,
         4770.0,
@@ -12737,9 +12737,9 @@
         4888.0,
         4707.0,
         4701.0,
-        4675.0
+        null
       ],
-      "advValueB": 11.32,
+      "advValueB": 11.454,
       "advSharesM": 2.382,
       "sharesOutM": 460.76,
       "freeFloatPct": 92.5,
@@ -12757,9 +12757,9 @@
       "marginRatio": 21.93,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.19,
-      "perZ": -0.28,
+      "perZ": -0.27,
       "roeZ": 0.07,
-      "valZ": -0.24,
+      "valZ": -0.23,
       "catalysts": [
         {
           "date": "2026-11-11",
@@ -12802,7 +12802,7 @@
       "revenueGrowthYoY": 12.4,
       "epsGrowthYoY": 8.7,
       "belowBook": true,
-      "perf1Y": -10.04,
+      "perf1Y": -10.28,
       "sparkline": [
         2286.0,
         2262.5,
@@ -12823,9 +12823,9 @@
         2313.0,
         2304.5,
         2316.5,
-        2296.0
+        null
       ],
-      "advValueB": 9.249,
+      "advValueB": 9.345,
       "advSharesM": 3.967,
       "sharesOutM": 1239.08,
       "freeFloatPct": 97.5,
@@ -12888,7 +12888,7 @@
       "revenueGrowthYoY": -5.8,
       "epsGrowthYoY": -2.4,
       "belowBook": true,
-      "perf1Y": -1.06,
+      "perf1Y": -1.26,
       "sparkline": [
         3535.0,
         3507.0,
@@ -12909,9 +12909,9 @@
         3400.0,
         3376.0,
         3372.0,
-        3342.0
+        null
       ],
-      "advValueB": 10.16,
+      "advValueB": 10.172,
       "advSharesM": 2.929,
       "sharesOutM": 648.4,
       "freeFloatPct": 94.3,
@@ -12929,7 +12929,7 @@
       "marginRatio": 1.84,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.38,
-      "perZ": -0.42,
+      "perZ": -0.41,
       "roeZ": 0.01,
       "valZ": -0.4,
       "catalysts": [
@@ -12964,7 +12964,7 @@
       "change": 6.5,
       "changePercent": 0.31,
       "marketCapB": 505.33,
-      "per": 7.75,
+      "per": 7.81,
       "pbr": 1.13,
       "dividendYield": 2.49,
       "roe": 15.02,
@@ -12974,7 +12974,7 @@
       "revenueGrowthYoY": -4.9,
       "epsGrowthYoY": 277.7,
       "belowBook": false,
-      "perf1Y": 11.49,
+      "perf1Y": 10.95,
       "sparkline": [
         2167.0,
         2243.0,
@@ -12995,9 +12995,9 @@
         2162.5,
         2077.0,
         2091.5,
-        2087.5
+        null
       ],
-      "advValueB": 2.746,
+      "advValueB": 2.787,
       "advSharesM": 1.322,
       "sharesOutM": 242.08,
       "freeFloatPct": 91.5,
@@ -13015,7 +13015,7 @@
       "marginRatio": 13.54,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.32,
-      "perZ": -0.44,
+      "perZ": -0.43,
       "roeZ": 0.38,
       "valZ": -0.38,
       "catalysts": [],
@@ -13041,7 +13041,7 @@
       "price": 2400.5,
       "change": -18.0,
       "changePercent": -0.74,
-      "marketCapB": 671.22,
+      "marketCapB": 664.14,
       "per": 16.94,
       "pbr": 1.28,
       "dividendYield": 2.58,
@@ -13052,7 +13052,7 @@
       "revenueGrowthYoY": 3.8,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 32.41,
+      "perf1Y": 31.69,
       "sparkline": [
         2380.5,
         2341.0,
@@ -13073,12 +13073,12 @@
         2423.5,
         2446.0,
         2427.0,
-        2400.5
+        null
       ],
-      "advValueB": 2.985,
+      "advValueB": 3.023,
       "advSharesM": 1.239,
-      "sharesOutM": 279.62,
-      "freeFloatPct": 90.1,
+      "sharesOutM": 276.67,
+      "freeFloatPct": 91.0,
       "netCashB": 5.29,
       "netCashPct": 0.8,
       "shortPct": null,
@@ -13145,7 +13145,7 @@
       "revenueGrowthYoY": 4.3,
       "epsGrowthYoY": -40.0,
       "belowBook": false,
-      "perf1Y": -7.95,
+      "perf1Y": -7.41,
       "sparkline": [
         1970.0,
         1924.5,
@@ -13166,9 +13166,9 @@
         2044.0,
         2050.0,
         2048.5,
-        2033.0
+        null
       ],
-      "advValueB": 2.922,
+      "advValueB": 2.927,
       "advSharesM": 1.447,
       "sharesOutM": 269.31,
       "freeFloatPct": 99.4,
@@ -13178,7 +13178,7 @@
       "shortSharesM": 1.68,
       "shortDtc": 1.2,
       "shortReporters": 1,
-      "shortPctChange": -0.02,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.16,
@@ -13252,7 +13252,7 @@
       "revenueGrowthYoY": 8.3,
       "epsGrowthYoY": 2.2,
       "belowBook": false,
-      "perf1Y": -22.69,
+      "perf1Y": -21.9,
       "sparkline": [
         1886.0,
         1843.0,
@@ -13273,12 +13273,12 @@
         1709.5,
         1688.5,
         1710.0,
-        1731.0
+        null
       ],
-      "advValueB": 4.64,
+      "advValueB": 4.652,
       "advSharesM": 2.634,
       "sharesOutM": 664.65,
-      "freeFloatPct": 49.6,
+      "freeFloatPct": 49.7,
       "netCashB": 109.89,
       "netCashPct": 9.6,
       "shortPct": 1.79,
@@ -13380,7 +13380,7 @@
       "revenueGrowthYoY": -4.7,
       "epsGrowthYoY": -30.5,
       "belowBook": false,
-      "perf1Y": 37.16,
+      "perf1Y": 36.09,
       "sparkline": [
         2193.0,
         2036.0,
@@ -13401,9 +13401,9 @@
         2138.0,
         2187.5,
         2188.0,
-        2157.0
+        null
       ],
-      "advValueB": 2.695,
+      "advValueB": 2.748,
       "advSharesM": 1.217,
       "sharesOutM": 389.87,
       "freeFloatPct": 100.0,
@@ -13479,7 +13479,7 @@
       "revenueGrowthYoY": 15.5,
       "epsGrowthYoY": 423.4,
       "belowBook": false,
-      "perf1Y": 80.74,
+      "perf1Y": 79.01,
       "sparkline": [
         2881.5,
         2775.0,
@@ -13500,9 +13500,9 @@
         2825.0,
         2836.5,
         2792.5,
-        2819.5
+        null
       ],
-      "advValueB": 1.609,
+      "advValueB": 1.638,
       "advSharesM": 0.58,
       "sharesOutM": 191.44,
       "freeFloatPct": 68.5,
@@ -13512,7 +13512,7 @@
       "shortSharesM": 15.44,
       "shortDtc": 26.6,
       "shortReporters": 3,
-      "shortPctChange": 0.12,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.09,
@@ -13572,7 +13572,7 @@
       "revenueGrowthYoY": null,
       "epsGrowthYoY": 37.5,
       "belowBook": true,
-      "perf1Y": 5.15,
+      "perf1Y": 5.02,
       "sparkline": [
         5154.0,
         5255.0,
@@ -13593,9 +13593,9 @@
         5130.0,
         5017.0,
         4998.0,
-        5009.0
+        null
       ],
-      "advValueB": 5.174,
+      "advValueB": 5.282,
       "advSharesM": 1.034,
       "sharesOutM": 208.03,
       "freeFloatPct": 96.4,
@@ -13650,7 +13650,7 @@
       "revenueGrowthYoY": 6.4,
       "epsGrowthYoY": -22.3,
       "belowBook": false,
-      "perf1Y": 26.67,
+      "perf1Y": 26.94,
       "sparkline": [
         2126.0,
         2279.0,
@@ -13671,9 +13671,9 @@
         2303.0,
         2336.0,
         2360.5,
-        2340.0
+        null
       ],
-      "advValueB": 3.106,
+      "advValueB": 3.132,
       "advSharesM": 1.344,
       "sharesOutM": 250.67,
       "freeFloatPct": 89.1,
@@ -13728,7 +13728,7 @@
       "revenueGrowthYoY": -1.6,
       "epsGrowthYoY": -0.4,
       "belowBook": false,
-      "perf1Y": 38.96,
+      "perf1Y": 39.88,
       "sparkline": [
         3000.0,
         3016.0,
@@ -13749,9 +13749,9 @@
         3183.0,
         3171.0,
         3071.0,
-        3040.0
+        null
       ],
-      "advValueB": 5.005,
+      "advValueB": 4.948,
       "advSharesM": 1.599,
       "sharesOutM": 244.33,
       "freeFloatPct": 79.6,
@@ -13761,7 +13761,7 @@
       "shortSharesM": 14.14,
       "shortDtc": 8.8,
       "shortReporters": 6,
-      "shortPctChange": 0.46,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 0.1,
@@ -13806,7 +13806,7 @@
       "revenueGrowthYoY": 6.4,
       "epsGrowthYoY": 3.5,
       "belowBook": false,
-      "perf1Y": -11.07,
+      "perf1Y": -10.13,
       "sparkline": [
         1169.5,
         1152.0,
@@ -13827,9 +13827,9 @@
         1165.5,
         1163.0,
         1149.0,
-        1138.0
+        null
       ],
-      "advValueB": 3.278,
+      "advValueB": 3.272,
       "advSharesM": 2.76,
       "sharesOutM": 865.49,
       "freeFloatPct": 45.5,
@@ -13896,7 +13896,7 @@
       "change": 0.5,
       "changePercent": 0.03,
       "marketCapB": 1247.01,
-      "per": 15.14,
+      "per": 15.45,
       "pbr": 2.07,
       "dividendYield": 2.44,
       "roe": 14.1,
@@ -13906,7 +13906,7 @@
       "revenueGrowthYoY": 3.6,
       "epsGrowthYoY": 43.7,
       "belowBook": false,
-      "perf1Y": 52.85,
+      "perf1Y": 53.7,
       "sparkline": [
         1721.5,
         1730.0,
@@ -13927,9 +13927,9 @@
         1892.0,
         1830.5,
         1814.0,
-        1806.0
+        null
       ],
-      "advValueB": 6.739,
+      "advValueB": 6.725,
       "advSharesM": 3.663,
       "sharesOutM": 690.48,
       "freeFloatPct": 91.4,
@@ -13947,7 +13947,7 @@
       "marginRatio": 1.01,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.02,
-      "perZ": -0.29,
+      "perZ": -0.27,
       "roeZ": 0.12,
       "valZ": -0.15,
       "catalysts": [
@@ -13980,7 +13980,7 @@
         "value": 3,
         "cash": 5,
         "prof": 0,
-        "payout": 26,
+        "payout": 25,
         "float": 100
       },
       "activistCandidate": false
@@ -14006,7 +14006,7 @@
       "revenueGrowthYoY": 4.7,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 35.7,
+      "perf1Y": 35.8,
       "sparkline": [
         1770.5,
         1816.0,
@@ -14027,9 +14027,9 @@
         1817.5,
         1779.0,
         1769.5,
-        1777.0
+        null
       ],
-      "advValueB": 1.022,
+      "advValueB": 1.039,
       "advSharesM": 0.582,
       "sharesOutM": 193.07,
       "freeFloatPct": 76.8,
@@ -14084,7 +14084,7 @@
       "revenueGrowthYoY": 9.7,
       "epsGrowthYoY": 213.0,
       "belowBook": true,
-      "perf1Y": 15.18,
+      "perf1Y": 15.66,
       "sparkline": [
         1920.5,
         1945.5,
@@ -14105,9 +14105,9 @@
         1810.5,
         1788.0,
         1802.5,
-        1822.0
+        null
       ],
-      "advValueB": 3.095,
+      "advValueB": 3.164,
       "advSharesM": 1.681,
       "sharesOutM": 301.3,
       "freeFloatPct": 99.9,
@@ -14125,9 +14125,9 @@
       "marginRatio": 3.94,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.48,
-      "perZ": 1.02,
+      "perZ": 1.03,
       "roeZ": null,
-      "valZ": 0.27,
+      "valZ": 0.28,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -14161,7 +14161,7 @@
       "revenueGrowthYoY": 18.6,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 58.57,
+      "perf1Y": 59.08,
       "sparkline": [
         1911.0,
         2089.0,
@@ -14182,9 +14182,9 @@
         2496.0,
         2246.0,
         2220.0,
-        2286.5
+        null
       ],
-      "advValueB": 29.022,
+      "advValueB": 29.23,
       "advSharesM": 13.814,
       "sharesOutM": 349.73,
       "freeFloatPct": 100.0,
@@ -14194,7 +14194,7 @@
       "shortSharesM": 8.62,
       "shortDtc": 0.6,
       "shortReporters": 3,
-      "shortPctChange": 0.27,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 3.55,
@@ -14232,7 +14232,7 @@
       "nameJp": "王子ホールディングス",
       "sector": "Materials",
       "segment": "Prime",
-      "price": 851.2999877929688,
+      "price": 851.3,
       "change": 10.4,
       "changePercent": 1.24,
       "marketCapB": 723.62,
@@ -14246,7 +14246,7 @@
       "revenueGrowthYoY": 7.0,
       "epsGrowthYoY": -42.5,
       "belowBook": true,
-      "perf1Y": 1.74,
+      "perf1Y": 3.99,
       "sparkline": [
         830.2,
         820.2,
@@ -14267,9 +14267,9 @@
         834.1,
         840.5,
         840.2,
-        851.3
+        null
       ],
-      "advValueB": 2.971,
+      "advValueB": 2.98,
       "advSharesM": 3.567,
       "sharesOutM": 850.02,
       "freeFloatPct": 89.8,
@@ -14332,7 +14332,7 @@
       "revenueGrowthYoY": 7.2,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 7.8,
+      "perf1Y": 8.39,
       "sparkline": [
         1221.0,
         1216.0,
@@ -14353,9 +14353,9 @@
         1204.0,
         1199.0,
         1202.0,
-        1228.0
+        null
       ],
-      "advValueB": 0.67,
+      "advValueB": 0.673,
       "advSharesM": 0.549,
       "sharesOutM": 115.33,
       "freeFloatPct": 86.1,
@@ -14365,7 +14365,7 @@
       "shortSharesM": 4.04,
       "shortDtc": 7.4,
       "shortReporters": 2,
-      "shortPctChange": 0.05,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.27,
@@ -14418,7 +14418,7 @@
       "revenueGrowthYoY": null,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 114.65,
+      "perf1Y": 111.08,
       "sparkline": [
         12000.0,
         12580.0,
@@ -14439,9 +14439,9 @@
         15620.0,
         14060.0,
         13205.0,
-        13735.0
+        null
       ],
-      "advValueB": 59.189,
+      "advValueB": 59.16,
       "advSharesM": 4.545,
       "sharesOutM": 189.71,
       "freeFloatPct": 100.2,
@@ -14459,7 +14459,7 @@
       "marginRatio": 2.2,
       "marginAsOf": "2026-12-04",
       "pbrZ": 1.95,
-      "perZ": 4.48,
+      "perZ": 4.49,
       "roeZ": 0.4,
       "valZ": 3.22,
       "catalysts": [
@@ -14504,7 +14504,7 @@
       "revenueGrowthYoY": 10.9,
       "epsGrowthYoY": 4.1,
       "belowBook": false,
-      "perf1Y": 27.4,
+      "perf1Y": 26.79,
       "sparkline": [
         6884.0,
         7015.0,
@@ -14525,9 +14525,9 @@
         6933.0,
         6623.0,
         6565.0,
-        6603.0
+        null
       ],
-      "advValueB": 5.547,
+      "advValueB": 5.554,
       "advSharesM": 0.826,
       "sharesOutM": 133.4,
       "freeFloatPct": 97.1,
@@ -14537,7 +14537,7 @@
       "shortSharesM": 0.77,
       "shortDtc": 0.9,
       "shortReporters": 1,
-      "shortPctChange": -0.06,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.07,
@@ -14597,7 +14597,7 @@
       "revenueGrowthYoY": 13.5,
       "epsGrowthYoY": -33.5,
       "belowBook": true,
-      "perf1Y": -12.54,
+      "perf1Y": -12.45,
       "sparkline": [
         3785.0,
         3867.0,
@@ -14618,9 +14618,9 @@
         3766.0,
         3615.0,
         3586.0,
-        3649.0
+        null
       ],
-      "advValueB": 1.653,
+      "advValueB": 1.67,
       "advSharesM": 0.457,
       "sharesOutM": 71.11,
       "freeFloatPct": 92.8,
@@ -14630,7 +14630,7 @@
       "shortSharesM": 2.72,
       "shortDtc": 6.0,
       "shortReporters": 4,
-      "shortPctChange": -0.49,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 1.59,
@@ -14683,7 +14683,7 @@
       "revenueGrowthYoY": 8.9,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 6.47,
+      "perf1Y": 6.39,
       "sparkline": [
         2953.0,
         2974.5,
@@ -14704,9 +14704,9 @@
         2903.0,
         2819.5,
         2796.5,
-        2856.5
+        null
       ],
-      "advValueB": 1.526,
+      "advValueB": 1.552,
       "advSharesM": 0.54,
       "sharesOutM": 86.17,
       "freeFloatPct": 96.8,
@@ -14716,7 +14716,7 @@
       "shortSharesM": 1.43,
       "shortDtc": 2.6,
       "shortReporters": 2,
-      "shortPctChange": 0.5,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.46,
@@ -14769,7 +14769,7 @@
       "revenueGrowthYoY": 30.3,
       "epsGrowthYoY": 291.3,
       "belowBook": true,
-      "perf1Y": -12.22,
+      "perf1Y": -12.74,
       "sparkline": [
         1698.0,
         1726.5,
@@ -14790,9 +14790,9 @@
         1740.0,
         1698.0,
         1685.0,
-        1707.5
+        null
       ],
-      "advValueB": 8.498,
+      "advValueB": 8.761,
       "advSharesM": 4.994,
       "sharesOutM": 361.53,
       "freeFloatPct": 92.9,
@@ -14802,7 +14802,7 @@
       "shortSharesM": 3.33,
       "shortDtc": 0.7,
       "shortReporters": 1,
-      "shortPctChange": -0.04,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 1.34,
@@ -14855,7 +14855,7 @@
       "revenueGrowthYoY": 9.4,
       "epsGrowthYoY": -4.1,
       "belowBook": true,
-      "perf1Y": 31.55,
+      "perf1Y": 32.12,
       "sparkline": [
         3288.0,
         3292.0,
@@ -14876,9 +14876,9 @@
         3394.0,
         3340.0,
         3315.0,
-        3357.0
+        null
       ],
-      "advValueB": 1.809,
+      "advValueB": 1.83,
       "advSharesM": 0.554,
       "sharesOutM": 97.18,
       "freeFloatPct": 99.8,
@@ -14888,7 +14888,7 @@
       "shortSharesM": 2.42,
       "shortDtc": 4.4,
       "shortReporters": 3,
-      "shortPctChange": 0.52,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.73,
@@ -14941,7 +14941,7 @@
       "revenueGrowthYoY": null,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 3.44,
+      "perf1Y": 3.07,
       "sparkline": [
         3910.0,
         3840.0,
@@ -14962,9 +14962,9 @@
         3592.0,
         3589.0,
         3520.0,
-        3568.0
+        null
       ],
-      "advValueB": 5.386,
+      "advValueB": 5.474,
       "advSharesM": 1.439,
       "sharesOutM": 259.59,
       "freeFloatPct": 84.6,
@@ -14974,7 +14974,7 @@
       "shortSharesM": 6.29,
       "shortDtc": 4.4,
       "shortReporters": 2,
-      "shortPctChange": -0.02,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 0.13,
@@ -15018,7 +15018,7 @@
       "revenueGrowthYoY": 27.5,
       "epsGrowthYoY": 107.1,
       "belowBook": false,
-      "perf1Y": 12.6,
+      "perf1Y": 13.02,
       "sparkline": [
         3947.0,
         3922.0,
@@ -15039,9 +15039,9 @@
         3392.0,
         3365.0,
         3315.0,
-        3360.0
+        null
       ],
-      "advValueB": 8.478,
+      "advValueB": 8.71,
       "advSharesM": 2.462,
       "sharesOutM": 163.26,
       "freeFloatPct": 62.4,
@@ -15051,7 +15051,7 @@
       "shortSharesM": 8.06,
       "shortDtc": 3.3,
       "shortReporters": 5,
-      "shortPctChange": 0.55,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 1.2,
@@ -15096,7 +15096,7 @@
       "revenueGrowthYoY": 15.0,
       "epsGrowthYoY": -78.5,
       "belowBook": false,
-      "perf1Y": -17.5,
+      "perf1Y": -17.24,
       "sparkline": [
         1938.5,
         1934.0,
@@ -15117,9 +15117,9 @@
         2009.0,
         1965.5,
         2003.5,
-        1966.0
+        null
       ],
-      "advValueB": 5.37,
+      "advValueB": 5.384,
       "advSharesM": 2.732,
       "sharesOutM": 448.59,
       "freeFloatPct": 53.2,
@@ -15129,7 +15129,7 @@
       "shortSharesM": 2.69,
       "shortDtc": 1.0,
       "shortReporters": 1,
-      "shortPctChange": -0.05,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": true,
       "marginLongM": 2.81,
@@ -15179,7 +15179,7 @@
       "change": 70.0,
       "changePercent": 1.46,
       "marketCapB": 454.82,
-      "per": 7.14,
+      "per": 7.24,
       "pbr": 0.92,
       "dividendYield": 3.28,
       "roe": 13.87,
@@ -15189,7 +15189,7 @@
       "revenueGrowthYoY": 15.1,
       "epsGrowthYoY": 86.4,
       "belowBook": true,
-      "perf1Y": 27.05,
+      "perf1Y": 27.49,
       "sparkline": [
         4689.0,
         4783.0,
@@ -15210,9 +15210,9 @@
         4962.0,
         4820.0,
         4786.0,
-        4879.0
+        null
       ],
-      "advValueB": 2.552,
+      "advValueB": 2.623,
       "advSharesM": 0.525,
       "sharesOutM": 93.22,
       "freeFloatPct": 72.4,
@@ -15222,7 +15222,7 @@
       "shortSharesM": 4.32,
       "shortDtc": 8.2,
       "shortReporters": 6,
-      "shortPctChange": 0.02,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.44,
@@ -15230,9 +15230,9 @@
       "marginRatio": 7.19,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.31,
-      "perZ": -0.83,
+      "perZ": -0.82,
       "roeZ": 0.09,
-      "valZ": -0.57,
+      "valZ": -0.56,
       "catalysts": [
         {
           "date": "2026-11-27",
@@ -15324,7 +15324,7 @@
       "revenueGrowthYoY": 15.4,
       "epsGrowthYoY": -11.6,
       "belowBook": false,
-      "perf1Y": -2.39,
+      "perf1Y": -3.26,
       "sparkline": [
         1320.0,
         1294.0,
@@ -15345,9 +15345,9 @@
         1341.0,
         1326.0,
         1305.0,
-        1302.5
+        null
       ],
-      "advValueB": 5.026,
+      "advValueB": 5.081,
       "advSharesM": 3.764,
       "sharesOutM": 502.45,
       "freeFloatPct": 81.5,
@@ -15357,7 +15357,7 @@
       "shortSharesM": 3.03,
       "shortDtc": 0.8,
       "shortReporters": 1,
-      "shortPctChange": -0.02,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": true,
       "marginLongM": 2.15,
@@ -15403,7 +15403,7 @@
       "nameJp": "コニカミノルタ",
       "sector": "Technology",
       "segment": "Prime",
-      "price": 564.7999877929688,
+      "price": 564.8,
       "change": -1.5,
       "changePercent": -0.26,
       "marketCapB": 279.76,
@@ -15417,7 +15417,7 @@
       "revenueGrowthYoY": 3.8,
       "epsGrowthYoY": -34.9,
       "belowBook": true,
-      "perf1Y": -11.55,
+      "perf1Y": -16.33,
       "sparkline": [
         580.5,
         574.1,
@@ -15438,9 +15438,9 @@
         570.4,
         563.9,
         567.6,
-        564.8
+        null
       ],
-      "advValueB": 1.784,
+      "advValueB": 1.829,
       "advSharesM": 3.215,
       "sharesOutM": 495.33,
       "freeFloatPct": 87.1,
@@ -15458,9 +15458,9 @@
       "marginRatio": 10.88,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.74,
-      "perZ": -1.21,
+      "perZ": -1.22,
       "roeZ": -0.74,
-      "valZ": -0.97,
+      "valZ": -0.98,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -15495,7 +15495,7 @@
       "revenueGrowthYoY": 41.9,
       "epsGrowthYoY": 247.8,
       "belowBook": true,
-      "perf1Y": 6.75,
+      "perf1Y": 7.07,
       "sparkline": [
         1290.0,
         1318.5,
@@ -15516,9 +15516,9 @@
         1235.5,
         1220.0,
         1242.0,
-        1198.5
+        null
       ],
-      "advValueB": 7.953,
+      "advValueB": 7.85,
       "advSharesM": 6.432,
       "sharesOutM": 1197.49,
       "freeFloatPct": 82.4,
@@ -15536,9 +15536,9 @@
       "marginRatio": 2.35,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.55,
-      "perZ": 1.49,
+      "perZ": 1.52,
       "roeZ": 1.42,
-      "valZ": 1.02,
+      "valZ": 1.04,
       "catalysts": [
         {
           "date": "2026-12-01",
@@ -15588,7 +15588,7 @@
       "revenueGrowthYoY": 9.9,
       "epsGrowthYoY": -23.4,
       "belowBook": false,
-      "perf1Y": 16.21,
+      "perf1Y": 13.41,
       "sparkline": [
         7166.0,
         7090.0,
@@ -15609,9 +15609,9 @@
         7128.0,
         6992.0,
         7061.0,
-        7391.0
+        null
       ],
-      "advValueB": 9.06,
+      "advValueB": 8.925,
       "advSharesM": 1.257,
       "sharesOutM": 157.75,
       "freeFloatPct": 94.8,
@@ -15621,7 +15621,7 @@
       "shortSharesM": 2.64,
       "shortDtc": 2.1,
       "shortReporters": 2,
-      "shortPctChange": 0.73,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.43,
@@ -15655,7 +15655,7 @@
       "price": 4868.0,
       "change": 35.0,
       "changePercent": 0.72,
-      "marketCapB": 1034.07,
+      "marketCapB": 1033.93,
       "per": 16.38,
       "pbr": 0.7,
       "dividendYield": 4.31,
@@ -15666,7 +15666,7 @@
       "revenueGrowthYoY": 8.8,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -7.68,
+      "perf1Y": -6.78,
       "sparkline": [
         4866.0,
         5008.0,
@@ -15687,19 +15687,19 @@
         5042.0,
         4862.0,
         4829.0,
-        4868.0
+        null
       ],
-      "advValueB": 8.177,
+      "advValueB": 8.308,
       "advSharesM": 1.693,
-      "sharesOutM": 212.42,
-      "freeFloatPct": 96.1,
+      "sharesOutM": 212.39,
+      "freeFloatPct": 96.2,
       "netCashB": -581.27,
       "netCashPct": -56.2,
       "shortPct": 4.73,
       "shortSharesM": 10.32,
       "shortDtc": 6.1,
       "shortReporters": 5,
-      "shortPctChange": 0.14,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 1.03,
@@ -15772,15 +15772,15 @@
       "marginRatio": null,
       "marginAsOf": null,
       "pbrZ": -0.73,
-      "perZ": 0.37,
+      "perZ": 0.38,
       "roeZ": -0.84,
-      "valZ": -0.18,
+      "valZ": -0.17,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
       "activistScore": 46,
       "activistSub": {
-        "value": 64,
+        "value": 63,
         "cash": 0,
         "prof": 59,
         "payout": 100,
@@ -15799,7 +15799,7 @@
       "change": 65.0,
       "changePercent": 1.37,
       "marketCapB": 346.01,
-      "per": 17.27,
+      "per": 16.39,
       "pbr": 0.73,
       "dividendYield": 3.32,
       "roe": 4.88,
@@ -15809,7 +15809,7 @@
       "revenueGrowthYoY": -2.9,
       "epsGrowthYoY": -48.4,
       "belowBook": true,
-      "perf1Y": -25.73,
+      "perf1Y": -26.14,
       "sparkline": [
         4777.0,
         4869.0,
@@ -15830,9 +15830,9 @@
         5067.0,
         4860.0,
         4752.0,
-        4820.0
+        null
       ],
-      "advValueB": 2.792,
+      "advValueB": 2.873,
       "advSharesM": 0.58,
       "sharesOutM": 71.79,
       "freeFloatPct": 95.7,
@@ -15850,9 +15850,9 @@
       "marginRatio": 10.07,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.48,
-      "perZ": 0.52,
+      "perZ": 0.4,
       "roeZ": -0.69,
-      "valZ": 0.02,
+      "valZ": -0.04,
       "catalysts": [
         {
           "date": "2026-11-06",
@@ -15880,7 +15880,7 @@
       "recentCatalyst": false,
       "activistScore": 36,
       "activistSub": {
-        "value": 43,
+        "value": 44,
         "cash": 22,
         "prof": 39,
         "payout": 0,
@@ -15909,7 +15909,7 @@
       "revenueGrowthYoY": 9.0,
       "epsGrowthYoY": 63.9,
       "belowBook": true,
-      "perf1Y": 4.96,
+      "perf1Y": 3.83,
       "sparkline": [
         3859.0,
         3945.0,
@@ -15930,9 +15930,9 @@
         3941.0,
         3874.0,
         3875.0,
-        3871.0
+        null
       ],
-      "advValueB": 2.16,
+      "advValueB": 2.23,
       "advSharesM": 0.558,
       "sharesOutM": 109.23,
       "freeFloatPct": 98.4,
@@ -15942,7 +15942,7 @@
       "shortSharesM": 3.41,
       "shortDtc": 6.1,
       "shortReporters": 3,
-      "shortPctChange": 0.04,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.49,
@@ -15995,7 +15995,7 @@
       "revenueGrowthYoY": 26.1,
       "epsGrowthYoY": 20.5,
       "belowBook": false,
-      "perf1Y": 52.03,
+      "perf1Y": 53.22,
       "sparkline": [
         1587.0,
         1665.5,
@@ -16016,9 +16016,9 @@
         1604.5,
         1551.0,
         1518.0,
-        1556.5
+        null
       ],
-      "advValueB": 2.046,
+      "advValueB": 2.068,
       "advSharesM": 1.326,
       "sharesOutM": 202.34,
       "freeFloatPct": 100.9,
@@ -16073,7 +16073,7 @@
       "revenueGrowthYoY": 6.8,
       "epsGrowthYoY": 481.6,
       "belowBook": false,
-      "perf1Y": 28.2,
+      "perf1Y": 29.17,
       "sparkline": [
         5796.0,
         5746.0,
@@ -16094,9 +16094,9 @@
         5658.0,
         5394.0,
         5310.0,
-        5368.0
+        null
       ],
-      "advValueB": 4.189,
+      "advValueB": 4.227,
       "advSharesM": 0.77,
       "sharesOutM": 164.45,
       "freeFloatPct": 96.7,
@@ -16114,7 +16114,7 @@
       "marginRatio": 9.6,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.34,
-      "perZ": 0.45,
+      "perZ": 0.46,
       "roeZ": -0.24,
       "valZ": 0.4,
       "catalysts": [
@@ -16163,7 +16163,7 @@
       "change": 95.0,
       "changePercent": 2.09,
       "marketCapB": 1307.37,
-      "per": 13.06,
+      "per": 13.7,
       "pbr": 1.59,
       "dividendYield": 2.71,
       "roe": 12.22,
@@ -16173,7 +16173,7 @@
       "revenueGrowthYoY": 17.2,
       "epsGrowthYoY": 444.5,
       "belowBook": false,
-      "perf1Y": 36.2,
+      "perf1Y": 34.36,
       "sparkline": [
         4685.0,
         4834.0,
@@ -16194,9 +16194,9 @@
         4876.0,
         4642.0,
         4571.0,
-        4643.0
+        null
       ],
-      "advValueB": 5.624,
+      "advValueB": 5.649,
       "advSharesM": 1.236,
       "sharesOutM": 281.58,
       "freeFloatPct": 99.9,
@@ -16214,9 +16214,9 @@
       "marginRatio": 17.66,
       "marginAsOf": "2026-12-04",
       "pbrZ": 0.31,
-      "perZ": -0.04,
+      "perZ": 0.04,
       "roeZ": -0.06,
-      "valZ": 0.14,
+      "valZ": 0.17,
       "catalysts": [
         {
           "date": "2026-11-20",
@@ -16242,12 +16242,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 18,
+      "activistScore": 17,
       "activistSub": {
         "value": 0,
         "cash": 14,
         "prof": 0,
-        "payout": 29,
+        "payout": 26,
         "float": 100
       },
       "activistCandidate": false
@@ -16273,7 +16273,7 @@
       "revenueGrowthYoY": 11.3,
       "epsGrowthYoY": 24.7,
       "belowBook": true,
-      "perf1Y": 0.33,
+      "perf1Y": 0.97,
       "sparkline": [
         1992.5,
         1975.5,
@@ -16294,9 +16294,9 @@
         1976.5,
         1957.0,
         1973.0,
-        1960.5
+        null
       ],
-      "advValueB": 3.682,
+      "advValueB": 3.741,
       "advSharesM": 1.89,
       "sharesOutM": 398.09,
       "freeFloatPct": 97.6,
@@ -16359,7 +16359,7 @@
       "revenueGrowthYoY": 10.9,
       "epsGrowthYoY": 16.3,
       "belowBook": true,
-      "perf1Y": -4.7,
+      "perf1Y": -3.04,
       "sparkline": [
         1809.0,
         1812.0,
@@ -16380,9 +16380,9 @@
         1862.0,
         1843.0,
         1863.5,
-        1851.5
+        null
       ],
-      "advValueB": 7.141,
+      "advValueB": 7.209,
       "advSharesM": 3.922,
       "sharesOutM": 636.12,
       "freeFloatPct": 96.1,
@@ -16427,7 +16427,7 @@
       "change": 55.0,
       "changePercent": 1.08,
       "marketCapB": 377.54,
-      "per": 19.26,
+      "per": 18.69,
       "pbr": 1.73,
       "dividendYield": 1.95,
       "roe": 9.39,
@@ -16437,7 +16437,7 @@
       "revenueGrowthYoY": -1.4,
       "epsGrowthYoY": -20.8,
       "belowBook": false,
-      "perf1Y": -46.92,
+      "perf1Y": -45.98,
       "sparkline": [
         5779.0,
         6013.0,
@@ -16458,9 +16458,9 @@
         5310.0,
         5069.0,
         5065.0,
-        5128.0
+        null
       ],
-      "advValueB": 5.876,
+      "advValueB": 6.02,
       "advSharesM": 1.16,
       "sharesOutM": 73.62,
       "freeFloatPct": 98.5,
@@ -16470,7 +16470,7 @@
       "shortSharesM": 1.21,
       "shortDtc": 1.0,
       "shortReporters": 2,
-      "shortPctChange": 0.27,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 1.07,
@@ -16478,9 +16478,9 @@
       "marginRatio": 17.48,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.13,
-      "perZ": -0.06,
+      "perZ": -0.08,
       "roeZ": -0.38,
-      "valZ": -0.1,
+      "valZ": -0.11,
       "catalysts": [
         {
           "date": "2026-11-10",
@@ -16492,12 +16492,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 14,
+      "activistScore": 15,
       "activistSub": {
         "value": 2,
         "cash": 0,
         "prof": 0,
-        "payout": 25,
+        "payout": 27,
         "float": 100
       },
       "activistCandidate": false
@@ -16513,7 +16513,7 @@
       "change": 20.0,
       "changePercent": 0.82,
       "marketCapB": 152.34,
-      "per": 6.88,
+      "per": 7.03,
       "pbr": 0.59,
       "dividendYield": 4.25,
       "roe": 9.25,
@@ -16523,7 +16523,7 @@
       "revenueGrowthYoY": 21.1,
       "epsGrowthYoY": 60.1,
       "belowBook": true,
-      "perf1Y": -0.73,
+      "perf1Y": -1.45,
       "sparkline": [
         2544.0,
         2567.0,
@@ -16544,9 +16544,9 @@
         2534.0,
         2450.0,
         2445.0,
-        2470.0
+        null
       ],
-      "advValueB": 0.617,
+      "advValueB": 0.633,
       "advSharesM": 0.252,
       "sharesOutM": 61.68,
       "freeFloatPct": 92.8,
@@ -16564,9 +16564,9 @@
       "marginRatio": 54.69,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.61,
-      "perZ": -0.87,
+      "perZ": -0.85,
       "roeZ": -0.32,
-      "valZ": -0.74,
+      "valZ": -0.73,
       "catalysts": [
         {
           "date": "2026-11-02",
@@ -16578,12 +16578,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 37,
+      "activistScore": 36,
       "activistSub": {
         "value": 68,
         "cash": 0,
         "prof": 0,
-        "payout": 42,
+        "payout": 40,
         "float": 100
       },
       "activistCandidate": false
@@ -16609,7 +16609,7 @@
       "revenueGrowthYoY": 31.1,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -21.02,
+      "perf1Y": -20.34,
       "sparkline": [
         720.0,
         714.0,
@@ -16630,9 +16630,9 @@
         584.0,
         568.0,
         560.0,
-        559.0
+        null
       ],
-      "advValueB": 0.244,
+      "advValueB": 0.247,
       "advSharesM": 0.42,
       "sharesOutM": 19.3,
       "freeFloatPct": 63.4,
@@ -16642,7 +16642,7 @@
       "shortSharesM": 2.27,
       "shortDtc": 5.4,
       "shortReporters": 6,
-      "shortPctChange": 0.61,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 1.48,
@@ -16677,7 +16677,7 @@
       "change": 41.0,
       "changePercent": 1.06,
       "marketCapB": 510.22,
-      "per": 3.27,
+      "per": 3.32,
       "pbr": 0.61,
       "dividendYield": 2.97,
       "roe": 22.32,
@@ -16687,7 +16687,7 @@
       "revenueGrowthYoY": 63.2,
       "epsGrowthYoY": 629.7,
       "belowBook": true,
-      "perf1Y": 19.33,
+      "perf1Y": 20.52,
       "sparkline": [
         4139.0,
         4132.0,
@@ -16708,9 +16708,9 @@
         4066.0,
         3869.0,
         3876.0,
-        3905.0
+        null
       ],
-      "advValueB": 6.699,
+      "advValueB": 6.876,
       "advSharesM": 1.702,
       "sharesOutM": 130.66,
       "freeFloatPct": 99.9,
@@ -16728,9 +16728,9 @@
       "marginRatio": 26.19,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.6,
-      "perZ": -1.35,
+      "perZ": -1.34,
       "roeZ": 0.82,
-      "valZ": -0.98,
+      "valZ": -0.97,
       "catalysts": [
         {
           "date": "2026-11-11",
@@ -16747,7 +16747,7 @@
         "value": 71,
         "cash": 0,
         "prof": 0,
-        "payout": 81,
+        "payout": 80,
         "float": 100
       },
       "activistCandidate": false
@@ -16762,7 +16762,7 @@
       "price": 7710.0,
       "change": 104.0,
       "changePercent": 1.37,
-      "marketCapB": 456.12,
+      "marketCapB": 453.18,
       "per": 5.04,
       "pbr": 0.94,
       "dividendYield": 5.38,
@@ -16773,7 +16773,7 @@
       "revenueGrowthYoY": 53.9,
       "epsGrowthYoY": 158.8,
       "belowBook": true,
-      "perf1Y": 22.94,
+      "perf1Y": 23.63,
       "sparkline": [
         7894.0,
         7765.0,
@@ -16794,14 +16794,14 @@
         8120.0,
         7843.0,
         7561.0,
-        7710.0
+        null
       ],
-      "advValueB": 6.038,
+      "advValueB": 6.091,
       "advSharesM": 0.769,
-      "sharesOutM": 59.16,
-      "freeFloatPct": 96.8,
+      "sharesOutM": 58.78,
+      "freeFloatPct": 97.4,
       "netCashB": -59.43,
-      "netCashPct": -13.0,
+      "netCashPct": -13.1,
       "shortPct": null,
       "shortSharesM": null,
       "shortDtc": null,
@@ -16863,7 +16863,7 @@
       "change": 70.0,
       "changePercent": 3.49,
       "marketCapB": 1460.86,
-      "per": 12.35,
+      "per": 11.45,
       "pbr": 3.21,
       "dividendYield": 1.06,
       "roe": 28.45,
@@ -16873,7 +16873,7 @@
       "revenueGrowthYoY": 17.5,
       "epsGrowthYoY": 369.3,
       "belowBook": false,
-      "perf1Y": 97.54,
+      "perf1Y": 99.11,
       "sparkline": [
         2197.0,
         2373.0,
@@ -16894,9 +16894,9 @@
         2273.5,
         2107.5,
         2004.0,
-        2076.0
+        null
       ],
-      "advValueB": 98.704,
+      "advValueB": 98.49,
       "advSharesM": 48.507,
       "sharesOutM": 703.69,
       "freeFloatPct": 92.5,
@@ -16914,9 +16914,9 @@
       "marginRatio": 14.21,
       "marginAsOf": "2026-12-04",
       "pbrZ": 1.81,
-      "perZ": -0.14,
+      "perZ": -0.26,
       "roeZ": 1.35,
-      "valZ": 0.83,
+      "valZ": 0.78,
       "catalysts": [
         {
           "date": "2026-11-09",
@@ -16940,7 +16940,7 @@
         "value": 0,
         "cash": 0,
         "prof": 0,
-        "payout": 74,
+        "payout": 76,
         "float": 100
       },
       "activistCandidate": false
@@ -16966,7 +16966,7 @@
       "revenueGrowthYoY": 17.1,
       "epsGrowthYoY": 48.0,
       "belowBook": false,
-      "perf1Y": -16.29,
+      "perf1Y": -18.27,
       "sparkline": [
         1493.5,
         1581.5,
@@ -16987,9 +16987,9 @@
         1592.5,
         1543.5,
         1452.5,
-        1492.5
+        null
       ],
-      "advValueB": 41.132,
+      "advValueB": 41.665,
       "advSharesM": 28.85,
       "sharesOutM": 3120.28,
       "freeFloatPct": 99.9,
@@ -17042,7 +17042,7 @@
       "change": 87.0,
       "changePercent": 3.72,
       "marketCapB": 4019.59,
-      "per": 14.87,
+      "per": 13.74,
       "pbr": 5.8,
       "dividendYield": 2.54,
       "roe": 45.12,
@@ -17052,7 +17052,7 @@
       "revenueGrowthYoY": 59.9,
       "epsGrowthYoY": 178.6,
       "belowBook": false,
-      "perf1Y": -23.81,
+      "perf1Y": -23.87,
       "sparkline": [
         3089.0,
         3121.0,
@@ -17073,9 +17073,9 @@
         2597.5,
         2468.0,
         2343.5,
-        2427.0
+        null
       ],
-      "advValueB": 161.492,
+      "advValueB": 162.823,
       "advSharesM": 64.035,
       "sharesOutM": 1656.2,
       "freeFloatPct": 100.0,
@@ -17093,9 +17093,9 @@
       "marginRatio": 14.33,
       "marginAsOf": "2026-12-04",
       "pbrZ": 4.2,
-      "perZ": 0.2,
+      "perZ": 0.05,
       "roeZ": 2.8,
-      "valZ": 2.2,
+      "valZ": 2.12,
       "catalysts": [
         {
           "date": "2026-11-30",
@@ -17114,12 +17114,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 16,
+      "activistScore": 17,
       "activistSub": {
         "value": 0,
         "cash": 8,
         "prof": 0,
-        "payout": 24,
+        "payout": 30,
         "float": 100
       },
       "activistCandidate": false
@@ -17134,7 +17134,7 @@
       "price": 2971.0,
       "change": 11.0,
       "changePercent": 0.37,
-      "marketCapB": 1563.47,
+      "marketCapB": 1558.56,
       "per": 15.62,
       "pbr": 1.26,
       "dividendYield": 3.97,
@@ -17145,7 +17145,7 @@
       "revenueGrowthYoY": 39.5,
       "epsGrowthYoY": 5.6,
       "belowBook": false,
-      "perf1Y": 25.83,
+      "perf1Y": 25.86,
       "sparkline": [
         3175.0,
         3201.0,
@@ -17166,14 +17166,14 @@
         3097.0,
         2976.5,
         2961.5,
-        2971.0
+        null
       ],
-      "advValueB": 5.728,
+      "advValueB": 5.837,
       "advSharesM": 1.862,
-      "sharesOutM": 526.24,
-      "freeFloatPct": 98.6,
+      "sharesOutM": 524.59,
+      "freeFloatPct": 98.9,
       "netCashB": -1211.63,
-      "netCashPct": -77.5,
+      "netCashPct": -77.7,
       "shortPct": null,
       "shortSharesM": null,
       "shortDtc": null,
@@ -17245,7 +17245,7 @@
       "revenueGrowthYoY": 109.0,
       "epsGrowthYoY": 112.4,
       "belowBook": true,
-      "perf1Y": 41.72,
+      "perf1Y": 40.83,
       "sparkline": [
         3482.0,
         3582.0,
@@ -17266,9 +17266,9 @@
         3407.0,
         3285.0,
         3280.0,
-        3312.0
+        null
       ],
-      "advValueB": 1.22,
+      "advValueB": 1.233,
       "advSharesM": 0.364,
       "sharesOutM": 177.88,
       "freeFloatPct": 88.0,
@@ -17328,7 +17328,7 @@
       "change": 65.0,
       "changePercent": 1.64,
       "marketCapB": 234.14,
-      "per": 12.0,
+      "per": 12.21,
       "pbr": 0.93,
       "dividendYield": 2.98,
       "roe": 7.76,
@@ -17338,7 +17338,7 @@
       "revenueGrowthYoY": 9.3,
       "epsGrowthYoY": 119.9,
       "belowBook": true,
-      "perf1Y": 5.35,
+      "perf1Y": 5.77,
       "sparkline": [
         4150.0,
         4275.0,
@@ -17359,9 +17359,9 @@
         4145.0,
         4000.0,
         3940.0,
-        4025.0
+        null
       ],
-      "advValueB": 1.947,
+      "advValueB": 1.974,
       "advSharesM": 0.488,
       "sharesOutM": 58.17,
       "freeFloatPct": 91.3,
@@ -17371,7 +17371,7 @@
       "shortSharesM": 2.38,
       "shortDtc": 4.9,
       "shortReporters": 4,
-      "shortPctChange": 0.04,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 0.17,
@@ -17379,7 +17379,7 @@
       "marginRatio": 5.84,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.39,
-      "perZ": -0.3,
+      "perZ": -0.29,
       "roeZ": -0.6,
       "valZ": -0.34,
       "catalysts": [
@@ -17393,12 +17393,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 36,
+      "activistScore": 35,
       "activistSub": {
         "value": 35,
         "cash": 42,
         "prof": 3,
-        "payout": 28,
+        "payout": 27,
         "float": 100
       },
       "activistCandidate": false
@@ -17424,7 +17424,7 @@
       "revenueGrowthYoY": 21.7,
       "epsGrowthYoY": 72.6,
       "belowBook": false,
-      "perf1Y": 26.65,
+      "perf1Y": 27.19,
       "sparkline": [
         2281.0,
         2318.5,
@@ -17445,9 +17445,9 @@
         2473.0,
         2349.0,
         2355.0,
-        2406.0
+        null
       ],
-      "advValueB": 5.209,
+      "advValueB": 5.293,
       "advSharesM": 2.251,
       "sharesOutM": 300.53,
       "freeFloatPct": 100.8,
@@ -17464,7 +17464,7 @@
       "marginShortM": 0.11,
       "marginRatio": 1.91,
       "marginAsOf": "2026-12-04",
-      "pbrZ": -0.23,
+      "pbrZ": -0.24,
       "perZ": -0.04,
       "roeZ": -0.66,
       "valZ": -0.14,
@@ -17531,7 +17531,7 @@
       "revenueGrowthYoY": 36.4,
       "epsGrowthYoY": 44.0,
       "belowBook": false,
-      "perf1Y": -4.83,
+      "perf1Y": -9.06,
       "sparkline": [
         45320.0,
         47580.0,
@@ -17552,9 +17552,9 @@
         48900.0,
         45760.0,
         45170.0,
-        47660.0
+        null
       ],
-      "advValueB": 100.257,
+      "advValueB": 99.128,
       "advSharesM": 2.217,
       "sharesOutM": 108.51,
       "freeFloatPct": 80.6,
@@ -17572,7 +17572,7 @@
       "marginRatio": 4.82,
       "marginAsOf": "2026-12-04",
       "pbrZ": 2.01,
-      "perZ": 0.38,
+      "perZ": 0.37,
       "roeZ": 2.13,
       "valZ": 1.19,
       "catalysts": [],
@@ -17609,7 +17609,7 @@
       "revenueGrowthYoY": 1.8,
       "epsGrowthYoY": 54.8,
       "belowBook": true,
-      "perf1Y": 50.93,
+      "perf1Y": 49.3,
       "sparkline": [
         2349.5,
         2391.5,
@@ -17630,9 +17630,9 @@
         2426.5,
         2384.0,
         2360.5,
-        2357.5
+        null
       ],
-      "advValueB": 9.963,
+      "advValueB": 10.143,
       "advSharesM": 4.195,
       "sharesOutM": 2734.48,
       "freeFloatPct": 57.5,
@@ -17687,7 +17687,7 @@
       "revenueGrowthYoY": 8.3,
       "epsGrowthYoY": -12.2,
       "belowBook": true,
-      "perf1Y": 17.32,
+      "perf1Y": 14.92,
       "sparkline": [
         5214.0,
         5240.0,
@@ -17708,9 +17708,9 @@
         5247.0,
         5050.0,
         5060.0,
-        5130.0
+        null
       ],
-      "advValueB": 3.194,
+      "advValueB": 3.263,
       "advSharesM": 0.648,
       "sharesOutM": 118.49,
       "freeFloatPct": 95.3,
@@ -17787,7 +17787,7 @@
       "revenueGrowthYoY": 18.8,
       "epsGrowthYoY": 187.9,
       "belowBook": false,
-      "perf1Y": -9.59,
+      "perf1Y": -8.8,
       "sparkline": [
         3502.0,
         3610.0,
@@ -17808,9 +17808,9 @@
         3874.0,
         3630.0,
         3554.0,
-        3632.0
+        null
       ],
-      "advValueB": 14.834,
+      "advValueB": 15.043,
       "advSharesM": 4.282,
       "sharesOutM": 455.4,
       "freeFloatPct": 98.0,
@@ -17873,7 +17873,7 @@
       "revenueGrowthYoY": 10.7,
       "epsGrowthYoY": 33.7,
       "belowBook": false,
-      "perf1Y": 46.05,
+      "perf1Y": 45.02,
       "sparkline": [
         4465.0,
         4603.0,
@@ -17894,9 +17894,9 @@
         4491.0,
         4470.0,
         4526.0,
-        4492.0
+        null
       ],
-      "advValueB": 4.109,
+      "advValueB": 4.134,
       "advSharesM": 0.934,
       "sharesOutM": 245.72,
       "freeFloatPct": 98.2,
@@ -17906,7 +17906,7 @@
       "shortSharesM": 3.94,
       "shortDtc": 4.2,
       "shortReporters": 2,
-      "shortPctChange": 0.01,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.08,
@@ -17914,9 +17914,9 @@
       "marginRatio": 1.34,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.51,
-      "perZ": -1.01,
+      "perZ": -1.02,
       "roeZ": -0.14,
-      "valZ": -0.76,
+      "valZ": -0.77,
       "catalysts": [
         {
           "date": "2026-12-04",
@@ -17980,7 +17980,7 @@
       "revenueGrowthYoY": 14.9,
       "epsGrowthYoY": 144.1,
       "belowBook": false,
-      "perf1Y": 36.31,
+      "perf1Y": 35.97,
       "sparkline": [
         4864.0,
         4834.0,
@@ -18001,9 +18001,9 @@
         5512.0,
         5454.0,
         5511.0,
-        5450.0
+        null
       ],
-      "advValueB": 1.121,
+      "advValueB": 1.139,
       "advSharesM": 0.218,
       "sharesOutM": 50.49,
       "freeFloatPct": 92.9,
@@ -18070,7 +18070,7 @@
       "change": -97.0,
       "changePercent": -2.97,
       "marketCapB": 643.38,
-      "per": 232.5,
+      "per": 234.57,
       "pbr": 1.79,
       "dividendYield": 1.74,
       "roe": 0.66,
@@ -18080,7 +18080,7 @@
       "revenueGrowthYoY": -2.1,
       "epsGrowthYoY": 48.5,
       "belowBook": false,
-      "perf1Y": 22.82,
+      "perf1Y": 23.14,
       "sparkline": [
         3415.0,
         3337.0,
@@ -18101,9 +18101,9 @@
         3327.0,
         3278.0,
         3283.0,
-        3169.0
+        null
       ],
-      "advValueB": 3.715,
+      "advValueB": 3.707,
       "advSharesM": 1.111,
       "sharesOutM": 203.02,
       "freeFloatPct": 69.8,
@@ -18121,9 +18121,9 @@
       "marginRatio": 1.24,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.11,
-      "perZ": 7.0,
+      "perZ": 7.02,
       "roeZ": -1.56,
-      "valZ": 3.44,
+      "valZ": 3.45,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -18144,11 +18144,11 @@
       "nameJp": "日本精工",
       "sector": "Industrials",
       "segment": "Prime",
-      "price": 985.5999755859375,
+      "price": 985.6,
       "change": 9.1,
       "changePercent": 0.93,
       "marketCapB": 482.27,
-      "per": 14.96,
+      "per": 14.85,
       "pbr": 0.7,
       "dividendYield": 3.45,
       "roe": 4.95,
@@ -18158,7 +18158,7 @@
       "revenueGrowthYoY": 22.3,
       "epsGrowthYoY": 11.0,
       "belowBook": true,
-      "perf1Y": 0.91,
+      "perf1Y": 0.94,
       "sparkline": [
         996.9,
         1011.0,
@@ -18179,9 +18179,9 @@
         977.7,
         977.1,
         977.7,
-        985.6
+        null
       ],
-      "advValueB": 2.592,
+      "advValueB": 2.57,
       "advSharesM": 2.726,
       "sharesOutM": 489.32,
       "freeFloatPct": 95.9,
@@ -18234,7 +18234,7 @@
       "change": 7.1,
       "changePercent": 2.18,
       "marketCapB": 197.98,
-      "per": 13.22,
+      "per": 12.98,
       "pbr": 0.67,
       "dividendYield": 3.9,
       "roe": 5.74,
@@ -18244,7 +18244,7 @@
       "revenueGrowthYoY": -0.9,
       "epsGrowthYoY": 85.6,
       "belowBook": true,
-      "perf1Y": -13.83,
+      "perf1Y": -12.81,
       "sparkline": [
         349.3,
         353.8,
@@ -18265,9 +18265,9 @@
         333.8,
         329.2,
         325.9,
-        333.0
+        null
       ],
-      "advValueB": 1.791,
+      "advValueB": 1.823,
       "advSharesM": 5.54,
       "sharesOutM": 594.53,
       "freeFloatPct": 93.3,
@@ -18330,7 +18330,7 @@
       "revenueGrowthYoY": 0.7,
       "epsGrowthYoY": 40.1,
       "belowBook": true,
-      "perf1Y": 18.03,
+      "perf1Y": 17.04,
       "sparkline": [
         2061.5,
         2081.5,
@@ -18351,9 +18351,9 @@
         2071.0,
         2003.0,
         2006.0,
-        2045.0
+        null
       ],
-      "advValueB": 2.363,
+      "advValueB": 2.387,
       "advSharesM": 1.19,
       "sharesOutM": 318.38,
       "freeFloatPct": 72.6,
@@ -18413,7 +18413,7 @@
       "change": 16.0,
       "changePercent": 0.57,
       "marketCapB": 1133.7,
-      "per": 9.79,
+      "per": 9.14,
       "pbr": 1.22,
       "dividendYield": 2.13,
       "roe": 13.97,
@@ -18423,7 +18423,7 @@
       "revenueGrowthYoY": 12.8,
       "epsGrowthYoY": 67.9,
       "belowBook": false,
-      "perf1Y": -14.67,
+      "perf1Y": -14.98,
       "sparkline": [
         2918.5,
         2974.5,
@@ -18444,9 +18444,9 @@
         2968.5,
         2830.0,
         2815.0,
-        2823.0
+        null
       ],
-      "advValueB": 14.5,
+      "advValueB": 13.223,
       "advSharesM": 5.113,
       "sharesOutM": 401.6,
       "freeFloatPct": 90.4,
@@ -18464,9 +18464,9 @@
       "marginRatio": 0.25,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.55,
-      "perZ": -1.15,
+      "perZ": -1.21,
       "roeZ": -0.05,
-      "valZ": -0.85,
+      "valZ": -0.88,
       "catalysts": [
         {
           "date": "2026-11-06",
@@ -18487,10 +18487,10 @@
       "recentCatalyst": false,
       "activistScore": 26,
       "activistSub": {
-        "value": 23,
+        "value": 24,
         "cash": 0,
         "prof": 0,
-        "payout": 58,
+        "payout": 61,
         "float": 100
       },
       "activistCandidate": false
@@ -18506,7 +18506,7 @@
       "change": 160.0,
       "changePercent": 1.41,
       "marketCapB": 1677.46,
-      "per": 14.88,
+      "per": 15.55,
       "pbr": 2.06,
       "dividendYield": 1.91,
       "roe": 14.69,
@@ -18516,7 +18516,7 @@
       "revenueGrowthYoY": 8.4,
       "epsGrowthYoY": 37.7,
       "belowBook": false,
-      "perf1Y": -0.09,
+      "perf1Y": -1.31,
       "sparkline": [
         11390.0,
         11850.0,
@@ -18537,9 +18537,9 @@
         11945.0,
         11435.0,
         11320.0,
-        11485.0
+        null
       ],
-      "advValueB": 10.854,
+      "advValueB": 10.878,
       "advSharesM": 0.986,
       "sharesOutM": 146.06,
       "freeFloatPct": 98.1,
@@ -18557,9 +18557,9 @@
       "marginRatio": 22.69,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.32,
-      "perZ": -0.73,
+      "perZ": -0.68,
       "roeZ": 0.01,
-      "valZ": -0.53,
+      "valZ": -0.5,
       "catalysts": [
         {
           "date": "2026-10-29",
@@ -18573,10 +18573,10 @@
       "recentCatalyst": false,
       "activistScore": 20,
       "activistSub": {
-        "value": 11,
+        "value": 10,
         "cash": 3,
         "prof": 0,
-        "payout": 43,
+        "payout": 41,
         "float": 100
       },
       "activistCandidate": false
@@ -18602,7 +18602,7 @@
       "revenueGrowthYoY": 9.0,
       "epsGrowthYoY": 19.9,
       "belowBook": false,
-      "perf1Y": -24.9,
+      "perf1Y": -28.21,
       "sparkline": [
         3773.0,
         3885.0,
@@ -18623,9 +18623,9 @@
         3893.0,
         3675.0,
         3613.0,
-        3781.0
+        null
       ],
-      "advValueB": 12.151,
+      "advValueB": 12.115,
       "advSharesM": 3.399,
       "sharesOutM": 259.44,
       "freeFloatPct": 100.0,
@@ -18680,7 +18680,7 @@
       "revenueGrowthYoY": 14.7,
       "epsGrowthYoY": 31.3,
       "belowBook": false,
-      "perf1Y": -26.51,
+      "perf1Y": -26.21,
       "sparkline": [
         1663.5,
         1785.5,
@@ -18701,9 +18701,9 @@
         1829.5,
         1744.5,
         1732.5,
-        1737.5
+        null
       ],
-      "advValueB": 10.962,
+      "advValueB": 11.039,
       "advSharesM": 6.413,
       "sharesOutM": 175.46,
       "freeFloatPct": 99.8,
@@ -18713,7 +18713,7 @@
       "shortSharesM": 17.37,
       "shortDtc": 2.7,
       "shortReporters": 5,
-      "shortPctChange": -0.62,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 4.83,
@@ -18721,7 +18721,7 @@
       "marginRatio": 4.53,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.25,
-      "perZ": 1.12,
+      "perZ": 1.13,
       "roeZ": -0.71,
       "valZ": 0.44,
       "catalysts": [
@@ -18766,7 +18766,7 @@
       "revenueGrowthYoY": 41.5,
       "epsGrowthYoY": 43.6,
       "belowBook": false,
-      "perf1Y": 120.84,
+      "perf1Y": 129.23,
       "sparkline": [
         12415.0,
         11970.0,
@@ -18787,9 +18787,9 @@
         14560.0,
         14765.0,
         15035.0,
-        14875.0
+        null
       ],
-      "advValueB": 23.147,
+      "advValueB": 22.99,
       "advSharesM": 1.727,
       "sharesOutM": 146.98,
       "freeFloatPct": 90.5,
@@ -18807,9 +18807,9 @@
       "marginRatio": 0.67,
       "marginAsOf": "2026-12-04",
       "pbrZ": 6.32,
-      "perZ": 1.05,
+      "perZ": 1.04,
       "roeZ": 3.98,
-      "valZ": 3.69,
+      "valZ": 3.68,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -18844,7 +18844,7 @@
       "revenueGrowthYoY": 5.6,
       "epsGrowthYoY": 652.4,
       "belowBook": false,
-      "perf1Y": 19.99,
+      "perf1Y": 21.35,
       "sparkline": [
         5196.0,
         4936.0,
@@ -18865,9 +18865,9 @@
         5028.0,
         4831.0,
         4940.0,
-        5052.0
+        null
       ],
-      "advValueB": 8.608,
+      "advValueB": 8.69,
       "advSharesM": 1.798,
       "sharesOutM": 196.63,
       "freeFloatPct": 98.0,
@@ -18919,7 +18919,7 @@
       "price": 2897.0,
       "change": 11.0,
       "changePercent": 0.38,
-      "marketCapB": 917.55,
+      "marketCapB": 910.36,
       "per": 20.98,
       "pbr": 1.05,
       "dividendYield": 2.76,
@@ -18930,7 +18930,7 @@
       "revenueGrowthYoY": 7.9,
       "epsGrowthYoY": 163.4,
       "belowBook": false,
-      "perf1Y": 48.9,
+      "perf1Y": 48.75,
       "sparkline": [
         2796.0,
         2858.5,
@@ -18951,12 +18951,12 @@
         2929.0,
         2872.0,
         2882.0,
-        2897.0
+        null
       ],
-      "advValueB": 4.713,
+      "advValueB": 4.782,
       "advSharesM": 1.692,
-      "sharesOutM": 316.72,
-      "freeFloatPct": 91.1,
+      "sharesOutM": 314.24,
+      "freeFloatPct": 91.8,
       "netCashB": 61.26,
       "netCashPct": 6.7,
       "shortPct": 1.43,
@@ -19030,7 +19030,7 @@
       "revenueGrowthYoY": 7.8,
       "epsGrowthYoY": 99.8,
       "belowBook": false,
-      "perf1Y": 64.27,
+      "perf1Y": 61.83,
       "sparkline": [
         3167.0,
         3257.0,
@@ -19051,9 +19051,9 @@
         3335.0,
         3169.0,
         3053.0,
-        3049.0
+        null
       ],
-      "advValueB": 39.229,
+      "advValueB": 39.35,
       "advSharesM": 13.028,
       "sharesOutM": 2335.1,
       "freeFloatPct": 98.7,
@@ -19116,7 +19116,7 @@
       "revenueGrowthYoY": -6.2,
       "epsGrowthYoY": -57.7,
       "belowBook": true,
-      "perf1Y": -46.84,
+      "perf1Y": -47.23,
       "sparkline": [
         537.0,
         503.0,
@@ -19137,9 +19137,9 @@
         428.0,
         432.0,
         425.0,
-        423.0
+        null
       ],
-      "advValueB": 2.099,
+      "advValueB": 2.139,
       "advSharesM": 4.432,
       "sharesOutM": 649.31,
       "freeFloatPct": 36.8,
@@ -19149,7 +19149,7 @@
       "shortSharesM": 45.69,
       "shortDtc": 10.3,
       "shortReporters": 4,
-      "shortPctChange": -0.19,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 4.72,
@@ -19194,7 +19194,7 @@
       "revenueGrowthYoY": 30.8,
       "epsGrowthYoY": 1.3,
       "belowBook": false,
-      "perf1Y": -0.88,
+      "perf1Y": -1.07,
       "sparkline": [
         2306.5,
         2435.0,
@@ -19215,9 +19215,9 @@
         2403.5,
         2324.5,
         2305.0,
-        2393.5
+        null
       ],
-      "advValueB": 4.123,
+      "advValueB": 4.143,
       "advSharesM": 1.77,
       "sharesOutM": 128.3,
       "freeFloatPct": 99.8,
@@ -19280,7 +19280,7 @@
       "revenueGrowthYoY": 14.4,
       "epsGrowthYoY": -57.5,
       "belowBook": true,
-      "perf1Y": -9.19,
+      "perf1Y": -8.71,
       "sparkline": [
         1931.0,
         1982.0,
@@ -19301,9 +19301,9 @@
         1940.5,
         1896.5,
         1906.5,
-        1900.0
+        null
       ],
-      "advValueB": 3.914,
+      "advValueB": 4.005,
       "advSharesM": 2.019,
       "sharesOutM": 185.7,
       "freeFloatPct": 90.5,
@@ -19313,7 +19313,7 @@
       "shortSharesM": 7.33,
       "shortDtc": 3.6,
       "shortReporters": 4,
-      "shortPctChange": -0.08,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.21,
@@ -19384,7 +19384,7 @@
       "change": 13.0,
       "changePercent": 0.3,
       "marketCapB": 1097.32,
-      "per": 20.92,
+      "per": 21.65,
       "pbr": 2.19,
       "dividendYield": 2.09,
       "roe": 10.86,
@@ -19394,7 +19394,7 @@
       "revenueGrowthYoY": 3.4,
       "epsGrowthYoY": -22.2,
       "belowBook": false,
-      "perf1Y": -11.96,
+      "perf1Y": -12.22,
       "sparkline": [
         4288.0,
         4197.0,
@@ -19415,9 +19415,9 @@
         4426.0,
         4374.0,
         4389.0,
-        4412.0
+        null
       ],
-      "advValueB": 5.846,
+      "advValueB": 5.919,
       "advSharesM": 1.363,
       "sharesOutM": 248.71,
       "freeFloatPct": 96.7,
@@ -19435,18 +19435,18 @@
       "marginRatio": 2.5,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.29,
-      "perZ": -0.23,
+      "perZ": -0.18,
       "roeZ": -0.32,
-      "valZ": -0.26,
+      "valZ": -0.23,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 23,
+      "activistScore": 22,
       "activistSub": {
         "value": 5,
         "cash": 38,
         "prof": 0,
-        "payout": 13,
+        "payout": 10,
         "float": 100
       },
       "activistCandidate": false
@@ -19462,7 +19462,7 @@
       "change": -62.5,
       "changePercent": -2.8,
       "marketCapB": 476.44,
-      "per": 18.32,
+      "per": 18.27,
       "pbr": 2.02,
       "dividendYield": 2.3,
       "roe": 11.63,
@@ -19472,7 +19472,7 @@
       "revenueGrowthYoY": 17.8,
       "epsGrowthYoY": 73.7,
       "belowBook": false,
-      "perf1Y": 74.23,
+      "perf1Y": 75.46,
       "sparkline": [
         2128.0,
         2063.0,
@@ -19493,9 +19493,9 @@
         2284.0,
         2255.0,
         2248.5,
-        2172.5
+        null
       ],
-      "advValueB": 3.142,
+      "advValueB": 3.188,
       "advSharesM": 1.496,
       "sharesOutM": 219.3,
       "freeFloatPct": 97.6,
@@ -19558,7 +19558,7 @@
       "revenueGrowthYoY": 12.3,
       "epsGrowthYoY": -10.7,
       "belowBook": false,
-      "perf1Y": 31.75,
+      "perf1Y": 30.92,
       "sparkline": [
         3036.0,
         3170.0,
@@ -19579,9 +19579,9 @@
         3188.0,
         3010.0,
         2921.5,
-        3033.0
+        null
       ],
-      "advValueB": 13.387,
+      "advValueB": 13.453,
       "advSharesM": 4.643,
       "sharesOutM": 386.07,
       "freeFloatPct": 95.0,
@@ -19591,7 +19591,7 @@
       "shortSharesM": 10.8,
       "shortDtc": 2.3,
       "shortReporters": 4,
-      "shortPctChange": -1.06,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.99,
@@ -19633,7 +19633,7 @@
       "change": 273.0,
       "changePercent": 3.71,
       "marketCapB": 1014.72,
-      "per": 60.13,
+      "per": 58.52,
       "pbr": 2.65,
       "dividendYield": 1.18,
       "roe": 4.92,
@@ -19643,7 +19643,7 @@
       "revenueGrowthYoY": 20.8,
       "epsGrowthYoY": -3.4,
       "belowBook": false,
-      "perf1Y": 91.11,
+      "perf1Y": 91.96,
       "sparkline": [
         6966.0,
         7476.0,
@@ -19664,9 +19664,9 @@
         8073.0,
         7506.0,
         7375.0,
-        7622.0
+        null
       ],
-      "advValueB": 160.192,
+      "advValueB": 160.12,
       "advSharesM": 22.947,
       "sharesOutM": 133.13,
       "freeFloatPct": 100.0,
@@ -19676,7 +19676,7 @@
       "shortSharesM": 1.34,
       "shortDtc": 0.1,
       "shortReporters": 1,
-      "shortPctChange": -0.12,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 3.11,
@@ -19684,9 +19684,9 @@
       "marginRatio": 4.32,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.17,
-      "perZ": 2.99,
+      "perZ": 2.87,
       "roeZ": -0.83,
-      "valZ": 1.41,
+      "valZ": 1.35,
       "catalysts": [
         {
           "date": "2026-11-05",
@@ -19719,7 +19719,7 @@
       "change": 75.0,
       "changePercent": 2.19,
       "marketCapB": 353.26,
-      "per": 8.88,
+      "per": 9.21,
       "pbr": 1.52,
       "dividendYield": 2.0,
       "roe": 17.93,
@@ -19729,7 +19729,7 @@
       "revenueGrowthYoY": -1.4,
       "epsGrowthYoY": -10.2,
       "belowBook": false,
-      "perf1Y": -45.4,
+      "perf1Y": -44.75,
       "sparkline": [
         3529.0,
         3757.0,
@@ -19750,9 +19750,9 @@
         3582.0,
         3460.0,
         3428.0,
-        3500.0
+        null
       ],
-      "advValueB": 7.301,
+      "advValueB": 7.475,
       "advSharesM": 2.138,
       "sharesOutM": 100.93,
       "freeFloatPct": 93.6,
@@ -19762,7 +19762,7 @@
       "shortSharesM": 2.61,
       "shortDtc": 1.2,
       "shortReporters": 3,
-      "shortPctChange": 0.31,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 2.69,
@@ -19770,7 +19770,7 @@
       "marginRatio": 16.01,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.2,
-      "perZ": -0.4,
+      "perZ": -0.39,
       "roeZ": 0.77,
       "valZ": -0.3,
       "catalysts": [
@@ -19796,7 +19796,7 @@
         "value": 6,
         "cash": 0,
         "prof": 0,
-        "payout": 64,
+        "payout": 63,
         "float": 100
       },
       "activistCandidate": false
@@ -19822,7 +19822,7 @@
       "revenueGrowthYoY": 17.5,
       "epsGrowthYoY": 57.7,
       "belowBook": false,
-      "perf1Y": 26.72,
+      "perf1Y": 27.03,
       "sparkline": [
         1710.0,
         1768.0,
@@ -19843,9 +19843,9 @@
         1663.0,
         1609.5,
         1581.5,
-        1594.0
+        null
       ],
-      "advValueB": 6.117,
+      "advValueB": 6.139,
       "advSharesM": 3.711,
       "sharesOutM": 1101.16,
       "freeFloatPct": 87.3,
@@ -19922,7 +19922,7 @@
       "revenueGrowthYoY": 4.7,
       "epsGrowthYoY": -14.6,
       "belowBook": true,
-      "perf1Y": -11.87,
+      "perf1Y": -12.47,
       "sparkline": [
         2194.5,
         2213.5,
@@ -19943,9 +19943,9 @@
         2078.5,
         2058.0,
         2074.5,
-        2066.0
+        null
       ],
-      "advValueB": 6.635,
+      "advValueB": 6.737,
       "advSharesM": 3.133,
       "sharesOutM": 671.99,
       "freeFloatPct": 79.0,
@@ -20015,7 +20015,7 @@
       "nameJp": "三菱自動車工業",
       "sector": "ConsumerDiscretionary",
       "segment": "Prime",
-      "price": 280.8999938964844,
+      "price": 280.9,
       "change": -4.1,
       "changePercent": -1.44,
       "marketCapB": 376.08,
@@ -20029,7 +20029,7 @@
       "revenueGrowthYoY": 5.6,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -21.91,
+      "perf1Y": -22.21,
       "sparkline": [
         340.4,
         341.4,
@@ -20050,9 +20050,9 @@
         286.0,
         282.3,
         285.5,
-        280.9
+        null
       ],
-      "advValueB": 3.199,
+      "advValueB": 3.252,
       "advSharesM": 10.727,
       "sharesOutM": 1338.84,
       "freeFloatPct": 48.3,
@@ -20062,7 +20062,7 @@
       "shortSharesM": 108.67,
       "shortDtc": 10.1,
       "shortReporters": 4,
-      "shortPctChange": 0.37,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 11.44,
@@ -20115,7 +20115,7 @@
       "revenueGrowthYoY": 10.1,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -14.75,
+      "perf1Y": -14.65,
       "sparkline": [
         1604.5,
         1648.0,
@@ -20136,9 +20136,9 @@
         1642.0,
         1605.0,
         1587.0,
-        1590.0
+        null
       ],
-      "advValueB": 2.912,
+      "advValueB": 2.976,
       "advSharesM": 1.855,
       "sharesOutM": 329.47,
       "freeFloatPct": 80.1,
@@ -20148,7 +20148,7 @@
       "shortSharesM": 5.41,
       "shortDtc": 2.9,
       "shortReporters": 2,
-      "shortPctChange": 0.02,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.35,
@@ -20190,7 +20190,7 @@
       "change": -145.0,
       "changePercent": -0.57,
       "marketCapB": 8373.71,
-      "per": 30.46,
+      "per": 30.09,
       "pbr": 8.29,
       "dividendYield": 1.31,
       "roe": 27.73,
@@ -20200,7 +20200,7 @@
       "revenueGrowthYoY": 11.2,
       "epsGrowthYoY": 30.8,
       "belowBook": false,
-      "perf1Y": 6.67,
+      "perf1Y": 8.14,
       "sparkline": [
         23515.0,
         23860.0,
@@ -20221,9 +20221,9 @@
         25830.0,
         25515.0,
         25520.0,
-        25250.0
+        null
       ],
-      "advValueB": 22.75,
+      "advValueB": 22.735,
       "advSharesM": 0.94,
       "sharesOutM": 331.63,
       "freeFloatPct": 98.6,
@@ -20241,9 +20241,9 @@
       "marginRatio": 4.78,
       "marginAsOf": "2026-12-04",
       "pbrZ": 1.34,
-      "perZ": 0.55,
+      "perZ": 0.52,
       "roeZ": 1.14,
-      "valZ": 0.95,
+      "valZ": 0.93,
       "catalysts": [
         {
           "date": "2026-12-01",
@@ -20274,7 +20274,7 @@
         "value": 0,
         "cash": 16,
         "prof": 0,
-        "payout": 20,
+        "payout": 21,
         "float": 100
       },
       "activistCandidate": false
@@ -20300,7 +20300,7 @@
       "revenueGrowthYoY": 29.8,
       "epsGrowthYoY": 473.5,
       "belowBook": false,
-      "perf1Y": 44.35,
+      "perf1Y": 43.6,
       "sparkline": [
         2033.0,
         1974.0,
@@ -20321,9 +20321,9 @@
         2049.0,
         1958.0,
         1928.5,
-        1929.0
+        null
       ],
-      "advValueB": 3.891,
+      "advValueB": 3.99,
       "advSharesM": 1.996,
       "sharesOutM": 244.0,
       "freeFloatPct": 90.5,
@@ -20386,7 +20386,7 @@
       "revenueGrowthYoY": 4.4,
       "epsGrowthYoY": 17.7,
       "belowBook": true,
-      "perf1Y": -23.5,
+      "perf1Y": -23.57,
       "sparkline": [
         2022.5,
         2051.0,
@@ -20407,9 +20407,9 @@
         1939.5,
         1840.0,
         1832.5,
-        1854.5
+        null
       ],
-      "advValueB": 7.453,
+      "advValueB": 7.467,
       "advSharesM": 4.086,
       "sharesOutM": 555.19,
       "freeFloatPct": 91.2,
@@ -20419,7 +20419,7 @@
       "shortSharesM": 4.61,
       "shortDtc": 1.1,
       "shortReporters": 1,
-      "shortPctChange": -0.03,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.75,
@@ -20475,8 +20475,8 @@
       "price": 2513.0,
       "change": -57.5,
       "changePercent": -2.24,
-      "marketCapB": 1064.14,
-      "per": 12.08,
+      "marketCapB": 1060.34,
+      "per": 11.91,
       "pbr": 0.85,
       "dividendYield": 1.75,
       "roe": 7.47,
@@ -20486,7 +20486,7 @@
       "revenueGrowthYoY": 4.6,
       "epsGrowthYoY": 64.9,
       "belowBook": true,
-      "perf1Y": -1.02,
+      "perf1Y": -2.47,
       "sparkline": [
         2695.0,
         2726.0,
@@ -20507,14 +20507,14 @@
         2642.0,
         2606.0,
         2563.5,
-        2513.0
+        null
       ],
-      "advValueB": 5.15,
+      "advValueB": 5.179,
       "advSharesM": 1.978,
-      "sharesOutM": 423.45,
-      "freeFloatPct": 95.6,
+      "sharesOutM": 421.94,
+      "freeFloatPct": 95.9,
       "netCashB": 58.95,
-      "netCashPct": 5.5,
+      "netCashPct": 5.6,
       "shortPct": null,
       "shortSharesM": null,
       "shortDtc": null,
@@ -20583,7 +20583,7 @@
       "change": -7.5,
       "changePercent": -0.56,
       "marketCapB": 587.04,
-      "per": 18.22,
+      "per": 18.0,
       "pbr": 1.16,
       "dividendYield": 1.95,
       "roe": 6.76,
@@ -20593,7 +20593,7 @@
       "revenueGrowthYoY": 8.1,
       "epsGrowthYoY": 11.5,
       "belowBook": false,
-      "perf1Y": 24.71,
+      "perf1Y": 23.11,
       "sparkline": [
         1289.5,
         1290.0,
@@ -20614,9 +20614,9 @@
         1318.5,
         1334.5,
         1340.0,
-        1334.5
+        null
       ],
-      "advValueB": 3.733,
+      "advValueB": 3.793,
       "advSharesM": 2.764,
       "sharesOutM": 439.9,
       "freeFloatPct": 96.7,
@@ -20634,9 +20634,9 @@
       "marginRatio": 0.93,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.31,
-      "perZ": -0.09,
+      "perZ": -0.1,
       "roeZ": -0.74,
-      "valZ": -0.2,
+      "valZ": -0.21,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -20645,7 +20645,7 @@
         "value": 15,
         "cash": 54,
         "prof": 16,
-        "payout": 29,
+        "payout": 30,
         "float": 100
       },
       "activistCandidate": false
@@ -20671,7 +20671,7 @@
       "revenueGrowthYoY": 2.4,
       "epsGrowthYoY": -57.7,
       "belowBook": false,
-      "perf1Y": 24.14,
+      "perf1Y": 23.99,
       "sparkline": [
         2206.5,
         2225.5,
@@ -20692,9 +20692,9 @@
         2144.5,
         2093.0,
         2057.0,
-        2064.5
+        null
       ],
-      "advValueB": 2.822,
+      "advValueB": 2.824,
       "advSharesM": 1.299,
       "sharesOutM": 293.02,
       "freeFloatPct": 96.0,
@@ -20704,7 +20704,7 @@
       "shortSharesM": 6.89,
       "shortDtc": 5.3,
       "shortReporters": 3,
-      "shortPctChange": 0.11,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 0.79,
@@ -20756,7 +20756,7 @@
       "revenueGrowthYoY": 8.1,
       "epsGrowthYoY": 11.4,
       "belowBook": false,
-      "perf1Y": -10.76,
+      "perf1Y": -10.45,
       "sparkline": [
         2833.0,
         2870.0,
@@ -20777,9 +20777,9 @@
         2831.5,
         2790.5,
         2795.0,
-        2787.5
+        null
       ],
-      "advValueB": 2.536,
+      "advValueB": 2.562,
       "advSharesM": 0.885,
       "sharesOutM": 174.04,
       "freeFloatPct": 96.9,
@@ -20877,7 +20877,7 @@
       "revenueGrowthYoY": -2.9,
       "epsGrowthYoY": 105.2,
       "belowBook": true,
-      "perf1Y": 15.52,
+      "perf1Y": 16.19,
       "sparkline": [
         4154.0,
         4134.0,
@@ -20898,9 +20898,9 @@
         4783.0,
         4714.0,
         4651.0,
-        4742.0
+        null
       ],
-      "advValueB": 5.704,
+      "advValueB": 5.749,
       "advSharesM": 1.212,
       "sharesOutM": 145.04,
       "freeFloatPct": 98.9,
@@ -20963,7 +20963,7 @@
       "revenueGrowthYoY": 53.3,
       "epsGrowthYoY": 2.4,
       "belowBook": true,
-      "perf1Y": 22.13,
+      "perf1Y": 21.88,
       "sparkline": [
         3140.0,
         3175.0,
@@ -20984,9 +20984,9 @@
         2971.0,
         2897.5,
         2930.5,
-        2936.5
+        null
       ],
-      "advValueB": 3.237,
+      "advValueB": 3.292,
       "advSharesM": 1.063,
       "sharesOutM": 138.49,
       "freeFloatPct": 98.0,
@@ -20996,7 +20996,7 @@
       "shortSharesM": 6.39,
       "shortDtc": 6.0,
       "shortReporters": 5,
-      "shortPctChange": -0.09,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 2.9,
@@ -21041,7 +21041,7 @@
       "revenueGrowthYoY": 22.9,
       "epsGrowthYoY": 37.1,
       "belowBook": false,
-      "perf1Y": 45.27,
+      "perf1Y": 44.95,
       "sparkline": [
         1654.5,
         1690.5,
@@ -21062,9 +21062,9 @@
         1742.0,
         1686.5,
         1661.5,
-        1681.0
+        null
       ],
-      "advValueB": 17.909,
+      "advValueB": 18.145,
       "advSharesM": 10.531,
       "sharesOutM": 2751.4,
       "freeFloatPct": 94.7,
@@ -21082,9 +21082,9 @@
       "marginRatio": 11.9,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.19,
-      "perZ": -0.34,
+      "perZ": -0.33,
       "roeZ": 0.01,
-      "valZ": -0.27,
+      "valZ": -0.26,
       "catalysts": [
         {
           "date": "2026-12-01",
@@ -21141,7 +21141,7 @@
       "revenueGrowthYoY": 8.6,
       "epsGrowthYoY": 24.1,
       "belowBook": false,
-      "perf1Y": 38.77,
+      "perf1Y": 38.85,
       "sparkline": [
         2605.0,
         2653.0,
@@ -21162,9 +21162,9 @@
         2497.0,
         2389.0,
         2362.5,
-        2399.5
+        null
       ],
-      "advValueB": 6.774,
+      "advValueB": 6.871,
       "advSharesM": 2.747,
       "sharesOutM": 682.52,
       "freeFloatPct": 100.5,
@@ -21182,7 +21182,7 @@
       "marginRatio": 1.64,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.19,
-      "perZ": -0.11,
+      "perZ": -0.1,
       "roeZ": -0.54,
       "valZ": -0.15,
       "catalysts": [
@@ -21262,7 +21262,7 @@
       "revenueGrowthYoY": 48.5,
       "epsGrowthYoY": 47.6,
       "belowBook": false,
-      "perf1Y": 31.69,
+      "perf1Y": 32.51,
       "sparkline": [
         6938.0,
         7237.0,
@@ -21283,9 +21283,9 @@
         6729.0,
         6529.0,
         6403.0,
-        6456.0
+        null
       ],
-      "advValueB": 5.384,
+      "advValueB": 5.514,
       "advSharesM": 0.799,
       "sharesOutM": 189.0,
       "freeFloatPct": 98.5,
@@ -21348,7 +21348,7 @@
       "revenueGrowthYoY": -82.7,
       "epsGrowthYoY": -20.5,
       "belowBook": false,
-      "perf1Y": -5.16,
+      "perf1Y": -8.02,
       "sparkline": [
         142.3,
         143.3,
@@ -21369,9 +21369,9 @@
         146.7,
         144.0,
         143.3,
-        143.0
+        null
       ],
-      "advValueB": 7.958,
+      "advValueB": 8.002,
       "advSharesM": 54.701,
       "sharesOutM": 6708.49,
       "freeFloatPct": 82.5,
@@ -21389,9 +21389,9 @@
       "marginRatio": 10.56,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.32,
-      "perZ": -0.45,
+      "perZ": -0.44,
       "roeZ": 0.4,
-      "valZ": -0.39,
+      "valZ": -0.38,
       "catalysts": [
         {
           "date": "2026-11-12",
@@ -21434,7 +21434,7 @@
       "revenueGrowthYoY": 14.3,
       "epsGrowthYoY": 19.6,
       "belowBook": false,
-      "perf1Y": 39.32,
+      "perf1Y": 39.76,
       "sparkline": [
         4879.0,
         4966.0,
@@ -21455,9 +21455,9 @@
         5085.0,
         4901.0,
         4851.0,
-        4864.0
+        null
       ],
-      "advValueB": 7.447,
+      "advValueB": 7.612,
       "advSharesM": 1.513,
       "sharesOutM": 476.46,
       "freeFloatPct": 99.3,
@@ -21475,7 +21475,7 @@
       "marginRatio": 2.46,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.04,
-      "perZ": -0.1,
+      "perZ": -0.09,
       "roeZ": -0.33,
       "valZ": -0.07,
       "catalysts": [
@@ -21510,7 +21510,7 @@
       "change": -3.0,
       "changePercent": -0.11,
       "marketCapB": 550.66,
-      "per": 8.84,
+      "per": 8.76,
       "pbr": 0.85,
       "dividendYield": 2.66,
       "roe": 10.32,
@@ -21520,7 +21520,7 @@
       "revenueGrowthYoY": -0.4,
       "epsGrowthYoY": 75.8,
       "belowBook": true,
-      "perf1Y": 9.9,
+      "perf1Y": 10.43,
       "sparkline": [
         2952.5,
         2898.0,
@@ -21541,9 +21541,9 @@
         2867.0,
         2840.5,
         2826.0,
-        2816.0
+        null
       ],
-      "advValueB": 1.661,
+      "advValueB": 1.677,
       "advSharesM": 0.573,
       "sharesOutM": 195.55,
       "freeFloatPct": 97.3,
@@ -21598,7 +21598,7 @@
       "revenueGrowthYoY": 3.8,
       "epsGrowthYoY": 66.4,
       "belowBook": false,
-      "perf1Y": 4.49,
+      "perf1Y": 4.06,
       "sparkline": [
         1797.0,
         1785.0,
@@ -21619,9 +21619,9 @@
         1750.0,
         1772.0,
         1756.5,
-        1739.0
+        null
       ],
-      "advValueB": 2.305,
+      "advValueB": 2.325,
       "advSharesM": 1.288,
       "sharesOutM": 338.32,
       "freeFloatPct": 98.5,
@@ -21631,7 +21631,7 @@
       "shortSharesM": 4.94,
       "shortDtc": 3.8,
       "shortReporters": 2,
-      "shortPctChange": 0.63,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-07",
       "shortCandidate": false,
       "marginLongM": 0.4,
@@ -21684,12 +21684,12 @@
       "nameJp": "京王電鉄",
       "sector": "Industrials",
       "segment": "Prime",
-      "price": 723.7000122070312,
+      "price": 723.7,
       "change": -7.1,
       "changePercent": -0.97,
       "marketCapB": 418.94,
-      "per": 10.88,
-      "pbr": 0.9,
+      "per": 9.94,
+      "pbr": 0.92,
       "dividendYield": 3.04,
       "roe": 8.62,
       "roa": 2.61,
@@ -21698,7 +21698,7 @@
       "revenueGrowthYoY": -5.5,
       "epsGrowthYoY": -37.8,
       "belowBook": true,
-      "perf1Y": -7.86,
+      "perf1Y": -7.61,
       "sparkline": [
         783.1,
         768.5,
@@ -21719,9 +21719,9 @@
         719.2,
         729.2,
         731.0,
-        723.7
+        null
       ],
-      "advValueB": 1.669,
+      "advValueB": 1.672,
       "advSharesM": 2.237,
       "sharesOutM": 578.88,
       "freeFloatPct": 97.5,
@@ -21738,10 +21738,10 @@
       "marginShortM": 0.04,
       "marginRatio": 44.37,
       "marginAsOf": "2026-12-04",
-      "pbrZ": -0.4,
-      "perZ": -0.34,
+      "pbrZ": -0.39,
+      "perZ": -0.36,
       "roeZ": -0.49,
-      "valZ": -0.37,
+      "valZ": -0.38,
       "catalysts": [
         {
           "date": "2026-12-04",
@@ -21767,12 +21767,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 26,
+      "activistScore": 27,
       "activistSub": {
-        "value": 37,
+        "value": 36,
         "cash": 0,
         "prof": 0,
-        "payout": 34,
+        "payout": 40,
         "float": 100
       },
       "activistCandidate": false
@@ -21798,7 +21798,7 @@
       "revenueGrowthYoY": 7.4,
       "epsGrowthYoY": -10.6,
       "belowBook": false,
-      "perf1Y": 30.82,
+      "perf1Y": 30.19,
       "sparkline": [
         1488.5,
         1483.5,
@@ -21819,9 +21819,9 @@
         1623.5,
         1616.5,
         1615.0,
-        1525.0
+        null
       ],
-      "advValueB": 3.035,
+      "advValueB": 3.027,
       "advSharesM": 1.945,
       "sharesOutM": 482.24,
       "freeFloatPct": 94.1,
@@ -21839,7 +21839,7 @@
       "marginRatio": 1.69,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.27,
-      "perZ": -0.21,
+      "perZ": -0.2,
       "roeZ": -0.44,
       "valZ": -0.24,
       "catalysts": [
@@ -21888,7 +21888,7 @@
       "change": -31.0,
       "changePercent": -1.33,
       "marketCapB": 730.19,
-      "per": 93.45,
+      "per": 92.7,
       "pbr": 1.31,
       "dividendYield": 2.0,
       "roe": 1.44,
@@ -21898,7 +21898,7 @@
       "revenueGrowthYoY": -1.3,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 7.61,
+      "perf1Y": 7.24,
       "sparkline": [
         2325.0,
         2297.5,
@@ -21919,9 +21919,9 @@
         2302.0,
         2360.0,
         2340.5,
-        2305.5
+        null
       ],
-      "advValueB": 2.983,
+      "advValueB": 3.025,
       "advSharesM": 1.292,
       "sharesOutM": 316.71,
       "freeFloatPct": 74.4,
@@ -21939,9 +21939,9 @@
       "marginRatio": 0.93,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.26,
-      "perZ": 2.4,
+      "perZ": 2.35,
       "roeZ": -1.46,
-      "valZ": 1.07,
+      "valZ": 1.04,
       "catalysts": [
         {
           "date": "2026-11-04",
@@ -21984,7 +21984,7 @@
       "revenueGrowthYoY": 11.8,
       "epsGrowthYoY": 724.9,
       "belowBook": false,
-      "perf1Y": 81.13,
+      "perf1Y": 80.04,
       "sparkline": [
         5629.0,
         5631.0,
@@ -22005,9 +22005,9 @@
         5983.0,
         5915.0,
         5961.0,
-        5911.0
+        null
       ],
-      "advValueB": 5.368,
+      "advValueB": 5.504,
       "advSharesM": 0.917,
       "sharesOutM": 234.0,
       "freeFloatPct": 89.0,
@@ -22091,7 +22091,7 @@
       "revenueGrowthYoY": 10.0,
       "epsGrowthYoY": -74.7,
       "belowBook": false,
-      "perf1Y": 11.12,
+      "perf1Y": 11.16,
       "sparkline": [
         1237.5,
         1244.5,
@@ -22112,9 +22112,9 @@
         1342.0,
         1312.0,
         1319.5,
-        1312.5
+        null
       ],
-      "advValueB": 1.343,
+      "advValueB": 1.354,
       "advSharesM": 1.053,
       "sharesOutM": 330.68,
       "freeFloatPct": 88.6,
@@ -22188,7 +22188,7 @@
       "change": 46.0,
       "changePercent": 2.69,
       "marketCapB": 498.72,
-      "per": 17.5,
+      "per": 18.08,
       "pbr": 1.6,
       "dividendYield": 3.18,
       "roe": 9.18,
@@ -22198,7 +22198,7 @@
       "revenueGrowthYoY": 7.9,
       "epsGrowthYoY": 24.5,
       "belowBook": false,
-      "perf1Y": -17.51,
+      "perf1Y": -18.29,
       "sparkline": [
         1821.0,
         1812.0,
@@ -22219,9 +22219,9 @@
         1800.0,
         1766.0,
         1715.0,
-        1759.0
+        null
       ],
-      "advValueB": 3.192,
+      "advValueB": 3.203,
       "advSharesM": 1.861,
       "sharesOutM": 283.52,
       "freeFloatPct": 46.9,
@@ -22239,9 +22239,9 @@
       "marginRatio": 6.15,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.82,
-      "perZ": -0.27,
+      "perZ": -0.16,
       "roeZ": -0.91,
-      "valZ": -0.54,
+      "valZ": -0.49,
       "catalysts": [
         {
           "date": "2026-11-04",
@@ -22253,9 +22253,9 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 13,
+      "activistScore": 12,
       "activistSub": {
-        "value": 11,
+        "value": 10,
         "cash": 24,
         "prof": 0,
         "payout": 0,
@@ -22284,7 +22284,7 @@
       "revenueGrowthYoY": 12.9,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 12.1,
+      "perf1Y": 13.59,
       "sparkline": [
         1098.5,
         1103.0,
@@ -22305,9 +22305,9 @@
         1118.0,
         1115.0,
         1098.5,
-        1074.5
+        null
       ],
-      "advValueB": 1.875,
+      "advValueB": 1.894,
       "advSharesM": 1.716,
       "sharesOutM": 358.63,
       "freeFloatPct": 87.8,
@@ -22380,7 +22380,7 @@
       "change": -19.5,
       "changePercent": -1.87,
       "marketCapB": 213.87,
-      "per": 5.65,
+      "per": 5.68,
       "pbr": 0.44,
       "dividendYield": 2.69,
       "roe": 8.22,
@@ -22390,7 +22390,7 @@
       "revenueGrowthYoY": 3.9,
       "epsGrowthYoY": -54.6,
       "belowBook": true,
-      "perf1Y": 8.67,
+      "perf1Y": 8.34,
       "sparkline": [
         1063.5,
         1076.0,
@@ -22411,9 +22411,9 @@
         1068.0,
         1070.5,
         1044.0,
-        1023.5
+        null
       ],
-      "advValueB": 0.645,
+      "advValueB": 0.644,
       "advSharesM": 0.607,
       "sharesOutM": 208.96,
       "freeFloatPct": 88.9,
@@ -22431,7 +22431,7 @@
       "marginRatio": 12.51,
       "marginAsOf": "2026-12-04",
       "pbrZ": -0.75,
-      "perZ": -0.88,
+      "perZ": -0.87,
       "roeZ": 0.06,
       "valZ": -0.81,
       "catalysts": [
@@ -22450,7 +22450,7 @@
         "value": 76,
         "cash": 0,
         "prof": 0,
-        "payout": 70,
+        "payout": 69,
         "float": 100
       },
       "activistCandidate": false
@@ -22476,7 +22476,7 @@
       "revenueGrowthYoY": 48.7,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 13.11,
+      "perf1Y": 13.32,
       "sparkline": [
         1283.5,
         1291.5,
@@ -22497,9 +22497,9 @@
         1278.5,
         1267.0,
         1233.5,
-        1210.5
+        null
       ],
-      "advValueB": 2.776,
+      "advValueB": 2.761,
       "advSharesM": 2.206,
       "sharesOutM": 500.41,
       "freeFloatPct": 96.5,
@@ -22509,7 +22509,7 @@
       "shortSharesM": 7.39,
       "shortDtc": 3.3,
       "shortReporters": 1,
-      "shortPctChange": -0.13,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-04",
       "shortCandidate": false,
       "marginLongM": 3.87,
@@ -22615,53 +22615,53 @@
     "decliners": 131,
     "unchanged": 2,
     "belowBookCount": 71,
-    "avgPer": 21.05,
+    "avgPer": 21.04,
     "avgPbr": 2.08,
     "avgDiv": 2.53,
     "totalListings": 245
   },
   "headlines": [
     {
-      "title": "Japan may intervene if yen weakens beyond 160 per dollar, says former BOJ board member",
-      "publisher": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQlZ4S2dxVjFjczZOUjdSUjc3ejNrTF81QTNTZ1JjVHQ3T1ozV2NLMmNRNjVDTWhzaWtOamRVdllWWThlUEd6TWVmUUtMTmlRaDcwOGhLZ2llcTVhZXh0dDV0Qm0wZDJFOVJkOW1XLU1xY3RLWGVlRHlUTWtFaFlCd3FTSFJvSllMSUxDN0ZMR2M5QnNEa0s2UldQVUhNR201XzdiTFBVQUxmVWxORTF2TjNZUVNIV1hTMmF5TFN2eTdobEo4SGVfeW56UjF1YTh2WjBBMEFUazJJVzdpZ2RVYjJpVVJOdF92NlpVTEQ4TWxEMHByby1GejhBbDNmb2ZlVHhqMWZn0gGLAkFVX3lxTFBMRUd0MWFETHNSUUVPMTVEaFVkcnZGSGtWSnRFTjZfcXQ5Q0NDdUlYTzFnLWhiendzRGZTMFB5TGw1amhLRHY4RDdvY0M3eGtrWmltTnpDSG42SXRuVkloR0otUENpOG85UzJZNFBFWFhMWVo2TVd6VE12N2dZZ3hfbllUc3dsazhiT00yZVJvV05rV19BR3FiYkJ1TW43Z3psOWdFWTQ4aGQ5NWJ1VXJFMWROZXhMX2lZWFN2OXNNTVhYZmtkMG5veWJZRWhfME5IanJJZ1BaTDBTSkFpZzU5czRybmNZMm13VFNQT3R4S2NoX1c0S1ZqbG1LbFFud3pGTWZ4SjVPOHhvaw?oc=5",
-      "publishedTs": 1796720568
-    },
-    {
-      "title": "Japan Nov. bankruptcies hit 14-year high on hiring woes, costs",
-      "publisher": "毎日新聞",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVWExIU2RVbTBwcFhubXAzVUkwTEpPazQyeGdzQjBXMl9fTFUxSElGVkFPZGIwVUViMk0yOXlRMEdtQjVQUDhreEs0NzNFY0VReUVodXZZYko5VHJtaGt4RUN6dXdNUHRxMVFzOVhzNTFGRlk?oc=5",
-      "publishedTs": 1796718777
-    },
-    {
-      "title": "Japan's Q3 GDP contraction widens on weak exports, inventories",
-      "publisher": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdktveG9CZWlSWjAwdWFmRVpHdVdTOFpSV1JlRGVWa1pWRjhjSDlSQmlPWERJUkE3QmEzMnYyeG5JTkF1Q2RRV2lzcDVaS0FQajNTUWlrV1JFOEZMSFNOSkVCV1F1NlR0ZlJjRzlpOFU3UGQ0cDJBS1FaVHZ5U1FFSHZYT1liUnNRbXAzeWRMbG9rVFlsaW9Ccg?oc=5",
-      "publishedTs": 1796717678
-    },
-    {
-      "title": "US market slips under weight of Nvidia, Tesla losses",
-      "publisher": "The Arkansas Democrat-Gazette",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdTZxWjMySm5rUklLTEpKbTcxTS1kbDh2aUZxNklqbFhKbHZYN3FEYVc1b2UzdU5nazh3amNNU2dLdDVCUUFlVEN6eURJeV9CRXlHSVp5cWVmM2ZEdlB5cjkydGQ4U2ktR0RzLUhzTkJsSjN6dTVjNUNfdXBIR3hidUpfRWxIYWlxOHljTDU0ZFR4akJ3a25tTw?oc=5",
-      "publishedTs": 1796717640
-    },
-    {
-      "title": "Yen edges lower after Japan's economy contracts more than expected",
-      "publisher": "Economies.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbFZkMFFSSnd2WFJMQTNkcXVmVmVHODFoYk1FcWFiUVBCTFAxcTBKM0huTTluUk9Oa2F0eUxmRUw3Y2dmMElMRTZHZFR4dEVjS2ZtbnJRcjBBUXNkX3NnbE5EN2FxbHB2Ti1xZWZfRXRKU1RBOThIdUJHTGh3aDdUc3I2SmFMX1hscUlNZ2RCd2RBREtzdEpiMVZDbHRFWXVoZXdFYmxWSkNwcThEUWN6WThyZldYcHVqSlhONWdBWTM?oc=5",
-      "publishedTs": 1796716680
-    },
-    {
-      "title": "Japanese Yen: May extend gains against US Dollar - UOB",
+      "title": "Japanese Yen underperforms on disappointing domestic data, Fed decision looms",
       "publisher": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRFpfQ3BkQWpNQXc5eWJjZldaT3FuVXU3M1BPQWRtSTBOVFRYT2lIYmhJMW1RbHNZQjVWRmZTekJDSWlRcHlnX0c5TTI4SE42YWZwQ0tUVGd4bmJOSmtvQ1EzWDdnY0Q4NkVXQnp3UVM5NzFfQmJISEJRTDZFS1cwX1VfRGJQRnFGVjZHazFjT0FObl9hdUpFRmh3?oc=5",
-      "publishedTs": 1796716369
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbnBDaFYzdW14T0x2NVFzdmdhSzZjcnNyYVFZVXdCajN2bFFTWjM0RTl2cG5ha1J0cURfS0l0WVRUNkZ4MGZqQml3QnYxZkNRNUxnaVJGSlRzSTJWRHE4YXlFbXZ3MHQtX3dPaU5EeVBJZ2tBRUVOYTVwYVFoMF8yRzhmYVVWeWpNR2g3TG1femZiWUF2b1B4OXUyWWRXWVpoaW00Vmo0TmMwMnFtN3UyNWQ4RFlPYmVTUkFR?oc=5",
+      "publishedTs": 1796753520
     },
     {
-      "title": "Japan's Nikkei recoups losses as investors close short positions ahead of Fed",
-      "publisher": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV2JtOGh2V2s0a1lsRG0wa0JfS2Y1Qk84Y19jRTVOT3hmQlNlTjF5SEw1MzF5akFtR1dzSlJzUGt4ZUFjQWlGdXFfR3pnRzJrYVN6MTZvTUxwX1ZVbENkYzhwMzVuZnNUOFo0bmdVeXhYcy0yNG02Mi1PbVRiQVNNczNkQU9keWlSTUFzdC1TSHBELUtFalJQb0RVbGhUMzJYRWxucTRnU0o4TDFtT3RNU3k5VXpNM0lhMlk1TUxjT0FlRlVyQ0RWNjhR?oc=5",
-      "publishedTs": 1796716019
+      "title": "Sugimoto Chooses SoftBank Over KT Wiz Despite Trainee Status",
+      "publisher": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQUlUWXlJWHlGakp2WnN2bmticVg0d2hTdmNYYzg0YmthRGlDOW5GWDBzWmlVdHpsazNIcGlDblo3MGhkdUw1OGhnNjJpWC1pUlNXblZpVm9pbjRoQkJMN01laS1WRW92eW9YaEZsbG56bmtZTVl6LVRRRkhFMUtIdmlVWjROdw?oc=5",
+      "publishedTs": 1796746759
+    },
+    {
+      "title": "Japanese Yen has limited room to rise against US Dollar despite BoJ outlook – BBH",
+      "publisher": "www.tmgm.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVnplTnRJR2szM3lGNzI5T1M4bVE0NnpKQ0V4eEcwbG5TZG9EWGIwZm14TXllN3ZXTkpudTBKV1d2OEl5ZmJmTUNvNWhZaWVoVXo5a0pMUkFBclNqa0VOVGRGQ2JmSVFmQUJNamRVaXdGdXpCbGdYbXkwbGN2WElSOS1nSTZwS194VmhxSlFsYVl5MW52MTExblJnWXhYY1R0RVM0VUdCRGozRmE0V3dnY2R0aXJMeGNzSWtEeE5vc0V2aFlxY0g4bmVBeURxajNXaDNmNQ?oc=5",
+      "publishedTs": 1796744588
+    },
+    {
+      "title": "No one happy with Japanese government’s proposal to “pay 10 million yen” for a third child",
+      "publisher": "SoraNews24",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUd1ZklQMjFzQnQ4UC1LYVpiSDliekhPTkszdnpUT01ZdEJDXzJtdWFaMzVjdTJTei1HWmdBNTRMcm4wbWtNa01IOWhfNTY4a0ctTHZDcHljLUlRMUNmeE9JbW5tYm1BYjc3clhFU2NTTEZCczlaNlZoNGJFTHlsWWZSUGlZNFhCV1VEakVKNHFXYlJCd0c1MXRoTjZRdEhBdmxibXlvTWp1ajZmbzlSdm8zUDJ5UnNOZVBrNFQ5MNIBxAFBVV95cUxOaHNDdFgxaFo3TmloQnBJdU9KbFJtM1F2QUYzb2ZxSmM5MXhWb21TdndKbVp2RW50amJid0ZhaU12VVotc0J0QzJGY2VpZ3hESlBpSnAwTWttckVoWnUxVlpsUzlHdE05cVd5TkFKVHFHNFBVZFFrSmU3R3I0ZVJxeDE0UktPZjBjNXQzZktFcE5oQmlaUllxQzRjOVg3OEx6YVdTTDFvYmxPa3JnY0phZF9BcEhfNy1NeE9ERVBBOWtvanhT?oc=5",
+      "publishedTs": 1796742012
+    },
+    {
+      "title": "This ETF Could Reward Patient Japan Investors",
+      "publisher": "ETF Database",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTl9DSmZEbWxnRFBkRXRjZkc1Tk85UG1WTEVLOVZoM0g5SGdYb3BKZ0JjbUhobV9aZ1FyVFVjaGxMZTJhekFrRWQ5Wk8zNzBwdFpXOFRHR0lyMzhfWVZpMFBqN0tiNVBWRmpFRWF5LXhqN0tXVFZIeHBHOWttbGJQMkpFVE45cmwzczJjeEFUT3NMc05zaTRF?oc=5",
+      "publishedTs": 1796741794
+    },
+    {
+      "title": "Japanese Yen: Upside limited against US Dollar despite BoJ outlook – BBH",
+      "publisher": "FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1JjN3dGV21ZRFBsQ2hXY1gtTHJBdHdQckZrYW5ENm40QlpJQW9oMlNxVXdhcWVScjlrOXBpWWtyOURqemtMNFpOSUh6MFcxdk5mUjhQcEZqN2lPTkFNSjlRcWRET0c2MnR1YVhOOWc0LXpRTXJYd01yc3ZWcFIyam1pMnhOOG43YXFTTEY1bzc4NFBMdnpISEswcmFvcU5ReUptRExhQ0VEQ3ZtcDdlTFF3?oc=5",
+      "publishedTs": 1796737681
+    },
+    {
+      "title": "Japan stocks higher at close of trade; Nikkei 225 up 0.67%",
+      "publisher": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVJOVS04cl9Hc0xnQmF1WHozVFVHUjk3eWJtbHI3Z2tKUmRGdXhVcjZ6UjJKWWtxeWh2WUdLRXJwd0hzbjdBZEVOWE1iYlRoaFBBWjBRZGo4STRoQWJlenlXZi03cDZkYXJsdnpwS01lYWpqMmNPTi1reWFucGFQd1lBSVo3dlZUbU5Va0wxTlFMaHBKWnZpanh6dlppQzR4R1FLVUE2TTNEdW0zRy0yck5B?oc=5",
+      "publishedTs": 1796735026
     }
   ],
   "marketTone": null,
@@ -22676,8 +22676,8 @@
     "coveredStocks": 0
   },
   "catalystData": {
-    "edinet": true,
-    "tdnet": true,
+    "edinet": false,
+    "tdnet": false,
     "reform": false
   }
 }
