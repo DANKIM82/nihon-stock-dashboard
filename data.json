@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11T13:03:04.953406+00:00",
+  "asOf": "2026-12-12T00:43:58.537427+00:00",
   "source": "yfinance",
   "counts": {
     "stocks": 245,
@@ -11,12 +11,13 @@
       "symbol": "N225",
       "nameKo": "닛케이 225",
       "nameEn": "Nikkei 225",
-      "value": 57564.61,
-      "change": -2249.43,
-      "changePercent": -3.76,
+      "value": 59814.04,
+      "change": 459.05,
+      "changePercent": 0.77,
       "high52w": 72831.73,
       "low52w": 48643.78,
       "sparkline": [
+        60819.36,
         61142.35,
         59662.02,
         58860.43,
@@ -35,8 +36,7 @@
         59623.36,
         60012.33,
         59354.99,
-        59814.04,
-        57564.61
+        59814.04
       ]
     },
     {
@@ -15746,8 +15746,8 @@
       "sector": "Materials",
       "segment": "Prime",
       "price": 496.0,
-      "change": 0.0,
-      "changePercent": 0.0,
+      "change": null,
+      "changePercent": null,
       "marketCapB": 252.57,
       "per": 16.19,
       "pbr": 0.47,
@@ -22535,7 +22535,7 @@
     },
     {
       "sector": "Materials",
-      "changePercent": -4.2,
+      "changePercent": -4.31,
       "avgPbr": 1.2,
       "count": 37
     },
@@ -22597,62 +22597,19 @@
   "marketSummary": {
     "advancers": 20,
     "decliners": 224,
-    "unchanged": 1,
+    "unchanged": 0,
     "belowBookCount": 72,
     "avgPer": 20.69,
     "avgPbr": 2.03,
     "avgDiv": 2.59,
     "totalListings": 245
   },
-  "headlines": [
-    {
-      "title": "Japan sets $410 billion defence plan as US presses allies for more",
-      "publisher": "The Straits Times",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVJzaE1BaF9EWXRmQ0JTcU4yQmJtMlZDWEk3Q2xBYnJxWm0yS2xwd0gxZS1jeTNReWJaSVJLekxNMEstNERnSTc5NEJCdDZkSE03a3Z6SlZIVkVUMjY5Mmh1Ni1ac2MyUDhKMlhRcmJ1N1NtcGVMNUpHRFlrcjRTbF9BMTZhbjFjVzN4ZzZjYWV2aHNLWUFfRXNCOFNuVHA3Tmo1VGRERGJpYlpwYWdnM1A0MHhjcktCU3VzYw?oc=5",
-      "publishedTs": 1796993880
-    },
-    {
-      "title": "Japan Tobacco and Altria plan joint offer for Imperial Brands, Nikkei says",
-      "publisher": "Startup Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN0JKSjhBXzV0aXdoaU1aVmZUVC1CWEdENmwzaHNTdUFpdVl0WlhiMVBiekVweVhmSXJiRVpnanN4ckxoazdUc1lzYzZkZ2NIZzlYbXlSUlFRTlNHdTRmTzZDR3FOZnU2dEpvcDFsX0x4TU9IM2lzZFJ4UlBwVHNydTB6dnRwRHR3VDMtWkJDdUlCZWxfTDBIN0c5czFaTU9GMGpn?oc=5",
-      "publishedTs": 1796993542
-    },
-    {
-      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
-      "publisher": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
-      "publishedTs": 1796992338
-    },
-    {
-      "title": "World shares sink after inflation report sends U.S. stocks tumbling, while Brent crude falls 5%",
-      "publisher": "BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcWxPOUU3NXcyOVRLTXJJS3o5ZlM3N3RGMEthb1FzRkN4Nm9XYW5kR1FsVWtzTks5M2JlZGRVYUw4d3RQRjQxci1lY0ZncmJoczk2dnhUT3lMUU5KZFVVdkhUMFl0ak1ON0x1ZWI5N1VxSXJBTzFKY3poWHR5QUVVNE1QR292WVdKX2pyMzNRNFNsUFZrRFk3RmdDOU00bUVYY3hWSVZSeGN3NjU2MUt1MGtOR1RxS2Vna09YdTIyUlJZWG5IekVNZDhRR2p5b2ZfVktoYzNR?oc=5",
-      "publishedTs": 1796991979
-    },
-    {
-      "title": "Nikkei 225 retreats on AI, chip sell-off | NHK WORLD-JAPAN News",
-      "publisher": "NHKニュース",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oVmwxYUYwbElIYno3QVY3dDhqVWpYc3JDZlJJOVZUVXhic29QZXpXS2M2NDA4LUExaE9hdFprUVRlSkRWWEpGVFhEWEpKMkRoODFRampCMlBNLURuVFR6YzJWUQ?oc=5",
-      "publishedTs": 1796991262
-    },
-    {
-      "title": "Japanese Yen: Intervention threat tempered by positioning – BBH",
-      "publisher": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDdsTDZ0OTJwc2czMnpyNWVxdXJhN04tRnN6Y1VfNFFPcmFzR0FJMURvcE1YNlY1YnRKQ2Z6cDhjbEhUakhfX0hPc1o5Ui11S0RqVXU2MlRjWFZOSTJobnRSbnJLM1J0NkE1d295c3J2VXc5SzgwYWU4cmRYeHotVXh4dVItRkNaTUl1ZGl3Ni1XVUFtNG40RENzZFI2cGt0eTRHRmNB?oc=5",
-      "publishedTs": 1796989189
-    },
-    {
-      "title": "Japan Finance Minister Warns of Decisive Action as Yen Falls",
-      "publisher": "jiji press",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtZjl6cUN6R2VmbV8yOVNDVjhqMVNPcklYZ1hiOUJROXgwY2RqUlczT3NvclF1R3pfbkxNNU5UTDNaLUpDUlliMVRoSTZjRUxWS1BOZDdtbW9Tc1RDWldoNjBn?oc=5",
-      "publishedTs": 1796989004
-    }
-  ],
+  "headlines": [],
   "marketTone": null,
   "shortData": {
-    "ok": true,
-    "asOf": "2026-12-10",
-    "coveredStocks": 131
+    "ok": false,
+    "asOf": null,
+    "coveredStocks": 0
   },
   "marginData": {
     "ok": false,
@@ -22660,8 +22617,8 @@
     "coveredStocks": 0
   },
   "catalystData": {
-    "edinet": true,
-    "tdnet": true,
+    "edinet": false,
+    "tdnet": false,
     "reform": false
   }
 }
