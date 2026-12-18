@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T09:58:41.517504+00:00",
+  "asOf": "2026-12-18T14:17:41.501780+00:00",
   "source": "yfinance",
   "counts": {
     "stocks": 245,
@@ -15,7 +15,7 @@
       "change": 716.39,
       "changePercent": 1.2,
       "high52w": 72831.73,
-      "low52w": 48643.78,
+      "low52w": 49257.15,
       "sparkline": [
         56436.65,
         58644.63,
@@ -79,7 +79,7 @@
       "change": 280.0,
       "changePercent": 0.8,
       "high52w": 38480.0,
-      "low52w": 30220.0,
+      "low52w": 30460.0,
       "sparkline": [
         33660.0,
         34400.0,
@@ -158,7 +158,7 @@
       "revenueGrowthYoY": 8.6,
       "epsGrowthYoY": -10.1,
       "belowBook": false,
-      "perf1Y": -2.68,
+      "perf1Y": -4.41,
       "sparkline": [
         3312.0,
         3311.0,
@@ -272,7 +272,7 @@
       "revenueGrowthYoY": 10.3,
       "epsGrowthYoY": 27.3,
       "belowBook": false,
-      "perf1Y": 0.0,
+      "perf1Y": 1.55,
       "sparkline": [
         4312.0,
         4322.0,
@@ -372,7 +372,7 @@
       "revenueGrowthYoY": 15.6,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 3.91,
+      "perf1Y": -2.1,
       "sparkline": [
         3025.0,
         3166.0,
@@ -450,7 +450,7 @@
       "revenueGrowthYoY": 36.8,
       "epsGrowthYoY": 47.9,
       "belowBook": false,
-      "perf1Y": 34.84,
+      "perf1Y": 36.27,
       "sparkline": [
         14025.0,
         14750.0,
@@ -491,9 +491,9 @@
       "marginRatio": 3.97,
       "marginAsOf": "2026-12-17",
       "pbrZ": 0.46,
-      "perZ": 0.8,
+      "perZ": 0.81,
       "roeZ": 0.09,
-      "valZ": 0.63,
+      "valZ": 0.64,
       "catalysts": [
         {
           "date": "2026-10-29",
@@ -536,7 +536,7 @@
       "revenueGrowthYoY": 21.0,
       "epsGrowthYoY": 11.4,
       "belowBook": false,
-      "perf1Y": 23.2,
+      "perf1Y": 22.17,
       "sparkline": [
         3024.0,
         3156.0,
@@ -636,7 +636,7 @@
       "revenueGrowthYoY": 6.7,
       "epsGrowthYoY": -31.7,
       "belowBook": false,
-      "perf1Y": 10.47,
+      "perf1Y": 10.25,
       "sparkline": [
         167.7,
         166.2,
@@ -736,7 +736,7 @@
       "revenueGrowthYoY": 18.3,
       "epsGrowthYoY": 118.7,
       "belowBook": false,
-      "perf1Y": 35.34,
+      "perf1Y": 35.75,
       "sparkline": [
         4840.0,
         4925.0,
@@ -829,7 +829,7 @@
       "revenueGrowthYoY": 48.4,
       "epsGrowthYoY": 73.9,
       "belowBook": false,
-      "perf1Y": 41.75,
+      "perf1Y": 37.71,
       "sparkline": [
         8309.0,
         8946.0,
@@ -870,9 +870,9 @@
       "marginRatio": 8.21,
       "marginAsOf": "2026-12-17",
       "pbrZ": 1.48,
-      "perZ": 1.92,
+      "perZ": 1.94,
       "roeZ": 1.67,
-      "valZ": 1.7,
+      "valZ": 1.71,
       "catalysts": [
         {
           "date": "2026-12-01",
@@ -1043,7 +1043,7 @@
       "revenueGrowthYoY": 0.6,
       "epsGrowthYoY": -8.5,
       "belowBook": false,
-      "perf1Y": 17.18,
+      "perf1Y": 14.66,
       "sparkline": [
         2936.0,
         3043.0,
@@ -1236,7 +1236,7 @@
       "revenueGrowthYoY": 17.8,
       "epsGrowthYoY": 21.7,
       "belowBook": false,
-      "perf1Y": 28.89,
+      "perf1Y": 28.3,
       "sparkline": [
         7315.0,
         7711.0,
@@ -1329,7 +1329,7 @@
       "revenueGrowthYoY": -15.0,
       "epsGrowthYoY": -27.9,
       "belowBook": false,
-      "perf1Y": -22.08,
+      "perf1Y": -19.63,
       "sparkline": [
         8832.0,
         8656.0,
@@ -1407,7 +1407,7 @@
       "revenueGrowthYoY": 5.8,
       "epsGrowthYoY": -8.3,
       "belowBook": false,
-      "perf1Y": 4.3,
+      "perf1Y": 4.39,
       "sparkline": [
         2853.0,
         2777.0,
@@ -1500,7 +1500,7 @@
       "revenueGrowthYoY": 12.9,
       "epsGrowthYoY": -41.7,
       "belowBook": true,
-      "perf1Y": 15.39,
+      "perf1Y": 14.35,
       "sparkline": [
         1736.5,
         1739.5,
@@ -1577,7 +1577,7 @@
       "revenueGrowthYoY": 9.9,
       "epsGrowthYoY": 33.6,
       "belowBook": false,
-      "perf1Y": 18.99,
+      "perf1Y": 17.85,
       "sparkline": [
         2248.0,
         2216.5,
@@ -1691,7 +1691,7 @@
       "revenueGrowthYoY": 14.8,
       "epsGrowthYoY": -17.7,
       "belowBook": false,
-      "perf1Y": 16.35,
+      "perf1Y": 14.01,
       "sparkline": [
         4763.0,
         4974.0,
@@ -1791,7 +1791,7 @@
       "revenueGrowthYoY": 6.7,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 51.62,
+      "perf1Y": 47.7,
       "sparkline": [
         6973.0,
         7060.0,
@@ -1869,7 +1869,7 @@
       "revenueGrowthYoY": 14.9,
       "epsGrowthYoY": 22.8,
       "belowBook": false,
-      "perf1Y": 0.27,
+      "perf1Y": -1.08,
       "sparkline": [
         4476.0,
         4557.0,
@@ -1983,7 +1983,7 @@
       "revenueGrowthYoY": 14.6,
       "epsGrowthYoY": 24.0,
       "belowBook": false,
-      "perf1Y": 34.44,
+      "perf1Y": 34.53,
       "sparkline": [
         82220.0,
         84040.0,
@@ -2069,7 +2069,7 @@
       "revenueGrowthYoY": null,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 1.76,
+      "perf1Y": 1.4,
       "sparkline": [
         1644.0,
         1685.0,
@@ -2155,7 +2155,7 @@
       "revenueGrowthYoY": 4.9,
       "epsGrowthYoY": 25.2,
       "belowBook": false,
-      "perf1Y": 3.79,
+      "perf1Y": 4.04,
       "sparkline": [
         4796.0,
         4856.0,
@@ -2196,9 +2196,9 @@
       "marginRatio": 2.96,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.55,
-      "perZ": -0.94,
+      "perZ": -0.95,
       "roeZ": -0.3,
-      "valZ": -0.74,
+      "valZ": -0.75,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -2233,7 +2233,7 @@
       "revenueGrowthYoY": 20.1,
       "epsGrowthYoY": 26.0,
       "belowBook": false,
-      "perf1Y": 24.47,
+      "perf1Y": 25.48,
       "sparkline": [
         2751.5,
         2765.5,
@@ -2266,7 +2266,7 @@
       "shortSharesM": 9.41,
       "shortDtc": 1.2,
       "shortReporters": 1,
-      "shortPctChange": -0.11,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.55,
@@ -2311,7 +2311,7 @@
       "revenueGrowthYoY": 8.7,
       "epsGrowthYoY": 22.6,
       "belowBook": false,
-      "perf1Y": -3.34,
+      "perf1Y": -3.72,
       "sparkline": [
         4027.0,
         3989.0,
@@ -2397,7 +2397,7 @@
       "revenueGrowthYoY": 15.1,
       "epsGrowthYoY": 95.7,
       "belowBook": true,
-      "perf1Y": 10.77,
+      "perf1Y": 9.7,
       "sparkline": [
         667.0,
         670.7,
@@ -2497,7 +2497,7 @@
       "revenueGrowthYoY": null,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": -18.95,
+      "perf1Y": -20.43,
       "sparkline": [
         2722.0,
         2814.5,
@@ -2597,7 +2597,7 @@
       "revenueGrowthYoY": null,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 3.26,
+      "perf1Y": 3.22,
       "sparkline": [
         5265.0,
         5350.0,
@@ -2683,7 +2683,7 @@
       "revenueGrowthYoY": 10.2,
       "epsGrowthYoY": -1.2,
       "belowBook": false,
-      "perf1Y": 21.6,
+      "perf1Y": 21.17,
       "sparkline": [
         3850.0,
         3820.0,
@@ -2797,7 +2797,7 @@
       "revenueGrowthYoY": 12.9,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": -53.56,
+      "perf1Y": -55.22,
       "sparkline": [
         1215.5,
         1191.5,
@@ -2875,7 +2875,7 @@
       "revenueGrowthYoY": 5.1,
       "epsGrowthYoY": 8.4,
       "belowBook": true,
-      "perf1Y": -8.89,
+      "perf1Y": -9.44,
       "sparkline": [
         1900.0,
         1925.5,
@@ -2989,7 +2989,7 @@
       "revenueGrowthYoY": 20.9,
       "epsGrowthYoY": 28.3,
       "belowBook": false,
-      "perf1Y": 77.21,
+      "perf1Y": 74.88,
       "sparkline": [
         4700.0,
         5400.0,
@@ -3030,7 +3030,7 @@
       "marginRatio": 7.99,
       "marginAsOf": "2026-12-17",
       "pbrZ": 0.09,
-      "perZ": 0.87,
+      "perZ": 0.88,
       "roeZ": -0.33,
       "valZ": 0.48,
       "catalysts": [
@@ -3089,7 +3089,7 @@
       "revenueGrowthYoY": -25.5,
       "epsGrowthYoY": -43.4,
       "belowBook": false,
-      "perf1Y": 33.21,
+      "perf1Y": 31.21,
       "sparkline": [
         30250.0,
         33200.0,
@@ -3130,9 +3130,9 @@
       "marginRatio": 3.1,
       "marginAsOf": "2026-12-17",
       "pbrZ": 2.92,
-      "perZ": 2.03,
+      "perZ": 2.05,
       "roeZ": 1.43,
-      "valZ": 2.47,
+      "valZ": 2.48,
       "catalysts": [
         {
           "date": "2026-10-22",
@@ -3182,7 +3182,7 @@
       "revenueGrowthYoY": 81.7,
       "epsGrowthYoY": 145.0,
       "belowBook": false,
-      "perf1Y": 48.39,
+      "perf1Y": 45.38,
       "sparkline": [
         24255.0,
         27275.0,
@@ -3223,7 +3223,7 @@
       "marginRatio": 1.6,
       "marginAsOf": "2026-12-17",
       "pbrZ": 4.01,
-      "perZ": 1.03,
+      "perZ": 1.04,
       "roeZ": 4.4,
       "valZ": 2.52,
       "catalysts": [
@@ -3310,7 +3310,7 @@
       "revenueGrowthYoY": 7.7,
       "epsGrowthYoY": -23.7,
       "belowBook": false,
-      "perf1Y": 34.12,
+      "perf1Y": 36.23,
       "sparkline": [
         2721.5,
         2815.5,
@@ -3351,7 +3351,7 @@
       "marginRatio": 8.49,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.57,
-      "perZ": 0.05,
+      "perZ": 0.06,
       "roeZ": -0.83,
       "valZ": -0.26,
       "catalysts": [
@@ -3417,7 +3417,7 @@
       "revenueGrowthYoY": 14.7,
       "epsGrowthYoY": 90.5,
       "belowBook": false,
-      "perf1Y": 9.02,
+      "perf1Y": 7.53,
       "sparkline": [
         4364.0,
         4622.0,
@@ -3458,9 +3458,9 @@
       "marginRatio": 23.04,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.3,
-      "perZ": -0.35,
+      "perZ": -0.36,
       "roeZ": -0.21,
-      "valZ": -0.32,
+      "valZ": -0.33,
       "catalysts": [
         {
           "date": "2026-12-03",
@@ -3481,7 +3481,7 @@
       "recentCatalyst": true,
       "activistScore": 24,
       "activistSub": {
-        "value": 6,
+        "value": 7,
         "cash": 15,
         "prof": 0,
         "payout": 52,
@@ -3543,7 +3543,7 @@
       "shortSharesM": 1.14,
       "shortDtc": 0.4,
       "shortReporters": 1,
-      "shortPctChange": -0.02,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 1.21,
@@ -3588,7 +3588,7 @@
       "revenueGrowthYoY": 9.4,
       "epsGrowthYoY": -30.4,
       "belowBook": false,
-      "perf1Y": 8.59,
+      "perf1Y": 9.91,
       "sparkline": [
         7583.0,
         7475.0,
@@ -3681,7 +3681,7 @@
       "revenueGrowthYoY": 3.7,
       "epsGrowthYoY": -51.8,
       "belowBook": false,
-      "perf1Y": -7.45,
+      "perf1Y": -9.71,
       "sparkline": [
         3332.0,
         3364.0,
@@ -3781,7 +3781,7 @@
       "revenueGrowthYoY": 26.6,
       "epsGrowthYoY": 37.0,
       "belowBook": false,
-      "perf1Y": 16.81,
+      "perf1Y": 17.96,
       "sparkline": [
         2116.5,
         2268.0,
@@ -3867,7 +3867,7 @@
       "revenueGrowthYoY": 7.2,
       "epsGrowthYoY": 16.0,
       "belowBook": false,
-      "perf1Y": -2.77,
+      "perf1Y": -1.95,
       "sparkline": [
         3390.0,
         3408.0,
@@ -3967,7 +3967,7 @@
       "revenueGrowthYoY": 14.9,
       "epsGrowthYoY": 47.4,
       "belowBook": false,
-      "perf1Y": 0.69,
+      "perf1Y": 0.09,
       "sparkline": [
         5047.0,
         5344.0,
@@ -4008,9 +4008,9 @@
       "marginRatio": 17.94,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.13,
-      "perZ": 0.22,
+      "perZ": 0.23,
       "roeZ": -0.31,
-      "valZ": 0.04,
+      "valZ": 0.05,
       "catalysts": [
         {
           "date": "2026-12-03",
@@ -4067,7 +4067,7 @@
       "revenueGrowthYoY": 30.0,
       "epsGrowthYoY": 245.9,
       "belowBook": false,
-      "perf1Y": 43.5,
+      "perf1Y": 41.91,
       "sparkline": [
         2425.0,
         2625.0,
@@ -4108,7 +4108,7 @@
       "marginRatio": 7.38,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.43,
-      "perZ": -1.29,
+      "perZ": -1.3,
       "roeZ": 0.78,
       "valZ": -0.86,
       "catalysts": [],
@@ -4145,7 +4145,7 @@
       "revenueGrowthYoY": 9.4,
       "epsGrowthYoY": 25.3,
       "belowBook": false,
-      "perf1Y": 2.8,
+      "perf1Y": 0.5,
       "sparkline": [
         4225.0,
         4338.0,
@@ -4245,7 +4245,7 @@
       "revenueGrowthYoY": -18.8,
       "epsGrowthYoY": -86.0,
       "belowBook": false,
-      "perf1Y": 32.35,
+      "perf1Y": 31.86,
       "sparkline": [
         5081.0,
         5203.0,
@@ -4352,7 +4352,7 @@
       "revenueGrowthYoY": 18.6,
       "epsGrowthYoY": -1.7,
       "belowBook": false,
-      "perf1Y": 39.52,
+      "perf1Y": 38.23,
       "sparkline": [
         577.5,
         585.1,
@@ -4465,7 +4465,7 @@
       "revenueGrowthYoY": 2.7,
       "epsGrowthYoY": -24.7,
       "belowBook": false,
-      "perf1Y": 32.2,
+      "perf1Y": 30.69,
       "sparkline": [
         1709.0,
         1748.0,
@@ -4543,7 +4543,7 @@
       "revenueGrowthYoY": 9.8,
       "epsGrowthYoY": -86.0,
       "belowBook": false,
-      "perf1Y": 29.22,
+      "perf1Y": 29.41,
       "sparkline": [
         6994.0,
         7146.0,
@@ -4650,7 +4650,7 @@
       "revenueGrowthYoY": 2.1,
       "epsGrowthYoY": 263.3,
       "belowBook": false,
-      "perf1Y": 15.96,
+      "perf1Y": 16.06,
       "sparkline": [
         5198.0,
         5295.0,
@@ -4757,7 +4757,7 @@
       "revenueGrowthYoY": 215.0,
       "epsGrowthYoY": 7.4,
       "belowBook": false,
-      "perf1Y": 22.47,
+      "perf1Y": 21.88,
       "sparkline": [
         1666.5,
         1702.0,
@@ -4835,7 +4835,7 @@
       "revenueGrowthYoY": 17.9,
       "epsGrowthYoY": 13.6,
       "belowBook": false,
-      "perf1Y": 6.29,
+      "perf1Y": 7.05,
       "sparkline": [
         1395.0,
         1434.0,
@@ -4913,7 +4913,7 @@
       "revenueGrowthYoY": 41.9,
       "epsGrowthYoY": 59.2,
       "belowBook": false,
-      "perf1Y": 25.9,
+      "perf1Y": 26.46,
       "sparkline": [
         2048.5,
         2112.0,
@@ -5006,7 +5006,7 @@
       "revenueGrowthYoY": 16.6,
       "epsGrowthYoY": 51.0,
       "belowBook": false,
-      "perf1Y": 36.28,
+      "perf1Y": 34.85,
       "sparkline": [
         2955.5,
         3078.0,
@@ -5099,7 +5099,7 @@
       "revenueGrowthYoY": 5.9,
       "epsGrowthYoY": 2.2,
       "belowBook": true,
-      "perf1Y": -21.22,
+      "perf1Y": -21.63,
       "sparkline": [
         2620.0,
         2682.0,
@@ -5132,7 +5132,7 @@
       "shortSharesM": 29.04,
       "shortDtc": 6.6,
       "shortReporters": 4,
-      "shortPctChange": 0.15,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 6.52,
@@ -5206,7 +5206,7 @@
       "revenueGrowthYoY": 28.0,
       "epsGrowthYoY": 30.7,
       "belowBook": false,
-      "perf1Y": 24.36,
+      "perf1Y": 21.65,
       "sparkline": [
         1967.5,
         2047.0,
@@ -5320,7 +5320,7 @@
       "revenueGrowthYoY": 3.2,
       "epsGrowthYoY": -2.4,
       "belowBook": true,
-      "perf1Y": -2.4,
+      "perf1Y": -3.44,
       "sparkline": [
         4394.0,
         4373.0,
@@ -5427,7 +5427,7 @@
       "revenueGrowthYoY": 2.3,
       "epsGrowthYoY": -7.7,
       "belowBook": false,
-      "perf1Y": 3.59,
+      "perf1Y": 3.42,
       "sparkline": [
         3300.0,
         3266.0,
@@ -5513,7 +5513,7 @@
       "revenueGrowthYoY": 33.8,
       "epsGrowthYoY": 185.3,
       "belowBook": true,
-      "perf1Y": 33.82,
+      "perf1Y": 34.59,
       "sparkline": [
         6590.0,
         6677.0,
@@ -5613,7 +5613,7 @@
       "revenueGrowthYoY": 24.5,
       "epsGrowthYoY": 86.6,
       "belowBook": true,
-      "perf1Y": 45.5,
+      "perf1Y": 46.15,
       "sparkline": [
         6444.0,
         6570.0,
@@ -5713,7 +5713,7 @@
       "revenueGrowthYoY": 23.3,
       "epsGrowthYoY": 176.4,
       "belowBook": false,
-      "perf1Y": 40.41,
+      "perf1Y": 43.31,
       "sparkline": [
         3000.0,
         3051.0,
@@ -5746,7 +5746,7 @@
       "shortSharesM": 55.94,
       "shortDtc": 18.8,
       "shortReporters": 6,
-      "shortPctChange": -0.51,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 1.37,
@@ -5813,7 +5813,7 @@
       "revenueGrowthYoY": 13.6,
       "epsGrowthYoY": 16.4,
       "belowBook": false,
-      "perf1Y": 19.09,
+      "perf1Y": 19.71,
       "sparkline": [
         5578.0,
         5774.0,
@@ -5899,7 +5899,7 @@
       "revenueGrowthYoY": 5.1,
       "epsGrowthYoY": 4.7,
       "belowBook": false,
-      "perf1Y": 8.66,
+      "perf1Y": 5.93,
       "sparkline": [
         2242.0,
         2381.0,
@@ -6013,7 +6013,7 @@
       "revenueGrowthYoY": 17.3,
       "epsGrowthYoY": 22.6,
       "belowBook": false,
-      "perf1Y": 18.08,
+      "perf1Y": 18.38,
       "sparkline": [
         23765.0,
         23875.0,
@@ -6099,7 +6099,7 @@
       "revenueGrowthYoY": 6.5,
       "epsGrowthYoY": -18.2,
       "belowBook": false,
-      "perf1Y": -19.83,
+      "perf1Y": -18.76,
       "sparkline": [
         1529.0,
         1565.5,
@@ -6132,7 +6132,7 @@
       "shortSharesM": 5.77,
       "shortDtc": 0.4,
       "shortReporters": 1,
-      "shortPctChange": 0.06,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 17.05,
@@ -6177,7 +6177,7 @@
       "revenueGrowthYoY": 7.7,
       "epsGrowthYoY": -29.0,
       "belowBook": false,
-      "perf1Y": -13.6,
+      "perf1Y": -14.09,
       "sparkline": [
         2181.0,
         2275.5,
@@ -6210,7 +6210,7 @@
       "shortSharesM": 35.83,
       "shortDtc": 3.1,
       "shortReporters": 3,
-      "shortPctChange": -0.1,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": true,
       "marginLongM": 9.16,
@@ -6263,7 +6263,7 @@
       "revenueGrowthYoY": 41.3,
       "epsGrowthYoY": 39.2,
       "belowBook": false,
-      "perf1Y": 20.32,
+      "perf1Y": 22.2,
       "sparkline": [
         55300.0,
         59900.0,
@@ -6349,7 +6349,7 @@
       "revenueGrowthYoY": 6.1,
       "epsGrowthYoY": -17.1,
       "belowBook": false,
-      "perf1Y": 6.53,
+      "perf1Y": 6.76,
       "sparkline": [
         4680.0,
         4823.0,
@@ -6449,7 +6449,7 @@
       "revenueGrowthYoY": 26.0,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 5.99,
+      "perf1Y": 3.45,
       "sparkline": [
         4460.0,
         4471.0,
@@ -6556,7 +6556,7 @@
       "revenueGrowthYoY": 12.6,
       "epsGrowthYoY": 23.7,
       "belowBook": false,
-      "perf1Y": 20.81,
+      "perf1Y": 18.88,
       "sparkline": [
         1502.0,
         1532.5,
@@ -6642,7 +6642,7 @@
       "revenueGrowthYoY": 28.0,
       "epsGrowthYoY": 61.1,
       "belowBook": false,
-      "perf1Y": 18.61,
+      "perf1Y": 14.43,
       "sparkline": [
         5770.0,
         5934.0,
@@ -6720,7 +6720,7 @@
       "revenueGrowthYoY": 3.5,
       "epsGrowthYoY": -26.8,
       "belowBook": true,
-      "perf1Y": -14.95,
+      "perf1Y": -14.58,
       "sparkline": [
         1566.0,
         1559.0,
@@ -6806,7 +6806,7 @@
       "revenueGrowthYoY": 13.1,
       "epsGrowthYoY": -0.2,
       "belowBook": false,
-      "perf1Y": 15.16,
+      "perf1Y": 14.1,
       "sparkline": [
         3323.0,
         3340.0,
@@ -6920,7 +6920,7 @@
       "revenueGrowthYoY": 13.1,
       "epsGrowthYoY": -15.6,
       "belowBook": false,
-      "perf1Y": 22.78,
+      "perf1Y": 23.23,
       "sparkline": [
         3530.0,
         3559.0,
@@ -6998,7 +6998,7 @@
       "revenueGrowthYoY": 23.2,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -16.11,
+      "perf1Y": -19.37,
       "sparkline": [
         1056.5,
         1074.0,
@@ -7031,7 +7031,7 @@
       "shortSharesM": 38.05,
       "shortDtc": 4.7,
       "shortReporters": 4,
-      "shortPctChange": 0.32,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 7.1,
@@ -7162,7 +7162,7 @@
       "revenueGrowthYoY": 7.8,
       "epsGrowthYoY": 55.0,
       "belowBook": true,
-      "perf1Y": -22.32,
+      "perf1Y": -22.56,
       "sparkline": [
         2697.5,
         2694.5,
@@ -7269,7 +7269,7 @@
       "revenueGrowthYoY": 8.2,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -41.48,
+      "perf1Y": -41.73,
       "sparkline": [
         266.3,
         269.4,
@@ -7346,7 +7346,7 @@
       "revenueGrowthYoY": 13.4,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 45.61,
+      "perf1Y": 47.6,
       "sparkline": [
         1726.0,
         1774.0,
@@ -7432,7 +7432,7 @@
       "revenueGrowthYoY": 10.9,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": -39.08,
+      "perf1Y": -40.0,
       "sparkline": [
         554.7,
         556.2,
@@ -7509,7 +7509,7 @@
       "revenueGrowthYoY": 5.9,
       "epsGrowthYoY": -3.3,
       "belowBook": false,
-      "perf1Y": -3.28,
+      "perf1Y": -2.32,
       "sparkline": [
         2153.0,
         2112.0,
@@ -7595,7 +7595,7 @@
       "revenueGrowthYoY": 4.4,
       "epsGrowthYoY": 20.8,
       "belowBook": false,
-      "perf1Y": 16.2,
+      "perf1Y": 18.48,
       "sparkline": [
         3655.0,
         3619.0,
@@ -7673,7 +7673,7 @@
       "revenueGrowthYoY": 8.6,
       "epsGrowthYoY": 71.7,
       "belowBook": false,
-      "perf1Y": -0.98,
+      "perf1Y": -1.03,
       "sparkline": [
         1833.0,
         1904.0,
@@ -7751,7 +7751,7 @@
       "revenueGrowthYoY": 5.9,
       "epsGrowthYoY": 128.7,
       "belowBook": true,
-      "perf1Y": 15.93,
+      "perf1Y": 15.16,
       "sparkline": [
         1582.0,
         1605.0,
@@ -7865,7 +7865,7 @@
       "revenueGrowthYoY": 2.2,
       "epsGrowthYoY": -6.8,
       "belowBook": false,
-      "perf1Y": 27.17,
+      "perf1Y": 26.99,
       "sparkline": [
         3030.0,
         3053.0,
@@ -7898,7 +7898,7 @@
       "shortSharesM": 9.93,
       "shortDtc": 3.2,
       "shortReporters": 2,
-      "shortPctChange": -0.1,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.15,
@@ -7965,7 +7965,7 @@
       "revenueGrowthYoY": 6.2,
       "epsGrowthYoY": 40.6,
       "belowBook": true,
-      "perf1Y": 9.8,
+      "perf1Y": 9.3,
       "sparkline": [
         1784.0,
         1780.0,
@@ -7998,7 +7998,7 @@
       "shortSharesM": 36.26,
       "shortDtc": 5.7,
       "shortReporters": 2,
-      "shortPctChange": -0.08,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.98,
@@ -8051,7 +8051,7 @@
       "revenueGrowthYoY": 11.8,
       "epsGrowthYoY": 98.5,
       "belowBook": false,
-      "perf1Y": 26.1,
+      "perf1Y": 26.74,
       "sparkline": [
         3819.0,
         4049.0,
@@ -8158,7 +8158,7 @@
       "revenueGrowthYoY": 11.2,
       "epsGrowthYoY": 21.4,
       "belowBook": false,
-      "perf1Y": 20.42,
+      "perf1Y": 20.55,
       "sparkline": [
         1783.0,
         1790.5,
@@ -8279,7 +8279,7 @@
       "revenueGrowthYoY": 9.1,
       "epsGrowthYoY": -22.9,
       "belowBook": false,
-      "perf1Y": -5.08,
+      "perf1Y": -6.31,
       "sparkline": [
         2825.5,
         2814.0,
@@ -8357,7 +8357,7 @@
       "revenueGrowthYoY": 5.8,
       "epsGrowthYoY": 14.8,
       "belowBook": false,
-      "perf1Y": 28.85,
+      "perf1Y": 29.73,
       "sparkline": [
         3956.0,
         4005.0,
@@ -8390,7 +8390,7 @@
       "shortSharesM": 48.2,
       "shortDtc": 15.2,
       "shortReporters": 6,
-      "shortPctChange": 0.12,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.21,
@@ -8435,7 +8435,7 @@
       "revenueGrowthYoY": 8.1,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 68.77,
+      "perf1Y": 69.53,
       "sparkline": [
         4139.0,
         4242.0,
@@ -8468,7 +8468,7 @@
       "shortSharesM": 33.19,
       "shortDtc": 12.8,
       "shortReporters": 5,
-      "shortPctChange": -0.01,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.51,
@@ -8521,7 +8521,7 @@
       "revenueGrowthYoY": 2.5,
       "epsGrowthYoY": 20.9,
       "belowBook": false,
-      "perf1Y": 38.86,
+      "perf1Y": 38.41,
       "sparkline": [
         4618.0,
         4657.0,
@@ -8621,7 +8621,7 @@
       "revenueGrowthYoY": 5.3,
       "epsGrowthYoY": -15.8,
       "belowBook": false,
-      "perf1Y": 15.72,
+      "perf1Y": 16.74,
       "sparkline": [
         1085.5,
         1079.0,
@@ -8699,7 +8699,7 @@
       "revenueGrowthYoY": 18.3,
       "epsGrowthYoY": 85.9,
       "belowBook": false,
-      "perf1Y": -14.22,
+      "perf1Y": -13.15,
       "sparkline": [
         2707.0,
         2737.0,
@@ -8777,7 +8777,7 @@
       "revenueGrowthYoY": 21.5,
       "epsGrowthYoY": 29.1,
       "belowBook": false,
-      "perf1Y": -14.03,
+      "perf1Y": -15.06,
       "sparkline": [
         7109.0,
         7075.0,
@@ -8855,7 +8855,7 @@
       "revenueGrowthYoY": 19.4,
       "epsGrowthYoY": 15.1,
       "belowBook": false,
-      "perf1Y": 13.86,
+      "perf1Y": 15.75,
       "sparkline": [
         5280.0,
         5358.0,
@@ -8933,7 +8933,7 @@
       "revenueGrowthYoY": 11.3,
       "epsGrowthYoY": -13.7,
       "belowBook": false,
-      "perf1Y": 31.24,
+      "perf1Y": 31.64,
       "sparkline": [
         12390.0,
         12345.0,
@@ -9026,7 +9026,7 @@
       "revenueGrowthYoY": 65.3,
       "epsGrowthYoY": -50.6,
       "belowBook": false,
-      "perf1Y": 17.23,
+      "perf1Y": 18.23,
       "sparkline": [
         3121.0,
         3097.0,
@@ -9119,7 +9119,7 @@
       "revenueGrowthYoY": 2.1,
       "epsGrowthYoY": 29.3,
       "belowBook": false,
-      "perf1Y": 0.04,
+      "perf1Y": 1.34,
       "sparkline": [
         2544.0,
         2570.0,
@@ -9197,7 +9197,7 @@
       "revenueGrowthYoY": 7.6,
       "epsGrowthYoY": 2.9,
       "belowBook": false,
-      "perf1Y": 16.83,
+      "perf1Y": 17.52,
       "sparkline": [
         3699.0,
         3723.0,
@@ -9275,7 +9275,7 @@
       "revenueGrowthYoY": 12.1,
       "epsGrowthYoY": -34.0,
       "belowBook": false,
-      "perf1Y": 40.69,
+      "perf1Y": 40.6,
       "sparkline": [
         2128.0,
         2120.0,
@@ -9375,7 +9375,7 @@
       "revenueGrowthYoY": 13.7,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 8.74,
+      "perf1Y": 8.76,
       "sparkline": [
         2547.0,
         2548.5,
@@ -9468,7 +9468,7 @@
       "revenueGrowthYoY": 29.7,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": -44.23,
+      "perf1Y": -42.81,
       "sparkline": [
         1060.0,
         1040.0,
@@ -9501,7 +9501,7 @@
       "shortSharesM": 2.04,
       "shortDtc": 1.3,
       "shortReporters": 2,
-      "shortPctChange": -0.48,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 2.7,
@@ -9545,7 +9545,7 @@
       "revenueGrowthYoY": 15.4,
       "epsGrowthYoY": 5.6,
       "belowBook": false,
-      "perf1Y": 15.79,
+      "perf1Y": 14.82,
       "sparkline": [
         1472.5,
         1496.0,
@@ -9645,7 +9645,7 @@
       "revenueGrowthYoY": 12.5,
       "epsGrowthYoY": -64.1,
       "belowBook": true,
-      "perf1Y": 19.94,
+      "perf1Y": 18.83,
       "sparkline": [
         988.8,
         1021.5,
@@ -9730,7 +9730,7 @@
       "revenueGrowthYoY": 4.5,
       "epsGrowthYoY": -6.1,
       "belowBook": true,
-      "perf1Y": 6.56,
+      "perf1Y": 5.64,
       "sparkline": [
         459.6,
         468.0,
@@ -9816,7 +9816,7 @@
       "revenueGrowthYoY": 20.3,
       "epsGrowthYoY": 789.1,
       "belowBook": true,
-      "perf1Y": 8.29,
+      "perf1Y": 7.62,
       "sparkline": [
         2354.0,
         2408.5,
@@ -9849,7 +9849,7 @@
       "shortSharesM": 2.31,
       "shortDtc": 1.8,
       "shortReporters": 1,
-      "shortPctChange": 0.1,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.93,
@@ -9916,7 +9916,7 @@
       "revenueGrowthYoY": 27.8,
       "epsGrowthYoY": -91.9,
       "belowBook": true,
-      "perf1Y": 6.74,
+      "perf1Y": 6.87,
       "sparkline": [
         5368.0,
         5567.0,
@@ -9949,7 +9949,7 @@
       "shortSharesM": 2.04,
       "shortDtc": 0.7,
       "shortReporters": 1,
-      "shortPctChange": 0.06,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 1.9,
@@ -10009,7 +10009,7 @@
       "revenueGrowthYoY": 12.9,
       "epsGrowthYoY": 98.6,
       "belowBook": false,
-      "perf1Y": 41.42,
+      "perf1Y": 40.73,
       "sparkline": [
         1290.0,
         1318.0,
@@ -10109,7 +10109,7 @@
       "revenueGrowthYoY": 10.2,
       "epsGrowthYoY": 36.3,
       "belowBook": false,
-      "perf1Y": 19.63,
+      "perf1Y": 19.27,
       "sparkline": [
         4238.0,
         4311.0,
@@ -10142,7 +10142,7 @@
       "shortSharesM": 18.9,
       "shortDtc": 5.0,
       "shortReporters": 1,
-      "shortPctChange": -0.27,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.42,
@@ -10187,7 +10187,7 @@
       "revenueGrowthYoY": 17.5,
       "epsGrowthYoY": -9.2,
       "belowBook": false,
-      "perf1Y": -26.96,
+      "perf1Y": -26.53,
       "sparkline": [
         1120.0,
         1191.0,
@@ -10273,7 +10273,7 @@
       "revenueGrowthYoY": 13.9,
       "epsGrowthYoY": 6.0,
       "belowBook": false,
-      "perf1Y": 12.55,
+      "perf1Y": 12.5,
       "sparkline": [
         244.1,
         238.0,
@@ -10351,7 +10351,7 @@
       "revenueGrowthYoY": -5.6,
       "epsGrowthYoY": -63.4,
       "belowBook": false,
-      "perf1Y": -0.59,
+      "perf1Y": -2.27,
       "sparkline": [
         2554.0,
         2505.0,
@@ -10384,7 +10384,7 @@
       "shortSharesM": 5.47,
       "shortDtc": 6.8,
       "shortReporters": 5,
-      "shortPctChange": 0.55,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 1.19,
@@ -10437,7 +10437,7 @@
       "revenueGrowthYoY": 16.6,
       "epsGrowthYoY": 2.4,
       "belowBook": false,
-      "perf1Y": -13.32,
+      "perf1Y": -13.57,
       "sparkline": [
         3097.0,
         3077.0,
@@ -10515,7 +10515,7 @@
       "revenueGrowthYoY": 11.5,
       "epsGrowthYoY": -61.1,
       "belowBook": false,
-      "perf1Y": 22.55,
+      "perf1Y": 20.06,
       "sparkline": [
         499.9,
         499.1,
@@ -10615,7 +10615,7 @@
       "revenueGrowthYoY": 41.6,
       "epsGrowthYoY": 35.4,
       "belowBook": false,
-      "perf1Y": 25.12,
+      "perf1Y": 26.41,
       "sparkline": [
         4424.0,
         4311.0,
@@ -10693,7 +10693,7 @@
       "revenueGrowthYoY": 39.6,
       "epsGrowthYoY": 75.1,
       "belowBook": false,
-      "perf1Y": 39.12,
+      "perf1Y": 41.99,
       "sparkline": [
         29735.0,
         29845.0,
@@ -10779,7 +10779,7 @@
       "revenueGrowthYoY": 16.5,
       "epsGrowthYoY": 20.3,
       "belowBook": false,
-      "perf1Y": 65.96,
+      "perf1Y": 66.11,
       "sparkline": [
         7068.0,
         7021.0,
@@ -10857,7 +10857,7 @@
       "revenueGrowthYoY": 19.2,
       "epsGrowthYoY": 24.1,
       "belowBook": true,
-      "perf1Y": 7.33,
+      "perf1Y": 6.09,
       "sparkline": [
         1148.5,
         1144.0,
@@ -10964,7 +10964,7 @@
       "revenueGrowthYoY": -9.1,
       "epsGrowthYoY": 113.3,
       "belowBook": true,
-      "perf1Y": 3.31,
+      "perf1Y": 2.16,
       "sparkline": [
         3312.0,
         3254.0,
@@ -10997,7 +10997,7 @@
       "shortSharesM": 14.63,
       "shortDtc": 3.0,
       "shortReporters": 1,
-      "shortPctChange": 0.09,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 2.82,
@@ -11064,7 +11064,7 @@
       "revenueGrowthYoY": 2.6,
       "epsGrowthYoY": 143.1,
       "belowBook": true,
-      "perf1Y": -4.52,
+      "perf1Y": -6.72,
       "sparkline": [
         1467.0,
         1450.0,
@@ -11150,7 +11150,7 @@
       "revenueGrowthYoY": 3.8,
       "epsGrowthYoY": -91.7,
       "belowBook": true,
-      "perf1Y": -24.25,
+      "perf1Y": -23.58,
       "sparkline": [
         415.5,
         415.3,
@@ -11183,7 +11183,7 @@
       "shortSharesM": 100.88,
       "shortDtc": 2.9,
       "shortReporters": 4,
-      "shortPctChange": -0.94,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-17",
       "shortCandidate": false,
       "marginLongM": 60.03,
@@ -11228,7 +11228,7 @@
       "revenueGrowthYoY": 12.5,
       "epsGrowthYoY": -65.7,
       "belowBook": true,
-      "perf1Y": 9.94,
+      "perf1Y": 8.54,
       "sparkline": [
         2518.5,
         2522.0,
@@ -11306,7 +11306,7 @@
       "revenueGrowthYoY": 18.1,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 8.48,
+      "perf1Y": 7.74,
       "sparkline": [
         2412.0,
         2380.5,
@@ -11339,7 +11339,7 @@
       "shortSharesM": 13.84,
       "shortDtc": 3.9,
       "shortReporters": 3,
-      "shortPctChange": -0.51,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-14",
       "shortCandidate": false,
       "marginLongM": 0.43,
@@ -11391,7 +11391,7 @@
       "revenueGrowthYoY": 0.3,
       "epsGrowthYoY": 141.8,
       "belowBook": false,
-      "perf1Y": 9.02,
+      "perf1Y": 8.01,
       "sparkline": [
         6560.0,
         6488.0,
@@ -11491,7 +11491,7 @@
       "revenueGrowthYoY": 12.1,
       "epsGrowthYoY": -30.8,
       "belowBook": false,
-      "perf1Y": 8.91,
+      "perf1Y": 9.68,
       "sparkline": [
         5744.0,
         5679.0,
@@ -11591,7 +11591,7 @@
       "revenueGrowthYoY": -0.9,
       "epsGrowthYoY": 32.2,
       "belowBook": false,
-      "perf1Y": 9.45,
+      "perf1Y": 9.19,
       "sparkline": [
         3920.0,
         3967.0,
@@ -11691,7 +11691,7 @@
       "revenueGrowthYoY": 8.6,
       "epsGrowthYoY": 133.7,
       "belowBook": false,
-      "perf1Y": -13.52,
+      "perf1Y": -13.61,
       "sparkline": [
         1542.5,
         1529.5,
@@ -11784,7 +11784,7 @@
       "revenueGrowthYoY": 3.4,
       "epsGrowthYoY": 24.3,
       "belowBook": false,
-      "perf1Y": -8.95,
+      "perf1Y": -10.85,
       "sparkline": [
         3338.0,
         3398.0,
@@ -11870,7 +11870,7 @@
       "revenueGrowthYoY": -15.3,
       "epsGrowthYoY": -65.2,
       "belowBook": true,
-      "perf1Y": -17.94,
+      "perf1Y": -18.37,
       "sparkline": [
         1179.0,
         1166.5,
@@ -11948,7 +11948,7 @@
       "revenueGrowthYoY": 27.4,
       "epsGrowthYoY": 23.9,
       "belowBook": false,
-      "perf1Y": 12.28,
+      "perf1Y": 11.08,
       "sparkline": [
         1948.0,
         1939.0,
@@ -12055,7 +12055,7 @@
       "revenueGrowthYoY": 32.2,
       "epsGrowthYoY": 55.6,
       "belowBook": false,
-      "perf1Y": -4.84,
+      "perf1Y": -5.93,
       "sparkline": [
         3267.0,
         3266.0,
@@ -12088,7 +12088,7 @@
       "shortSharesM": 3.88,
       "shortDtc": 4.7,
       "shortReporters": 2,
-      "shortPctChange": 0.23,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.17,
@@ -12133,7 +12133,7 @@
       "revenueGrowthYoY": 9.7,
       "epsGrowthYoY": -21.4,
       "belowBook": false,
-      "perf1Y": -7.29,
+      "perf1Y": -5.6,
       "sparkline": [
         1104.5,
         1089.0,
@@ -12211,7 +12211,7 @@
       "revenueGrowthYoY": 9.4,
       "epsGrowthYoY": 29.9,
       "belowBook": false,
-      "perf1Y": 28.49,
+      "perf1Y": 26.52,
       "sparkline": [
         5123.0,
         5183.0,
@@ -12325,7 +12325,7 @@
       "revenueGrowthYoY": 18.6,
       "epsGrowthYoY": 52.1,
       "belowBook": false,
-      "perf1Y": -16.61,
+      "perf1Y": -19.87,
       "sparkline": [
         10505.0,
         11035.0,
@@ -12425,7 +12425,7 @@
       "revenueGrowthYoY": 11.8,
       "epsGrowthYoY": -3.5,
       "belowBook": false,
-      "perf1Y": 4.88,
+      "perf1Y": 3.32,
       "sparkline": [
         3197.0,
         3238.0,
@@ -12458,7 +12458,7 @@
       "shortSharesM": 8.52,
       "shortDtc": 2.9,
       "shortReporters": 2,
-      "shortPctChange": 0.52,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.43,
@@ -12511,7 +12511,7 @@
       "revenueGrowthYoY": 27.2,
       "epsGrowthYoY": 50.5,
       "belowBook": false,
-      "perf1Y": -14.83,
+      "perf1Y": -16.81,
       "sparkline": [
         2056.5,
         2109.5,
@@ -12646,7 +12646,7 @@
       "revenueGrowthYoY": -6.3,
       "epsGrowthYoY": 26.2,
       "belowBook": false,
-      "perf1Y": -18.55,
+      "perf1Y": -19.65,
       "sparkline": [
         2515.5,
         2493.5,
@@ -12724,7 +12724,7 @@
       "revenueGrowthYoY": -4.1,
       "epsGrowthYoY": -19.4,
       "belowBook": false,
-      "perf1Y": -16.56,
+      "perf1Y": -19.41,
       "sparkline": [
         4399.0,
         4500.0,
@@ -12810,7 +12810,7 @@
       "revenueGrowthYoY": 12.4,
       "epsGrowthYoY": 8.7,
       "belowBook": true,
-      "perf1Y": -13.94,
+      "perf1Y": -13.13,
       "sparkline": [
         2312.5,
         2292.0,
@@ -12896,7 +12896,7 @@
       "revenueGrowthYoY": 11.1,
       "epsGrowthYoY": -17.7,
       "belowBook": true,
-      "perf1Y": -7.47,
+      "perf1Y": -7.09,
       "sparkline": [
         3431.0,
         3405.0,
@@ -12982,7 +12982,7 @@
       "revenueGrowthYoY": -4.9,
       "epsGrowthYoY": 277.7,
       "belowBook": false,
-      "perf1Y": 18.82,
+      "perf1Y": 15.61,
       "sparkline": [
         1934.5,
         1975.0,
@@ -13060,7 +13060,7 @@
       "revenueGrowthYoY": 3.8,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 23.56,
+      "perf1Y": 23.75,
       "sparkline": [
         2382.5,
         2348.5,
@@ -13153,7 +13153,7 @@
       "revenueGrowthYoY": 4.3,
       "epsGrowthYoY": -40.0,
       "belowBook": false,
-      "perf1Y": -12.1,
+      "perf1Y": -12.06,
       "sparkline": [
         2014.0,
         1997.0,
@@ -13260,7 +13260,7 @@
       "revenueGrowthYoY": 8.3,
       "epsGrowthYoY": 2.2,
       "belowBook": false,
-      "perf1Y": -14.72,
+      "perf1Y": -16.46,
       "sparkline": [
         1681.0,
         1738.5,
@@ -13293,7 +13293,7 @@
       "shortSharesM": 8.74,
       "shortDtc": 3.2,
       "shortReporters": 1,
-      "shortPctChange": 0.01,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 1.76,
@@ -13395,7 +13395,7 @@
       "revenueGrowthYoY": -4.7,
       "epsGrowthYoY": -30.5,
       "belowBook": false,
-      "perf1Y": 29.32,
+      "perf1Y": 29.92,
       "sparkline": [
         2191.0,
         2173.5,
@@ -13501,7 +13501,7 @@
       "revenueGrowthYoY": 15.5,
       "epsGrowthYoY": 423.4,
       "belowBook": false,
-      "perf1Y": 70.77,
+      "perf1Y": 68.46,
       "sparkline": [
         2584.5,
         2680.0,
@@ -13534,7 +13534,7 @@
       "shortSharesM": 15.61,
       "shortDtc": 38.8,
       "shortReporters": 3,
-      "shortPctChange": 0.03,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.11,
@@ -13594,7 +13594,7 @@
       "revenueGrowthYoY": null,
       "epsGrowthYoY": 37.5,
       "belowBook": true,
-      "perf1Y": 0.61,
+      "perf1Y": -0.97,
       "sparkline": [
         4729.0,
         4770.0,
@@ -13672,7 +13672,7 @@
       "revenueGrowthYoY": 6.4,
       "epsGrowthYoY": -22.3,
       "belowBook": false,
-      "perf1Y": 22.15,
+      "perf1Y": 23.34,
       "sparkline": [
         2310.0,
         2309.0,
@@ -13750,7 +13750,7 @@
       "revenueGrowthYoY": -1.6,
       "epsGrowthYoY": -0.4,
       "belowBook": false,
-      "perf1Y": 30.38,
+      "perf1Y": 29.33,
       "sparkline": [
         3078.0,
         3028.0,
@@ -13783,7 +13783,7 @@
       "shortSharesM": 11.65,
       "shortDtc": 7.4,
       "shortReporters": 5,
-      "shortPctChange": -0.02,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-17",
       "shortCandidate": false,
       "marginLongM": 0.13,
@@ -13828,7 +13828,7 @@
       "revenueGrowthYoY": 6.4,
       "epsGrowthYoY": 3.5,
       "belowBook": false,
-      "perf1Y": -13.32,
+      "perf1Y": -13.57,
       "sparkline": [
         1198.5,
         1178.0,
@@ -13928,7 +13928,7 @@
       "revenueGrowthYoY": 3.6,
       "epsGrowthYoY": 43.7,
       "belowBook": false,
-      "perf1Y": 40.61,
+      "perf1Y": 39.15,
       "sparkline": [
         1751.0,
         1792.5,
@@ -14028,7 +14028,7 @@
       "revenueGrowthYoY": 4.7,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 30.9,
+      "perf1Y": 29.55,
       "sparkline": [
         1645.5,
         1656.0,
@@ -14106,7 +14106,7 @@
       "revenueGrowthYoY": 9.7,
       "epsGrowthYoY": 213.0,
       "belowBook": true,
-      "perf1Y": 11.97,
+      "perf1Y": 10.41,
       "sparkline": [
         1748.5,
         1755.5,
@@ -14183,7 +14183,7 @@
       "revenueGrowthYoY": 18.6,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 85.26,
+      "perf1Y": 85.92,
       "sparkline": [
         1829.0,
         2031.5,
@@ -14268,7 +14268,7 @@
       "revenueGrowthYoY": 7.0,
       "epsGrowthYoY": -42.5,
       "belowBook": true,
-      "perf1Y": -1.47,
+      "perf1Y": -1.62,
       "sparkline": [
         809.1,
         812.9,
@@ -14354,7 +14354,7 @@
       "revenueGrowthYoY": 7.2,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 7.52,
+      "perf1Y": 8.87,
       "sparkline": [
         1202.0,
         1215.0,
@@ -14387,7 +14387,7 @@
       "shortSharesM": 4.3,
       "shortDtc": 8.0,
       "shortReporters": 2,
-      "shortPctChange": -0.03,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.24,
@@ -14440,7 +14440,7 @@
       "revenueGrowthYoY": null,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 157.77,
+      "perf1Y": 148.38,
       "sparkline": [
         10995.0,
         12265.0,
@@ -14473,7 +14473,7 @@
       "shortSharesM": 7.29,
       "shortDtc": 1.8,
       "shortReporters": 4,
-      "shortPctChange": 0.15,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.75,
@@ -14526,7 +14526,7 @@
       "revenueGrowthYoY": 10.9,
       "epsGrowthYoY": 4.1,
       "belowBook": false,
-      "perf1Y": 22.71,
+      "perf1Y": 21.13,
       "sparkline": [
         6471.0,
         6580.0,
@@ -14619,7 +14619,7 @@
       "revenueGrowthYoY": 13.5,
       "epsGrowthYoY": -33.5,
       "belowBook": true,
-      "perf1Y": -7.53,
+      "perf1Y": -8.59,
       "sparkline": [
         3335.0,
         3490.0,
@@ -14652,7 +14652,7 @@
       "shortSharesM": 2.82,
       "shortDtc": 6.4,
       "shortReporters": 4,
-      "shortPctChange": 0.09,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 1.54,
@@ -14705,7 +14705,7 @@
       "revenueGrowthYoY": 8.9,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 14.24,
+      "perf1Y": 13.27,
       "sparkline": [
         2619.0,
         2750.0,
@@ -14791,7 +14791,7 @@
       "revenueGrowthYoY": 30.3,
       "epsGrowthYoY": 291.3,
       "belowBook": true,
-      "perf1Y": -11.24,
+      "perf1Y": -11.98,
       "sparkline": [
         1573.0,
         1630.0,
@@ -14877,7 +14877,7 @@
       "revenueGrowthYoY": 9.4,
       "epsGrowthYoY": -4.1,
       "belowBook": true,
-      "perf1Y": 33.63,
+      "perf1Y": 32.78,
       "sparkline": [
         3119.0,
         3145.0,
@@ -14970,7 +14970,7 @@
       "revenueGrowthYoY": null,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 0.09,
+      "perf1Y": 0.56,
       "sparkline": [
         3683.0,
         3644.0,
@@ -15047,7 +15047,7 @@
       "revenueGrowthYoY": 27.5,
       "epsGrowthYoY": 107.1,
       "belowBook": false,
-      "perf1Y": 30.03,
+      "perf1Y": 26.4,
       "sparkline": [
         3141.0,
         3300.0,
@@ -15080,7 +15080,7 @@
       "shortSharesM": 7.69,
       "shortDtc": 4.2,
       "shortReporters": 6,
-      "shortPctChange": -0.22,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.92,
@@ -15125,7 +15125,7 @@
       "revenueGrowthYoY": 15.0,
       "epsGrowthYoY": -78.5,
       "belowBook": false,
-      "perf1Y": -21.57,
+      "perf1Y": -22.01,
       "sparkline": [
         1819.5,
         1830.0,
@@ -15218,7 +15218,7 @@
       "revenueGrowthYoY": 15.1,
       "epsGrowthYoY": 86.4,
       "belowBook": true,
-      "perf1Y": 35.57,
+      "perf1Y": 34.46,
       "sparkline": [
         4463.0,
         4630.0,
@@ -15251,7 +15251,7 @@
       "shortSharesM": 4.11,
       "shortDtc": 10.9,
       "shortReporters": 5,
-      "shortPctChange": 0.01,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.4,
@@ -15353,7 +15353,7 @@
       "revenueGrowthYoY": 15.4,
       "epsGrowthYoY": -11.6,
       "belowBook": false,
-      "perf1Y": -6.6,
+      "perf1Y": -6.56,
       "sparkline": [
         1314.5,
         1304.0,
@@ -15386,7 +15386,7 @@
       "shortSharesM": 2.58,
       "shortDtc": 0.7,
       "shortReporters": 1,
-      "shortPctChange": null,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": true,
       "marginLongM": 2.37,
@@ -15453,7 +15453,7 @@
       "revenueGrowthYoY": 3.8,
       "epsGrowthYoY": -34.9,
       "belowBook": true,
-      "perf1Y": -18.39,
+      "perf1Y": -18.14,
       "sparkline": [
         514.0,
         527.2,
@@ -15494,9 +15494,9 @@
       "marginRatio": 10.84,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.74,
-      "perZ": -1.21,
+      "perZ": -1.22,
       "roeZ": -0.74,
-      "valZ": -0.97,
+      "valZ": -0.98,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -15531,7 +15531,7 @@
       "revenueGrowthYoY": 41.9,
       "epsGrowthYoY": 247.8,
       "belowBook": true,
-      "perf1Y": -7.53,
+      "perf1Y": -6.77,
       "sparkline": [
         1154.5,
         1162.0,
@@ -15624,7 +15624,7 @@
       "revenueGrowthYoY": 9.9,
       "epsGrowthYoY": -23.4,
       "belowBook": false,
-      "perf1Y": 18.96,
+      "perf1Y": 17.14,
       "sparkline": [
         6814.0,
         6893.0,
@@ -15702,7 +15702,7 @@
       "revenueGrowthYoY": 8.8,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -5.49,
+      "perf1Y": -5.54,
       "sparkline": [
         4504.0,
         4613.0,
@@ -15845,7 +15845,7 @@
       "revenueGrowthYoY": -2.9,
       "epsGrowthYoY": -48.4,
       "belowBook": true,
-      "perf1Y": -18.35,
+      "perf1Y": -19.63,
       "sparkline": [
         4617.0,
         4711.0,
@@ -15945,7 +15945,7 @@
       "revenueGrowthYoY": 9.0,
       "epsGrowthYoY": 63.9,
       "belowBook": true,
-      "perf1Y": 0.24,
+      "perf1Y": -0.73,
       "sparkline": [
         3672.0,
         3738.0,
@@ -16031,7 +16031,7 @@
       "revenueGrowthYoY": 26.1,
       "epsGrowthYoY": 20.5,
       "belowBook": false,
-      "perf1Y": 63.41,
+      "perf1Y": 62.37,
       "sparkline": [
         1408.0,
         1480.5,
@@ -16064,7 +16064,7 @@
       "shortSharesM": 2.98,
       "shortDtc": 2.6,
       "shortReporters": 1,
-      "shortPctChange": 0.46,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.55,
@@ -16109,7 +16109,7 @@
       "revenueGrowthYoY": 6.8,
       "epsGrowthYoY": 481.6,
       "belowBook": false,
-      "perf1Y": 26.41,
+      "perf1Y": 26.68,
       "sparkline": [
         5072.0,
         5327.0,
@@ -16209,7 +16209,7 @@
       "revenueGrowthYoY": 17.2,
       "epsGrowthYoY": 444.5,
       "belowBook": false,
-      "perf1Y": 45.94,
+      "perf1Y": 42.03,
       "sparkline": [
         4170.0,
         4411.0,
@@ -16309,7 +16309,7 @@
       "revenueGrowthYoY": 11.3,
       "epsGrowthYoY": 24.7,
       "belowBook": true,
-      "perf1Y": -4.65,
+      "perf1Y": -6.07,
       "sparkline": [
         1872.0,
         1882.0,
@@ -16395,7 +16395,7 @@
       "revenueGrowthYoY": 10.9,
       "epsGrowthYoY": 16.3,
       "belowBook": true,
-      "perf1Y": -9.48,
+      "perf1Y": -8.48,
       "sparkline": [
         1744.0,
         1768.5,
@@ -16428,7 +16428,7 @@
       "shortSharesM": 3.24,
       "shortDtc": 0.9,
       "shortReporters": 1,
-      "shortPctChange": null,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-17",
       "shortCandidate": false,
       "marginLongM": 3.33,
@@ -16473,7 +16473,7 @@
       "revenueGrowthYoY": -1.4,
       "epsGrowthYoY": -20.8,
       "belowBook": false,
-      "perf1Y": -28.78,
+      "perf1Y": -30.5,
       "sparkline": [
         4432.0,
         4641.0,
@@ -16559,7 +16559,7 @@
       "revenueGrowthYoY": 21.1,
       "epsGrowthYoY": 60.1,
       "belowBook": true,
-      "perf1Y": 0.04,
+      "perf1Y": -0.08,
       "sparkline": [
         2300.0,
         2340.0,
@@ -16652,7 +16652,7 @@
       "revenueGrowthYoY": 31.1,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -28.93,
+      "perf1Y": -31.2,
       "sparkline": [
         530.0,
         540.0,
@@ -16685,7 +16685,7 @@
       "shortSharesM": 2.24,
       "shortDtc": 5.8,
       "shortReporters": 6,
-      "shortPctChange": -0.12,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-17",
       "shortCandidate": false,
       "marginLongM": 1.4,
@@ -16730,7 +16730,7 @@
       "revenueGrowthYoY": 63.2,
       "epsGrowthYoY": 629.7,
       "belowBook": true,
-      "perf1Y": 13.44,
+      "perf1Y": 10.34,
       "sparkline": [
         3512.0,
         3640.0,
@@ -16816,7 +16816,7 @@
       "revenueGrowthYoY": 53.9,
       "epsGrowthYoY": 158.8,
       "belowBook": true,
-      "perf1Y": 9.24,
+      "perf1Y": 9.54,
       "sparkline": [
         7126.0,
         7315.0,
@@ -16849,7 +16849,7 @@
       "shortSharesM": 0.43,
       "shortDtc": 0.6,
       "shortReporters": 1,
-      "shortPctChange": 0.08,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.84,
@@ -16916,7 +16916,7 @@
       "revenueGrowthYoY": 17.5,
       "epsGrowthYoY": 369.3,
       "belowBook": false,
-      "perf1Y": 133.22,
+      "perf1Y": 128.09,
       "sparkline": [
         1620.0,
         1807.0,
@@ -16949,7 +16949,7 @@
       "shortSharesM": 8.02,
       "shortDtc": 0.2,
       "shortReporters": 1,
-      "shortPctChange": -0.12,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 17.09,
@@ -17009,7 +17009,7 @@
       "revenueGrowthYoY": 17.1,
       "epsGrowthYoY": 48.0,
       "belowBook": false,
-      "perf1Y": 0.43,
+      "perf1Y": -3.13,
       "sparkline": [
         1235.5,
         1309.5,
@@ -17095,7 +17095,7 @@
       "revenueGrowthYoY": 59.9,
       "epsGrowthYoY": 178.6,
       "belowBook": false,
-      "perf1Y": -9.64,
+      "perf1Y": -13.28,
       "sparkline": [
         2252.0,
         2418.0,
@@ -17188,7 +17188,7 @@
       "revenueGrowthYoY": 39.5,
       "epsGrowthYoY": 5.6,
       "belowBook": false,
-      "perf1Y": 16.92,
+      "perf1Y": 14.36,
       "sparkline": [
         2923.0,
         3014.0,
@@ -17288,7 +17288,7 @@
       "revenueGrowthYoY": 109.0,
       "epsGrowthYoY": 112.4,
       "belowBook": true,
-      "perf1Y": 30.56,
+      "perf1Y": 28.65,
       "sparkline": [
         3162.0,
         3273.0,
@@ -17381,7 +17381,7 @@
       "revenueGrowthYoY": 9.3,
       "epsGrowthYoY": 119.9,
       "belowBook": true,
-      "perf1Y": 18.17,
+      "perf1Y": 15.65,
       "sparkline": [
         3630.0,
         3890.0,
@@ -17414,7 +17414,7 @@
       "shortSharesM": 1.95,
       "shortDtc": 4.8,
       "shortReporters": 3,
-      "shortPctChange": -0.11,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.19,
@@ -17566,7 +17566,7 @@
       "revenueGrowthYoY": 36.4,
       "epsGrowthYoY": 44.0,
       "belowBook": false,
-      "perf1Y": 5.95,
+      "perf1Y": 4.67,
       "sparkline": [
         41350.0,
         44650.0,
@@ -17644,7 +17644,7 @@
       "revenueGrowthYoY": 1.8,
       "epsGrowthYoY": 54.8,
       "belowBook": true,
-      "perf1Y": 35.99,
+      "perf1Y": 36.11,
       "sparkline": [
         2268.5,
         2318.5,
@@ -17722,7 +17722,7 @@
       "revenueGrowthYoY": 8.3,
       "epsGrowthYoY": -12.2,
       "belowBook": true,
-      "perf1Y": 27.0,
+      "perf1Y": 26.67,
       "sparkline": [
         4510.0,
         4762.0,
@@ -17755,7 +17755,7 @@
       "shortSharesM": 0.69,
       "shortDtc": 1.1,
       "shortReporters": 1,
-      "shortPctChange": null,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.23,
@@ -17822,7 +17822,7 @@
       "revenueGrowthYoY": 18.8,
       "epsGrowthYoY": 187.9,
       "belowBook": false,
-      "perf1Y": 4.01,
+      "perf1Y": 3.23,
       "sparkline": [
         3241.0,
         3495.0,
@@ -17908,7 +17908,7 @@
       "revenueGrowthYoY": 10.7,
       "epsGrowthYoY": 33.7,
       "belowBook": false,
-      "perf1Y": 44.0,
+      "perf1Y": 43.96,
       "sparkline": [
         4129.0,
         4254.0,
@@ -17941,7 +17941,7 @@
       "shortSharesM": 4.82,
       "shortDtc": 5.6,
       "shortReporters": 3,
-      "shortPctChange": -0.08,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.08,
@@ -18015,7 +18015,7 @@
       "revenueGrowthYoY": 14.9,
       "epsGrowthYoY": 144.1,
       "belowBook": false,
-      "perf1Y": 32.28,
+      "perf1Y": 31.15,
       "sparkline": [
         4973.0,
         5144.0,
@@ -18115,7 +18115,7 @@
       "revenueGrowthYoY": -2.1,
       "epsGrowthYoY": 48.5,
       "belowBook": false,
-      "perf1Y": 26.99,
+      "perf1Y": 28.72,
       "sparkline": [
         3382.0,
         3298.0,
@@ -18193,7 +18193,7 @@
       "revenueGrowthYoY": 22.3,
       "epsGrowthYoY": 11.0,
       "belowBook": true,
-      "perf1Y": 8.52,
+      "perf1Y": 7.16,
       "sparkline": [
         892.5,
         926.2,
@@ -18279,7 +18279,7 @@
       "revenueGrowthYoY": -0.9,
       "epsGrowthYoY": 85.6,
       "belowBook": true,
-      "perf1Y": -2.4,
+      "perf1Y": -2.78,
       "sparkline": [
         311.0,
         322.0,
@@ -18365,7 +18365,7 @@
       "revenueGrowthYoY": 0.7,
       "epsGrowthYoY": 40.1,
       "belowBook": true,
-      "perf1Y": 21.39,
+      "perf1Y": 18.09,
       "sparkline": [
         1858.5,
         1925.0,
@@ -18458,7 +18458,7 @@
       "revenueGrowthYoY": 12.8,
       "epsGrowthYoY": 67.9,
       "belowBook": false,
-      "perf1Y": 8.0,
+      "perf1Y": 7.86,
       "sparkline": [
         2637.0,
         2763.0,
@@ -18551,7 +18551,7 @@
       "revenueGrowthYoY": 8.4,
       "epsGrowthYoY": 37.7,
       "belowBook": false,
-      "perf1Y": 8.21,
+      "perf1Y": 7.44,
       "sparkline": [
         10010.0,
         10590.0,
@@ -18592,9 +18592,9 @@
       "marginRatio": 19.49,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.3,
-      "perZ": -0.67,
+      "perZ": -0.68,
       "roeZ": 0.01,
-      "valZ": -0.48,
+      "valZ": -0.49,
       "catalysts": [
         {
           "date": "2026-10-29",
@@ -18637,7 +18637,7 @@
       "revenueGrowthYoY": 9.0,
       "epsGrowthYoY": 19.9,
       "belowBook": false,
-      "perf1Y": -6.98,
+      "perf1Y": -7.0,
       "sparkline": [
         3180.0,
         3446.0,
@@ -18678,7 +18678,7 @@
       "marginRatio": 14.22,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.32,
-      "perZ": 0.42,
+      "perZ": 0.43,
       "roeZ": -0.6,
       "valZ": 0.05,
       "catalysts": [],
@@ -18715,7 +18715,7 @@
       "revenueGrowthYoY": 14.7,
       "epsGrowthYoY": 31.3,
       "belowBook": false,
-      "perf1Y": -12.78,
+      "perf1Y": -13.01,
       "sparkline": [
         1570.5,
         1615.5,
@@ -18748,7 +18748,7 @@
       "shortSharesM": 15.72,
       "shortDtc": 2.7,
       "shortReporters": 5,
-      "shortPctChange": -0.31,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-17",
       "shortCandidate": false,
       "marginLongM": 4.49,
@@ -18756,9 +18756,9 @@
       "marginRatio": 4.06,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.21,
-      "perZ": 1.26,
+      "perZ": 1.28,
       "roeZ": -0.71,
-      "valZ": 0.53,
+      "valZ": 0.54,
       "catalysts": [
         {
           "date": "2026-10-28",
@@ -18801,7 +18801,7 @@
       "revenueGrowthYoY": 41.5,
       "epsGrowthYoY": 43.6,
       "belowBook": false,
-      "perf1Y": 113.52,
+      "perf1Y": 115.38,
       "sparkline": [
         12780.0,
         13295.0,
@@ -18879,7 +18879,7 @@
       "revenueGrowthYoY": 5.6,
       "epsGrowthYoY": 652.4,
       "belowBook": false,
-      "perf1Y": 28.15,
+      "perf1Y": 28.71,
       "sparkline": [
         4363.0,
         4610.0,
@@ -18920,7 +18920,7 @@
       "marginRatio": 18.82,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.56,
-      "perZ": -0.47,
+      "perZ": -0.48,
       "roeZ": -0.71,
       "valZ": -0.52,
       "catalysts": [
@@ -18965,7 +18965,7 @@
       "revenueGrowthYoY": 7.9,
       "epsGrowthYoY": 163.4,
       "belowBook": false,
-      "perf1Y": 44.75,
+      "perf1Y": 46.21,
       "sparkline": [
         2580.5,
         2693.5,
@@ -19065,7 +19065,7 @@
       "revenueGrowthYoY": 7.8,
       "epsGrowthYoY": 99.8,
       "belowBook": false,
-      "perf1Y": 49.67,
+      "perf1Y": 51.87,
       "sparkline": [
         2687.0,
         2946.5,
@@ -19151,7 +19151,7 @@
       "revenueGrowthYoY": -6.2,
       "epsGrowthYoY": -57.7,
       "belowBook": false,
-      "perf1Y": -40.55,
+      "perf1Y": -39.98,
       "sparkline": [
         487.0,
         484.0,
@@ -19184,7 +19184,7 @@
       "shortSharesM": 44.74,
       "shortDtc": 10.4,
       "shortReporters": 4,
-      "shortPctChange": 0.2,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-17",
       "shortCandidate": false,
       "marginLongM": 4.71,
@@ -19229,7 +19229,7 @@
       "revenueGrowthYoY": 30.8,
       "epsGrowthYoY": 1.3,
       "belowBook": false,
-      "perf1Y": 14.27,
+      "perf1Y": 13.28,
       "sparkline": [
         2159.5,
         2325.5,
@@ -19315,7 +19315,7 @@
       "revenueGrowthYoY": 14.4,
       "epsGrowthYoY": -57.5,
       "belowBook": true,
-      "perf1Y": 0.05,
+      "perf1Y": 0.18,
       "sparkline": [
         1918.0,
         1945.5,
@@ -19348,7 +19348,7 @@
       "shortSharesM": 6.52,
       "shortDtc": 4.1,
       "shortReporters": 3,
-      "shortPctChange": -0.83,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-17",
       "shortCandidate": false,
       "marginLongM": 0.39,
@@ -19422,7 +19422,7 @@
       "revenueGrowthYoY": 3.4,
       "epsGrowthYoY": -22.2,
       "belowBook": false,
-      "perf1Y": -8.15,
+      "perf1Y": -8.87,
       "sparkline": [
         4143.0,
         4217.0,
@@ -19500,7 +19500,7 @@
       "revenueGrowthYoY": 17.8,
       "epsGrowthYoY": 73.7,
       "belowBook": false,
-      "perf1Y": 73.55,
+      "perf1Y": 75.84,
       "sparkline": [
         1968.0,
         2121.0,
@@ -19586,7 +19586,7 @@
       "revenueGrowthYoY": 12.3,
       "epsGrowthYoY": -10.7,
       "belowBook": false,
-      "perf1Y": 47.54,
+      "perf1Y": 46.53,
       "sparkline": [
         2620.5,
         2817.0,
@@ -19619,7 +19619,7 @@
       "shortSharesM": 4.72,
       "shortDtc": 1.3,
       "shortReporters": 2,
-      "shortPctChange": -0.68,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.92,
@@ -19661,7 +19661,7 @@
       "change": 111.0,
       "changePercent": 1.42,
       "marketCapB": 1056.0,
-      "per": 63.7,
+      "per": 62.58,
       "pbr": 2.76,
       "dividendYield": 1.13,
       "roe": 4.92,
@@ -19671,7 +19671,7 @@
       "revenueGrowthYoY": 20.8,
       "epsGrowthYoY": -3.4,
       "belowBook": false,
-      "perf1Y": 132.56,
+      "perf1Y": 132.08,
       "sparkline": [
         6187.0,
         6874.0,
@@ -19704,7 +19704,7 @@
       "shortSharesM": 1.24,
       "shortDtc": 0.1,
       "shortReporters": 1,
-      "shortPctChange": -0.51,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-15",
       "shortCandidate": false,
       "marginLongM": 2.88,
@@ -19712,9 +19712,9 @@
       "marginRatio": 3.54,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.14,
-      "perZ": 3.15,
+      "perZ": 3.09,
       "roeZ": -0.83,
-      "valZ": 1.5,
+      "valZ": 1.47,
       "catalysts": [
         {
           "date": "2026-11-05",
@@ -19757,7 +19757,7 @@
       "revenueGrowthYoY": -1.4,
       "epsGrowthYoY": -10.2,
       "belowBook": false,
-      "perf1Y": -33.25,
+      "perf1Y": -35.31,
       "sparkline": [
         3025.0,
         3137.0,
@@ -19850,7 +19850,7 @@
       "revenueGrowthYoY": 17.5,
       "epsGrowthYoY": 57.7,
       "belowBook": false,
-      "perf1Y": 18.89,
+      "perf1Y": 16.79,
       "sparkline": [
         1543.5,
         1575.5,
@@ -19950,7 +19950,7 @@
       "revenueGrowthYoY": 4.7,
       "epsGrowthYoY": -14.6,
       "belowBook": true,
-      "perf1Y": -15.33,
+      "perf1Y": -16.27,
       "sparkline": [
         2020.0,
         2002.0,
@@ -20057,7 +20057,7 @@
       "revenueGrowthYoY": 5.6,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -27.93,
+      "perf1Y": -28.77,
       "sparkline": [
         299.7,
         299.0,
@@ -20090,7 +20090,7 @@
       "shortSharesM": 118.81,
       "shortDtc": 11.0,
       "shortReporters": 4,
-      "shortPctChange": 0.16,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-17",
       "shortCandidate": false,
       "marginLongM": 12.57,
@@ -20143,7 +20143,7 @@
       "revenueGrowthYoY": 10.1,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": -4.19,
+      "perf1Y": -4.78,
       "sparkline": [
         1477.5,
         1550.5,
@@ -20176,7 +20176,7 @@
       "shortSharesM": 5.37,
       "shortDtc": 2.8,
       "shortReporters": 2,
-      "shortPctChange": -0.01,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.35,
@@ -20228,7 +20228,7 @@
       "revenueGrowthYoY": 11.2,
       "epsGrowthYoY": 30.8,
       "belowBook": false,
-      "perf1Y": 4.8,
+      "perf1Y": 3.97,
       "sparkline": [
         22885.0,
         23740.0,
@@ -20269,7 +20269,7 @@
       "marginRatio": 4.72,
       "marginAsOf": "2026-12-17",
       "pbrZ": 1.29,
-      "perZ": 0.43,
+      "perZ": 0.44,
       "roeZ": 1.14,
       "valZ": 0.86,
       "catalysts": [
@@ -20328,7 +20328,7 @@
       "revenueGrowthYoY": 29.8,
       "epsGrowthYoY": 473.5,
       "belowBook": false,
-      "perf1Y": 52.64,
+      "perf1Y": 51.68,
       "sparkline": [
         1781.0,
         1914.5,
@@ -20369,9 +20369,9 @@
       "marginRatio": 7.79,
       "marginAsOf": "2026-12-17",
       "pbrZ": -0.47,
-      "perZ": -1.07,
+      "perZ": -1.08,
       "roeZ": 0.02,
-      "valZ": -0.77,
+      "valZ": -0.78,
       "catalysts": [
         {
           "date": "2026-11-12",
@@ -20385,7 +20385,7 @@
       "recentCatalyst": false,
       "activistScore": 26,
       "activistSub": {
-        "value": 15,
+        "value": 16,
         "cash": 21,
         "prof": 0,
         "payout": 41,
@@ -20414,7 +20414,7 @@
       "revenueGrowthYoY": 4.4,
       "epsGrowthYoY": 17.7,
       "belowBook": true,
-      "perf1Y": -16.92,
+      "perf1Y": -15.37,
       "sparkline": [
         1697.5,
         1734.5,
@@ -20521,7 +20521,7 @@
       "revenueGrowthYoY": 4.6,
       "epsGrowthYoY": 64.9,
       "belowBook": true,
-      "perf1Y": -2.09,
+      "perf1Y": -1.91,
       "sparkline": [
         2524.0,
         2569.0,
@@ -20635,7 +20635,7 @@
       "revenueGrowthYoY": 8.1,
       "epsGrowthYoY": 11.5,
       "belowBook": false,
-      "perf1Y": 22.67,
+      "perf1Y": 21.59,
       "sparkline": [
         1380.5,
         1418.0,
@@ -20668,7 +20668,7 @@
       "shortSharesM": 5.58,
       "shortDtc": 2.2,
       "shortReporters": 2,
-      "shortPctChange": 0.5,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.32,
@@ -20713,7 +20713,7 @@
       "revenueGrowthYoY": 2.4,
       "epsGrowthYoY": -57.7,
       "belowBook": false,
-      "perf1Y": 19.04,
+      "perf1Y": 18.36,
       "sparkline": [
         2079.5,
         2109.0,
@@ -20746,7 +20746,7 @@
       "shortSharesM": 7.98,
       "shortDtc": 5.1,
       "shortReporters": 3,
-      "shortPctChange": 0.1,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-17",
       "shortCandidate": false,
       "marginLongM": 0.84,
@@ -20798,7 +20798,7 @@
       "revenueGrowthYoY": 8.1,
       "epsGrowthYoY": 11.4,
       "belowBook": false,
-      "perf1Y": -12.45,
+      "perf1Y": -12.61,
       "sparkline": [
         2875.0,
         2830.0,
@@ -20831,7 +20831,7 @@
       "shortSharesM": 3.32,
       "shortDtc": 3.8,
       "shortReporters": 1,
-      "shortPctChange": 0.1,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.22,
@@ -20919,7 +20919,7 @@
       "revenueGrowthYoY": -2.9,
       "epsGrowthYoY": 105.2,
       "belowBook": true,
-      "perf1Y": 10.82,
+      "perf1Y": 8.24,
       "sparkline": [
         4606.0,
         4562.0,
@@ -21005,7 +21005,7 @@
       "revenueGrowthYoY": 53.3,
       "epsGrowthYoY": 2.4,
       "belowBook": true,
-      "perf1Y": 8.42,
+      "perf1Y": 8.5,
       "sparkline": [
         2948.5,
         3009.0,
@@ -21038,7 +21038,7 @@
       "shortSharesM": 7.71,
       "shortDtc": 7.1,
       "shortReporters": 5,
-      "shortPctChange": 0.22,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 3.4,
@@ -21083,7 +21083,7 @@
       "revenueGrowthYoY": 22.9,
       "epsGrowthYoY": 37.1,
       "belowBook": false,
-      "perf1Y": 36.41,
+      "perf1Y": 34.96,
       "sparkline": [
         1650.5,
         1678.0,
@@ -21183,7 +21183,7 @@
       "revenueGrowthYoY": 8.6,
       "epsGrowthYoY": 24.1,
       "belowBook": false,
-      "perf1Y": 33.75,
+      "perf1Y": 31.64,
       "sparkline": [
         2288.0,
         2370.5,
@@ -21297,7 +21297,7 @@
       "revenueGrowthYoY": 48.5,
       "epsGrowthYoY": 47.6,
       "belowBook": false,
-      "perf1Y": 24.28,
+      "perf1Y": 21.62,
       "sparkline": [
         6462.0,
         6555.0,
@@ -21383,7 +21383,7 @@
       "revenueGrowthYoY": -82.7,
       "epsGrowthYoY": -20.5,
       "belowBook": false,
-      "perf1Y": -12.46,
+      "perf1Y": -13.05,
       "sparkline": [
         142.3,
         143.7,
@@ -21469,7 +21469,7 @@
       "revenueGrowthYoY": 14.3,
       "epsGrowthYoY": 19.6,
       "belowBook": false,
-      "perf1Y": 28.46,
+      "perf1Y": 25.45,
       "sparkline": [
         4714.0,
         4796.0,
@@ -21547,7 +21547,7 @@
       "revenueGrowthYoY": -0.4,
       "epsGrowthYoY": 75.8,
       "belowBook": true,
-      "perf1Y": 7.41,
+      "perf1Y": 8.34,
       "sparkline": [
         2868.5,
         2844.5,
@@ -21625,7 +21625,7 @@
       "revenueGrowthYoY": 3.8,
       "epsGrowthYoY": 66.4,
       "belowBook": false,
-      "perf1Y": 2.69,
+      "perf1Y": 2.54,
       "sparkline": [
         1794.0,
         1785.5,
@@ -21725,7 +21725,7 @@
       "revenueGrowthYoY": -5.5,
       "epsGrowthYoY": -37.8,
       "belowBook": true,
-      "perf1Y": -10.6,
+      "perf1Y": -10.22,
       "sparkline": [
         748.3,
         741.9,
@@ -21825,7 +21825,7 @@
       "revenueGrowthYoY": 7.4,
       "epsGrowthYoY": -10.6,
       "belowBook": false,
-      "perf1Y": 20.21,
+      "perf1Y": 21.43,
       "sparkline": [
         1520.5,
         1521.0,
@@ -21925,7 +21925,7 @@
       "revenueGrowthYoY": -1.3,
       "epsGrowthYoY": null,
       "belowBook": false,
-      "perf1Y": 7.44,
+      "perf1Y": 6.7,
       "sparkline": [
         2315.0,
         2298.0,
@@ -22011,7 +22011,7 @@
       "revenueGrowthYoY": 11.8,
       "epsGrowthYoY": 724.9,
       "belowBook": false,
-      "perf1Y": 71.38,
+      "perf1Y": 71.28,
       "sparkline": [
         5693.0,
         5778.0,
@@ -22044,7 +22044,7 @@
       "shortSharesM": 6.58,
       "shortDtc": 8.3,
       "shortReporters": 2,
-      "shortPctChange": 0.01,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 0.06,
@@ -22125,7 +22125,7 @@
       "revenueGrowthYoY": 10.0,
       "epsGrowthYoY": -74.7,
       "belowBook": false,
-      "perf1Y": 9.52,
+      "perf1Y": 8.33,
       "sparkline": [
         1223.0,
         1240.5,
@@ -22232,7 +22232,7 @@
       "revenueGrowthYoY": 7.9,
       "epsGrowthYoY": 24.5,
       "belowBook": false,
-      "perf1Y": -12.22,
+      "perf1Y": -13.44,
       "sparkline": [
         1634.0,
         1629.0,
@@ -22318,7 +22318,7 @@
       "revenueGrowthYoY": 12.9,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 15.42,
+      "perf1Y": 14.52,
       "sparkline": [
         1057.0,
         1051.0,
@@ -22424,7 +22424,7 @@
       "revenueGrowthYoY": 3.9,
       "epsGrowthYoY": -54.6,
       "belowBook": true,
-      "perf1Y": 9.01,
+      "perf1Y": 7.64,
       "sparkline": [
         1031.0,
         1015.0,
@@ -22510,7 +22510,7 @@
       "revenueGrowthYoY": 48.7,
       "epsGrowthYoY": null,
       "belowBook": true,
-      "perf1Y": 10.58,
+      "perf1Y": 10.24,
       "sparkline": [
         1216.0,
         1215.5,
@@ -22543,7 +22543,7 @@
       "shortSharesM": 5.91,
       "shortDtc": 2.6,
       "shortReporters": 1,
-      "shortPctChange": -0.03,
+      "shortPctChange": 0.0,
       "shortAsOf": "2026-12-16",
       "shortCandidate": false,
       "marginLongM": 3.23,
@@ -22656,46 +22656,46 @@
   },
   "headlines": [
     {
-      "title": "This Xtrackers ETF Offers a Low-Cost Way to Invest in Japan",
-      "publisher": "Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdDZORGZsSGpDTmxfMVlvREVpVkNqSVRpRjNKNGJQYWhVeWpNb0dXZV8zNjhlVlJtNC16SW1mRkpCMzUySzc2SGZ5NWptWE9wSHZJSEFkN1pXRk92WldmVkhlUGNYS29scXdOLW91ZWNSdDBSM1V3VWhJX0xkRngteFNpVm1RbVk0MWhLbHBMckhqYmZIY19BRA?oc=5",
-      "publishedTs": 1797587626
+      "title": "Bank of Japan walks tightrope between supporting yen, protecting growth",
+      "publisher": "Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTERQVTAyQlNDX29jWmRSc19iUFB4QXlNUEdsTkxSXzVwTDdURngwYnowT1czS1VKd0doMEw3YVJoYkdmY3l0NktkcUtEeElRal9tVzlLcUltaDJFMVNIOEVmV3NiaHA1VUJoT0UyR0FQOTJrYXhpeVVKSHl6emtDZ0tHZ3dHX09NOERBSG1ONlByeWFwXzZ6MWpjeEZYUzFoUjJNaW5vREg4X0E?oc=5",
+      "publishedTs": 1797602651
     },
     {
-      "title": "Bank of Japan raises rates amid rising inflation and yen weakness",
-      "publisher": "Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9icUd4MTJnV3NDQUZEN1I5V3VwcTFMSXJaaURLNXJDTzIxOEQzdTdiQnlCamNVQzFmaFgtWHcyYm9ldm5uY2JCWHdXZ3VXOWN0N3F1SFFVSTVOeUxCOFUzTTdtUndDYU03X0F2U0l5MTc?oc=5",
-      "publishedTs": 1797586715
+      "title": "US futures mostly lower as AI-related stocks slip",
+      "publisher": "thecanadianpressnews.ca",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXI5ZlVQeG50ZjJtblhfbDRTUWRxNXFpbWhJYzFTbG5kSC12VFlJT1lNNmpPYUZNaGJ1Y2lPMmZTeHB1eXNaNlh6VTlfQnFaXzZYRjNVRGdCeW40bTJMaXNYN3VKelc0TS1jOEFsM3VGZmx4QnJ1ZWUxMmtJMk96ZXZDNnZEWXhQVUJIeWJZNllFLTJwa2RIY1E3NHZrZUE1dHY4SXYyWnR4V01UQTFzWThObFdPWTV1RGptTG1TNVpObG85OFlCT2pZUTMwYUR5NERpbURPVmVPRWpm?oc=5",
+      "publishedTs": 1797602630
     },
     {
-      "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-      "publisher": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZlg0M2dNRjJsOUt5eUw0RXFoYUd4YVdDSFNlTHRhRXRWenVsQS1mSEE0S2dzTUFyTE9ZOGRNWHQyTjc2WUFwajF1emRMcUpndXJQMHo2cWJ3OXBMSF9JM3djbEhkdEJLT0RnVU1Od2JZRWtBMmNwNUNfTk9iWElTdEZUdzhaal9rZUpja3RjUkxXWkU4VW9iRExHWXhlMHJrOFNDV3RCRk1RenBldTV4dU04OHJ4bGp1WTUwaERZSzFoTVB4VHVpY3g1dWtwRmIyZVVvRVg4dl9GOC1IYkQyS2lqMFdncWxidW43OVNYRjdXX0dZa21Ca0ltNHg?oc=5",
-      "publishedTs": 1797586168
+      "title": "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report",
+      "publisher": "Kitco",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT1pEYkVCNzhOTVNIUEJMQmw1ZktSOHBkN2h6WF9aYUt2al9PTDdWX2c1a1JfMHBpVWkwdTdONlVWSGFEajFBU2xBZFZkb1JMRnBvYlowVmhNX0huYnhwS01YQUgxTnZYNWtmMTBkcnY5U0ZNU0Y2ZkRPNjJUTUJsSzRHQTJpeC1odkVHZGpGZUk0VWJNa2Jtb3d0X1plSFl3Y0k5eXY5TkVvdnlWcmloaF8tcDZ3cDQ?oc=5",
+      "publishedTs": 1797602255
+    },
+    {
+      "title": "Japanese Yen: Limited upside against US Dollar despite BoJ hike - ING",
+      "publisher": "FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWJkaTVoMVZaVk5aekNSR0hvd280VUF5SHhXLVVkdS1lZlYxa2VDWXN1MFA2VzJONUZGcF90NFFTcXlBQVA5N2EyZjBBelVfN0tmOFhVejFuV3RjUlp3X2J0N28wT1V0eHBhQ0NFOFdwTDQ3WXhSclNUVzJnbU1QQ0NibXIxTlUyQ21fTGR3NFFXM0VWUHNPRTlBYm5KaHAxa1lsZ0tWbWJHcFNnREE?oc=5",
+      "publishedTs": 1797600682
+    },
+    {
+      "title": "Bank of Japan Interest Rate Forecast 2027: Could Rates Reach 2%?",
+      "publisher": "Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM1R3RVc2cnkwblAwb2ZUbUp6Ym5ZTTR4NHVrNWJqRjJfYXl2U1U0UlVNSzhTQTNvMUppLVdDYjBHYUpvNzFFX3dtbjdmZWdUdll0OU5XaV9Bd1diZTZiWHNxdzlpbEtNaUNfdllIVk5oY0s3a1JWcVVJLUE2YmtOVlBsbGFZNVd1cS1MblRqRFp5cnM?oc=5",
+      "publishedTs": 1797600513
     },
     {
       "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
-      "publisher": "The Lufkin Daily News",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPeWNFMzVfYzM2X0Zmd0xMYk9yX1p0bzJwUWluZEJZbUJTYWlnOEdoeDNEY050TXVzVG5yVVhCZlZUbHpvQUJzeUtwUm4yT1lrUFBDUm5EeU4xcDV4UDJSNmM5VE1hY3FKamo4bVdMdlJkdWhMNVJSS01HNnk4Njg1NkJmZE5zdFdBRG9pbkZyZ2Qyc3BWXzBoTEZES1VQa0dEYWRhZ3lxa3pFc3hNRFJxTThGdUo1SThFVlA3UEwySkl0ek9mb19pNW56MDdKemRZbnNNdjZleGhqUEpoU2Nib2EtbnluQ0U5TVRPR0ItODZEWGk0R2dWbkdqclcxNzdnVFdUUA?oc=5",
-      "publishedTs": 1797585315
-    },
-    {
-      "title": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen",
       "publisher": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
-      "publishedTs": 1797585138
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+      "publishedTs": 1797600388
     },
     {
-      "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
-      "publisher": "Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa0xVWUJHQnpFYVo1YnZOZzNxOTVoQkQxLVBoUnY2T3hiNTZKcmlZRHNCRTg2dFNpRG85YVlhYkR6RHdBaWs2R0s2ZGpEWUIxbXZmUjhPQUFCbXJjM2tPY0c4cHpZVlV3WkNvQ19WejJILUM5QUVSLXplWU0xU0laejIyLWpkTEJiUGJLczUtcTVWQXhJN3ByUEZKQjM4VEpGSUVlS2Q3Qmt5c2dsT1owMW9sVFlJZUpmNVZrcU1NMEU2c0N1d2c?oc=5",
-      "publishedTs": 1797585075
-    },
-    {
-      "title": "Bank of Japan raises rates to 31-year high",
-      "publisher": "Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWJnNno3RS1BcDFyT1BGRnByclMtYkpidVF0ODIyU2VtSjBmSV82Y2pORkIzakhJbzRrZWNWRzZDTXBMS095c2xNZ0l3OWs0VTk3YjU1RG1fUUlGYUFsTi02N083R29qX2dJU085azlxUkhhYUE2ckVlSWxvbGZjQ2hVMkU?oc=5",
-      "publishedTs": 1797584693
+      "title": "'The Bank of Japan are playing catch-up' | Market Talk",
+      "publisher": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QWnQtYlROOVVQdXl2QVc4YW1GdVZxZ0tzWWE1d3h0cEYzampZTTdObUZDc25wV2NLaC1wZTVMdGhQTjhRM3N3WGNBWHlMaHU1UEdKeVU5dUZfeWdJSFFMN1dLZS0xODA?oc=5",
+      "publishedTs": 1797597297
     }
   ],
   "marketTone": null,
