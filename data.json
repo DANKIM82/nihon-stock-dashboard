@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30T15:31:03.806355+00:00",
+  "asOf": "2026-12-31T04:33:10.946894+00:00",
   "source": "yfinance",
   "counts": {
     "stocks": 245,
@@ -11,13 +11,12 @@
       "symbol": "N225",
       "nameKo": "닛케이 225",
       "nameEn": "Nikkei 225",
-      "value": 60755.81,
-      "change": 808.54,
-      "changePercent": 1.35,
+      "value": 61060.46,
+      "change": 304.65,
+      "changePercent": 0.5,
       "high52w": 72831.73,
       "low52w": 50558.91,
       "sparkline": [
-        60632.73,
         61609.9,
         59944.73,
         59623.36,
@@ -36,16 +35,17 @@
         60615.39,
         60245.04,
         59947.27,
-        60755.81
+        60755.81,
+        61060.46
       ]
     },
     {
       "symbol": "1306",
       "nameKo": "토픽스 (ETF 1306)",
       "nameEn": "TOPIX (NEXT FUNDS ETF)",
-      "value": null,
-      "change": null,
-      "changePercent": null,
+      "value": 419.3,
+      "change": 1.8,
+      "changePercent": 0.43,
       "high52w": 442.0,
       "low52w": 36.74,
       "sparkline": [
@@ -68,16 +68,16 @@
         411.2,
         412.5,
         417.5,
-        null
+        419.3
       ]
     },
     {
       "symbol": "1591",
       "nameKo": "JPX 니케이 400 (ETF)",
       "nameEn": "JPX-Nikkei 400 (NEXT FUNDS ETF)",
-      "value": null,
-      "change": null,
-      "changePercent": null,
+      "value": 36600.0,
+      "change": 190.0,
+      "changePercent": 0.52,
       "high52w": 38480.0,
       "low52w": 30850.0,
       "sparkline": [
@@ -100,16 +100,16 @@
         35870.0,
         35980.0,
         36410.0,
-        null
+        36600.0
       ]
     },
     {
       "symbol": "2516",
       "nameKo": "도쿄 그로스 (ETF)",
       "nameEn": "Tokyo Growth 250 (NEXT FUNDS ETF)",
-      "value": null,
-      "change": null,
-      "changePercent": null,
+      "value": 568.9,
+      "change": 3.9,
+      "changePercent": 0.69,
       "high52w": 675.0,
       "low52w": 507.4,
       "sparkline": [
@@ -132,7 +132,7 @@
         544.5,
         548.6,
         565.0,
-        null
+        568.9
       ]
     }
   ],
@@ -2376,7 +2376,7 @@
       "nameJp": "日本製鉄",
       "sector": "Materials",
       "segment": "Prime",
-      "price": 735.8,
+      "price": 735.7999877929688,
       "change": 12.4,
       "changePercent": 1.71,
       "marketCapB": 3845.49,
@@ -4317,7 +4317,7 @@
       "nameJp": "東京海上ホールディングス",
       "sector": "Financials",
       "segment": "Prime",
-      "price": 597.2,
+      "price": 597.2000122070312,
       "change": 9.5,
       "changePercent": 1.62,
       "marketCapB": 16679.32,
@@ -7227,7 +7227,7 @@
       "nameJp": "日産自動車",
       "sector": "ConsumerDiscretionary",
       "segment": "Prime",
-      "price": 271.3,
+      "price": 271.29998779296875,
       "change": 2.4,
       "changePercent": 0.89,
       "marketCapB": 949.57,
@@ -9681,7 +9681,7 @@
       "nameJp": "住友化学",
       "sector": "Materials",
       "segment": "Prime",
-      "price": 483.7,
+      "price": 483.70001220703125,
       "change": 0.2,
       "changePercent": 0.04,
       "marketCapB": 804.14,
@@ -10231,7 +10231,7 @@
       "nameJp": "ソフトバンク",
       "sector": "Communication",
       "segment": "Prime",
-      "price": 258.1,
+      "price": 258.1000061035156,
       "change": 5.8,
       "changePercent": 2.3,
       "marketCapB": 12367.64,
@@ -11101,7 +11101,7 @@
       "nameJp": "東京電力ホールディングス",
       "sector": "Utilities",
       "segment": "Prime",
-      "price": 490.1,
+      "price": 490.1000061035156,
       "change": -0.5,
       "changePercent": -0.1,
       "marketCapB": 785.48,
@@ -14220,7 +14220,7 @@
       "nameJp": "王子ホールディングス",
       "sector": "Materials",
       "segment": "Prime",
-      "price": 870.2,
+      "price": 870.2000122070312,
       "change": 1.4,
       "changePercent": 0.16,
       "marketCapB": 739.69,
@@ -15741,8 +15741,8 @@
       "sector": "Materials",
       "segment": "Prime",
       "price": 496.0,
-      "change": 0.0,
-      "changePercent": 0.0,
+      "change": null,
+      "changePercent": null,
       "marketCapB": 252.57,
       "per": 16.19,
       "pbr": 0.47,
@@ -18245,7 +18245,7 @@
       "nameJp": "ＮＴＮ",
       "sector": "Industrials",
       "segment": "Prime",
-      "price": 374.6,
+      "price": 374.6000061035156,
       "change": -2.1,
       "changePercent": -0.56,
       "marketCapB": 222.71,
@@ -20037,7 +20037,7 @@
       "nameJp": "三菱自動車工業",
       "sector": "ConsumerDiscretionary",
       "segment": "Prime",
-      "price": 310.7,
+      "price": 310.70001220703125,
       "change": 3.0,
       "changePercent": 0.97,
       "marketCapB": 415.98,
@@ -21370,7 +21370,7 @@
       "nameJp": "ソニーフィナンシャルグループ",
       "sector": "Financials",
       "segment": "Prime",
-      "price": 154.1,
+      "price": 154.10000610351562,
       "change": -0.5,
       "changePercent": -0.32,
       "marketCapB": 1033.78,
@@ -22600,7 +22600,7 @@
     },
     {
       "sector": "Materials",
-      "changePercent": 0.32,
+      "changePercent": 0.33,
       "avgPbr": 1.29,
       "count": 37
     },
@@ -22662,7 +22662,7 @@
   "marketSummary": {
     "advancers": 169,
     "decliners": 71,
-    "unchanged": 5,
+    "unchanged": 4,
     "belowBookCount": 65,
     "avgPer": 21.62,
     "avgPbr": 2.13,
@@ -22671,53 +22671,53 @@
   },
   "headlines": [
     {
-      "title": "US futures point higher ahead of the release of Fed minutes; Treasury yields advance",
-      "publisher": "thecanadianpressnews.ca",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcXhGWHlja3hzRWp4eWdoTXdtdW14Z0pUNkh4RDdUX0IxRVlPeDZmOEp6bl9EN25ucWVXSGs5VFR4V1Nwc2tLbGM3Z3BseUVKSkNxT1dNZEozazZJS0xEaG9XcVVtVGdvQ29FXzV3VElYUWQzSm1ycDltRWE3RlhKNTdPbUF1Zl9Gb1Rwb2tBc2E0dGctVnU5V2hUeV9yMzFzamozOWEwOVFmRlFkN2pfalhLM2NZWFBiTGxaTzF5NUFTNl9mUG5NbDRGeDRhVzloblZoNG45LW1WX0R3Vm1OcUlNdWltalBwU0dUYTFHUWRXQW1iWFR3TnA5YWdlVjlGOFo0TWpHanppUQ?oc=5",
-      "publishedTs": 1798642844
+      "title": "U.S. Dow Rose 4% as Japan's Nikkei Jumped 21%; Could It Reach 80,000 Next Year?",
+      "publisher": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kdWRlbjFJNHZscFU5Sko3UlZmMkxmX0JmWnNWc0dxaC02TlNXZ3lIZm15dno3RTYyN3lWazYzLUg0eDNpN0hrR1h5Rk5xYVRXbHkwRWl0N0c?oc=5",
+      "publishedTs": 1798689093
     },
     {
-      "title": "US stocks and Treasurys mixed ahead of the release of Fed minutes",
-      "publisher": "Oskaloosa Herald",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPXzFUOWxoTWR6bFlnRFJsRWpOSFRMTWlveG1ZUUxBWHotNWxVRUFvclRRVmdtQmFBdjAzWkMtQWlWemlYaFd3OHBlU29MRkZiZ1BNWFluYWl1ZEFlb011SFdzWlJLMkkzNkNDU2F1RFc5QzloT0VVc3k2cFVrb052ZkpmenRJNEhDY0dyZ3E4dlNkanBGeUIwOGVDRzBNdHpyeXBDNTFIRnNmODBOZzBteUlHaFhobDRRdlFTeTltM2FCdS1Sa1Iyb1E5R0FnYlNnZHhyMWJhSnRHcU5KaEliQnpCMVVQNXNYTnZ1YUtZQnBuQQ?oc=5",
-      "publishedTs": 1798641804
+      "title": "Stocks dip, dollar stands tall as AI worries loom over 2027",
+      "publisher": "WTVB",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFkwMWt0eDFKajZrY09TWVRUbFlZdkVpTngzVm5SUTVPRGpQUF95TkZteTdQX1dvVl83Y2Y5a20wVnlkSW5rY0J1QTJ2OFgwdGFZTVRzWEdkNngydXpwX0NjVWluR1lJdUxMOXowcnJJZjdXTW1Oam9UeXZub2d2UFpQM1VBeTlNdThKZ1Q3d3AzQjA?oc=5",
+      "publishedTs": 1798688079
     },
     {
-      "title": "US stocks and Treasurys mixed ahead of the release of Fed minutes",
-      "publisher": "KTVN",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb3NqTEx6cWtGci1vcWc0OWxVMnpxSnQ5MXVVaklmZXNZNlZrU09YbXhwTTBKRHdZM1ZEc2ZZS0VUSTljSHRBS0M3aUlMZEpPTVd1TVYxLUxxS2NxQUs2T180STlsbng5aEFxRkYteG1VSjh6SDhyLWtaT3FMSnNZZUw0ak5Cb3BvX2dHYXNBM2UybkM4RnlLNzhRb2RNZ0NibHBqOXNoOTY4UVlKZGREc3R2NnNfWDVkdkFEMGljZnNDdHpPcGU1NlBHY2VmMGlWc3BjeWs2OGpoWGVfWjdvdmtiN2RLUQ?oc=5",
-      "publishedTs": 1798641804
+      "title": "Japan Post Holdings to Log 71.8 Billion Yen in Extraordinary Loss",
+      "publisher": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNREZRdjhYMlZUblc5XzlUc0hPc0tkbU5EcUlWXzgzX3p0Zm9MZnBNV2pUQS1uUVR6a1hVcjVLNXh6NG1ZVjQxRVkwOTBpWW9qM1E2X01mSFM3WDBTSG9ydlNsS1BydFEzbHJDVDBKWE1YZzNZMXpNQk44QmNldmlJMkdaZU1nMUh4anhNeTRGQmNqNEhRVXZLNmh3NW41RFJGU1NJbXE5ck9UbDZUelFNeXBsS1IyNEFncHc?oc=5",
+      "publishedTs": 1798685895
     },
     {
-      "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-      "publisher": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-      "publishedTs": 1798641288
-    },
-    {
-      "title": "Japanese Yen Stays Under Intervention Watch as the US-Japan Rate Gap Remains Wide",
-      "publisher": "kalkine.ca",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0NhWk9LU29WVEFEZTBIU2ozYnpyVHpsdW45QmdXS1ctVDRZbnYxeFdKRWxxRkUyNUVPYlFLdUNxUGhDbHJ4YWQ2aDlYZkZHbm1wSzZIa1l6d250R2IwaG5tNU85ek5GV1hGTFRFU25DTmZkMW5EOUtDdWR3dGtoUWdaYm96WEhfb2hFYkROTS1uU1BzN2I1OEdUYldPNFlWbDkwT1VRdDlicWVhRmllR0dnTkVNZEdwYmc?oc=5",
-      "publishedTs": 1798636860
-    },
-    {
-      "title": "Japanese Yen trims gains with Fed meeting minutes in focus",
+      "title": "Why is the Japanese Yen rising despite hawkish Fed Minutes?",
       "publisher": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpYYUExcFg5TlRFeUs2dGxzb1BON1lEN1czRFVGYVJQVklOSGsxOWJuLVlTMXlmeVJ1U3p6aGFaSFlOakF5eXVLRm1uRnZvck1lS0xscnFkT011X0E1azQyeHF2QVFndElsNmRNNy15TlVnaDRBbGhxTXE1Z1hfVjU1MnZzS3d5YjFTbU53aG0wWHphN2cwdTZNem1qWnM3WEt3?oc=5",
-      "publishedTs": 1798635848
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0ktbWNzTk5vNnlVT2JjSW9RaW1UdUpLTjhGM1hWREllVFBMajJNdWhXUGY5VjVXNGYwTmdLR1ljV1JzLVZEcXd3Vm1IV1RtZmkzeGx5ck9QUDEtMG93QWI5WElXZ1dNdzdPbWdoQTZYQ0FsVkdnWUpQcUFscWljNWRCeTQ2VUh2WFdLcWN6Nm5Tb29nd3VMSDd3YmotQVEycVJUdHNRZExMZFFsZ3FvbXpEVQ?oc=5",
+      "publishedTs": 1798681511
     },
     {
-      "title": "Falls in Yen, Japanese Bond Prices May Accelerate in 2027",
-      "publisher": "jiji press",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0ydHVxYmhMakJ3bFZxdHJPQnFhYnhtcDhmYXg5c3JqalZ2b2k2U0U1MXk0Unc2TXlMMHozUGJqcWRrRzg3YTcxMFZsOWMyRm5TMHNsYUc5WEJOMEJZcDg2Q3dn?oc=5",
-      "publishedTs": 1798635138
+      "title": "AI's massive funding needs test Japan's penchant for bank deposits",
+      "publisher": "Nikkei Asia",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb0VsMGRVWW1SYmhORnViN25USEFJLU1aanB0UVdtU3dnamtaYVk5cGNhajQxQ0IyUXNBdXQtTjNhbHFhWkxqcmlYSFJzLXhkMnpzajlieWVOTF8tLWlyeTZYM1ljaUpWcXpQWFI1Mm5sVDBocHFleEZHS1ZWTnJkS2lqYVUyTU5qaUVxUVZ6ZGt3aDh0VmRWUDd4S3hDZ25meGdNNTA5TkVESk0?oc=5",
+      "publishedTs": 1798676340
+    },
+    {
+      "title": "Weak yen keeps Japanese visitors away from Hawaii in 2026 as arrivals stay below pre-pandemic levels",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSTdwb1BLNG5PUk1jSk9wQVJucWRleEExYnBMRUplUFkyemtONjM0OVEyTGlTNFVVUmlzR0JQNGZrM05NX1NUVDRFc1ZEUUR6bXVNTUNuTFJWZE5EcTdMT1V4TVdlTEtfYVZOeWw3U1puMXNENU1FQlJFZEJWNnRrUHoyN3k3M2tXWlJBZV93?oc=5",
+      "publishedTs": 1798672098
+    },
+    {
+      "title": "Japan's Year-End Trading Close: Domestic Stocks Shut for Final Session; Focus on China PMI and U.S. Jobless Claims",
+      "publisher": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nMS1IV0RzeDlzYWt6OElOTHpmYjRDLTFCUDNrSjhyOGJDZ3BxZVl6SVFQRUp3UlpDODdfUHdtZVYxYWxpQUJFbURON09VbDVmV0xfWlF5dl9mcG13Y2xtSFJKVEJ2X09lSERtZXdlUmpPaWI0cXc?oc=5",
+      "publishedTs": 1798669500
     }
   ],
   "marketTone": null,
   "shortData": {
-    "ok": true,
-    "asOf": "2026-12-29",
-    "coveredStocks": 133
+    "ok": false,
+    "asOf": null,
+    "coveredStocks": 0
   },
   "marginData": {
     "ok": false,
