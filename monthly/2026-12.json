@@ -2,7 +2,7 @@
  "month": "2026-12",
  "baseMonth": "2026-11",
  "priceDate": "2026-12-30",
- "generatedAt": "2027-01-01T13:19:41+00:00",
+ "generatedAt": "2027-01-01T16:01:52+00:00",
  "complete": true,
  "indices": [
   {
@@ -690,15 +690,15 @@
   ]
  },
  "margin": {
-  "covered": 237,
+  "covered": 244,
   "asOf": "2026-12-29",
   "baseAsOf": "2026-11-27",
-  "longB": 1925,
-  "shortB": 343,
-  "longChg": -6.33,
-  "shortChg": -0.94,
-  "ratio": 5.61,
-  "ratioBase": 5.93,
+  "longB": 1953,
+  "shortB": 345,
+  "longChg": -6.23,
+  "shortChg": -1.05,
+  "ratio": 5.66,
+  "ratioBase": 5.97,
   "up": [
    {
     "ticker": "9983",
