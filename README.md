@@ -151,6 +151,28 @@ python scripts/fetch_data.py --limit 10 --sleep 0.1
 
 ---
 
+## 📅 Monthly report (`#monthly`)
+
+The **Monthly Report** tab compares the latest close with the previous
+month-end: indices and USD/JPY, sector returns, breadth, top movers, disclosed
+short balances and margin balances, plus a short rule-based reading of the
+month.
+
+- `scripts/build_monthly.py` runs after every full (after-close) fetch. It makes
+  no network calls: it saves a month snapshot to `monthly/snapshots/` and
+  compares it with the previous month's.
+- The current month updates daily and is marked as in progress. It becomes final
+  once the next month starts.
+- Returns are split-adjusted price returns from the previous month-end close.
+  Sector returns are weighted by market cap within this dashboard's universe, so
+  they differ from the official TOPIX sector indices.
+- A stock whose month move looks like an unadjusted split is left out and listed
+  under `skipped` in the report JSON.
+- December 2026 was backfilled from this repo's `data.json` history. Its index
+  and USD/JPY closes came from TradingView.
+
+---
+
 ## 🛠 Customising
 
 ### Add / remove tickers

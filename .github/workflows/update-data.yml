@@ -45,12 +45,14 @@ jobs:
           else
             echo "마감 후 full 모드 (UTC ${HOUR}시)"
             python scripts/fetch_data.py --output data.json --sleep 0.3
+            # 월간 리포트 갱신. 실패해도 일일 데이터 커밋은 진행
+            python scripts/build_monthly.py || echo "::warning::monthly report failed"
           fi
 
       - name: Commit and push if changed
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: auto-update data.json"
-          file_pattern: "data.json short_state.json catalyst_state.json"
+          file_pattern: "data.json short_state.json catalyst_state.json monthly"
           commit_user_name: github-actions[bot]
           commit_user_email: 41898282+github-actions[bot]@users.noreply.github.com

@@ -354,9 +354,19 @@ def fetch_stock(meta: dict[str, str], retries: int = 1) -> dict | None:
     # ── Sparkline + 20d liquidity (last ~2 months of history) ──────────────
     sparkline: list[float] = []
     adv_value_b = adv_shares_m = None
+    price_date = None                 # last TSE session the price belongs to
+    splits: list[list] = []           # [[date, ratio], ...] in the last 2 months
     try:
         hist = yft.history(period="2mo", auto_adjust=True)
         if not hist.empty:
+            # Yahoo often returns the newest session as an empty (NaN) row for a
+            # few hours: the date is valid, the close is not.
+            price_date = hist.index[-1].strftime("%Y-%m-%d")
+            if "Stock Splits" in hist:
+                ev = hist["Stock Splits"].fillna(0)
+                splits = [[d.strftime("%Y-%m-%d"), float(r)]
+                          for d, r in ev[ev > 0].items()]
+            hist = hist.dropna(subset=["Close"])
             sparkline = [round(float(v), 2) for v in hist["Close"].tail(20).tolist()]
             tail = hist.tail(20)
             if "Volume" in tail and tail["Volume"].notna().any():
@@ -431,6 +441,8 @@ def fetch_stock(meta: dict[str, str], retries: int = 1) -> dict | None:
         "belowBook": pbr is not None and pbr < 1.0,
         "perf1Y": perf_1y,
         "sparkline": sparkline,
+        "priceDate": price_date,
+        "splits": splits,
         # liquidity (computed here); short fields are attached in main()
         "advValueB": adv_value_b,
         "advSharesM": adv_shares_m,
@@ -481,17 +493,50 @@ INDEX_SPECS = [
 ]
 
 
+def repair_split_jumps(hist: pd.DataFrame) -> pd.DataFrame:
+    """
+    Undo split adjustments Yahoo applied twice (or not at all).
+
+    An index or index ETF never moves 40%+ in one session, so a jump of that
+    size is a scaling error: rescale everything before it. Without this, ETF
+    1306 shows a 52-week low of 36.74 against a price of ~419.
+    """
+    out = hist.copy()
+    cols = [c for c in ("Open", "High", "Low", "Close") if c in out]
+    out[cols] = out[cols].astype(float)
+    close = out["Close"].to_numpy(copy=True)
+    for i in range(len(close) - 1, 0, -1):
+        ratio = close[i] / close[i - 1]
+        if ratio > 1.6 or ratio < 0.625:
+            factor = float(round(ratio)) if ratio > 1 else 1 / round(1 / ratio)
+            close[:i] *= factor
+            out.iloc[:i, [out.columns.get_loc(c) for c in cols]] *= factor
+    return out
+
+
+def month_closes(close: pd.Series, n: int = 14) -> dict[str, float]:
+    """Last close of each month, oldest to newest: {"2026-11": 407.9, ...}."""
+    by_month: dict[str, float] = {}
+    for d, v in close.items():
+        by_month[d.strftime("%Y-%m")] = round(float(v), 3)
+    return dict(list(by_month.items())[-n:])
+
+
 def fetch_index(symbol: str, name_ko: str, name_en: str) -> dict | None:
     try:
         yft = yf.Ticker(symbol)
-        info = yft.info
-        hist = yft.history(period="1y", auto_adjust=True)
+        # 2y so the previous year-end close (the YTD base) is always included
+        hist = yft.history(period="2y", auto_adjust=False)
     except Exception as e:
         print(f"    index {symbol} failed: {e}", file=sys.stderr)
         return None
 
     if hist.empty:
         return None
+    hist = hist.dropna(subset=["Close"])
+    if hist.empty:
+        return None
+    hist = repair_split_jumps(hist)
 
     close = hist["Close"]
     last = float(close.iloc[-1])
@@ -499,12 +544,11 @@ def fetch_index(symbol: str, name_ko: str, name_en: str) -> dict | None:
     change = last - prev
     change_pct = (last / prev - 1) * 100 if prev else 0
 
-    high52 = safe(info.get("fiftyTwoWeekHigh"))
-    low52 = safe(info.get("fiftyTwoWeekLow"))
-    if high52 is None:
-        high52 = float(close.max())
-    if low52 is None:
-        low52 = float(close.min())
+    # 52-week range from the repaired history, not info["fiftyTwoWeekLow"],
+    # which carries the same split error.
+    year = hist[hist.index > hist.index[-1] - pd.Timedelta(days=365)]
+    high52 = float(year["High"].max())
+    low52 = float(year["Low"].min())
 
     sparkline = [round(float(v), 2) for v in close.tail(20).tolist()]
 
@@ -515,9 +559,10 @@ def fetch_index(symbol: str, name_ko: str, name_en: str) -> dict | None:
         "value": round(last, 2),
         "change": round(change, 2),
         "changePercent": round(change_pct, 2),
-        "high52w": round(float(high52), 2),
-        "low52w": round(float(low52), 2),
+        "high52w": round(high52, 2),
+        "low52w": round(low52, 2),
         "sparkline": sparkline,
+        "monthCloses": month_closes(close),
     }
 
 
@@ -918,6 +963,9 @@ def main() -> int:
         else:
             print(f"  ✗ {symbol}")
 
+    # USD/JPY: used by the monthly report only, not shown as an index card
+    fx = fetch_index("JPY=X", "달러/엔", "USD/JPY")
+
     # ── JPX short positions (best-effort) ───────────────────────────────────
     short_meta = {"ok": False, "asOf": None, "coveredStocks": 0}
     prev_stocks = prev_stocks_for_intraday  # intraday 루프에서 이미 로드된 값 재사용
@@ -1063,6 +1111,7 @@ def main() -> int:
             "indices": len(indices),
         },
         "indices": indices,
+        "fx": fx,
         "stocks": stocks,
         "sectorPerformance": sector_perf,
         "marketSummary": summary,
