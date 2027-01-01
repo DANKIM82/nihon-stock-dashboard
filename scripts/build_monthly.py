@@ -70,8 +70,8 @@ def make_snapshot(data: dict, month: str, existing: dict | None) -> dict:
         if not s.get("price"):
             continue
         row = {k: s.get(k) for k in SLIM_KEYS}
-        if row["priceDate"] and row["priceDate"][:7] != month:
-            continue                       # no session yet this month
+        if (row["priceDate"] or "")[:7] != month:
+            continue          # no session yet this month, or date unknown
         row["events"] = sorted({e["type"] for e in s.get("catalysts") or []
                                 if e.get("date", "")[:7] == month})
         stocks[s["ticker"]] = row

@@ -917,11 +917,11 @@ def main() -> int:
                 result["price"] = partial["price"]
                 result["change"] = partial["change"]
                 result["changePercent"] = partial["changePercent"]
-            elif partial:
-                result = partial   # prev 없으면 가격만이라도
             elif prev:
                 result = prev      # 완전 실패 시 이전 값 유지
             else:
+                # 가격만 있고 섹터·펀더멘털이 없는 행은 이후 집계를 중단시킨다.
+                # 건너뛰면 다음 마감 갱신에서 전체 데이터로 다시 채워진다.
                 result = None
         else:
             result = fetch_stock(meta)
@@ -932,6 +932,11 @@ def main() -> int:
         else:
             failures.append(meta["ticker"])
             tag = "✗"
+            # 마감 갱신 실패 종목은 빼지 않고 이전 값을 유지 (실패로는 집계)
+            prev = prev_stocks_for_intraday.get(meta["ticker"])
+            if prev:
+                stocks.append(prev)
+                tag = "↺"
 
         if i == 1 or i % 10 == 0 or i == len(tickers):
             elapsed = time.time() - t0
