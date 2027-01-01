@@ -1,0 +1,840 @@
+{
+ "month": "2026-12",
+ "baseMonth": "2026-11",
+ "priceDate": "2026-12-30",
+ "generatedAt": "2027-01-01T05:51:45+00:00",
+ "complete": true,
+ "indices": [
+  {
+   "symbol": "N225",
+   "nameKo": "닛케이 225",
+   "nameEn": "Nikkei 225",
+   "value": 61060.24,
+   "mtd": 1.65,
+   "ytd": 21.3,
+   "trend": [
+    50339.43,
+    53322.8,
+    58850.22,
+    51063.67,
+    59284.7,
+    66329.28,
+    70062.1,
+    64361.8,
+    66311.71,
+    66753.5,
+    63289.89,
+    60070.53,
+    61060.24
+   ]
+  },
+  {
+   "symbol": "1306",
+   "nameKo": "토픽스 (ETF 1306)",
+   "nameEn": "TOPIX (NEXT FUNDS ETF)",
+   "value": 419.3,
+   "mtd": 2.79,
+   "ytd": 17.16,
+   "trend": [
+    357.9,
+    374.4,
+    413.1,
+    371.4,
+    394.1,
+    417.9,
+    423.6,
+    417.2,
+    433.5,
+    431.5,
+    416.4,
+    407.9,
+    419.3
+   ]
+  },
+  {
+   "symbol": "1591",
+   "nameKo": "JPX 니케이 400 (ETF)",
+   "nameEn": "JPX-Nikkei 400 (NEXT FUNDS ETF)",
+   "value": 36600,
+   "mtd": 3.27,
+   "ytd": 18.64,
+   "trend": [
+    30850,
+    32300,
+    35720,
+    32180,
+    34020,
+    36100,
+    36520,
+    36330,
+    37370,
+    37260,
+    36010,
+    35440,
+    36600
+   ]
+  },
+  {
+   "symbol": "2516",
+   "nameKo": "도쿄 그로스 (ETF)",
+   "nameEn": "Tokyo Growth 250 (NEXT FUNDS ETF)",
+   "value": 568.9,
+   "mtd": 5.94,
+   "ytd": 7.58,
+   "trend": [
+    528.8,
+    555.3,
+    607.3,
+    552.3,
+    607.3,
+    648.1,
+    561.5,
+    547.6,
+    646.7,
+    634.1,
+    619.6,
+    537,
+    568.9
+   ]
+  },
+  {
+   "symbol": "JPY=X",
+   "nameKo": "달러/엔",
+   "nameEn": "USD/JPY",
+   "value": 162.897,
+   "mtd": 2.06,
+   "ytd": 3.85,
+   "trend": [
+    156.852,
+    154.75,
+    156.004,
+    158.711,
+    156.592,
+    159.23,
+    162.518,
+    157.469,
+    159.733,
+    157.395,
+    157.567,
+    159.605,
+    162.897
+   ]
+  }
+ ],
+ "breadth": {
+  "count": 245,
+  "advancers": 170,
+  "decliners": 74,
+  "median": 3.63,
+  "capWeighted": 2.85,
+  "lead": {
+   "ticker": "9984",
+   "nameKo": "소프트뱅크 그룹",
+   "nameEn": "SoftBank Group",
+   "nameJp": "ソフトバンクグループ",
+   "sector": "Communication",
+   "ret": 42.02,
+   "events": [],
+   "contrib": 0.79
+  },
+  "exLead": 2.1,
+  "lowPbrMedian": 4.94,
+  "highPbrMedian": 2.91,
+  "lowPbrMax": 1.07,
+  "highPbrMin": 1.83
+ },
+ "sectors": [
+  {
+   "sector": "Communication",
+   "count": 13,
+   "ret": 15.16,
+   "contrib": 1.31,
+   "weight": 8.6,
+   "advancers": 12
+  },
+  {
+   "sector": "Utilities",
+   "count": 8,
+   "ret": 7.46,
+   "contrib": 0.09,
+   "weight": 1.2,
+   "advancers": 8
+  },
+  {
+   "sector": "RealEstate",
+   "count": 6,
+   "ret": 7.05,
+   "contrib": 0.11,
+   "weight": 1.6,
+   "advancers": 5
+  },
+  {
+   "sector": "Industrials",
+   "count": 63,
+   "ret": 5.03,
+   "contrib": 1.18,
+   "weight": 23.4,
+   "advancers": 52
+  },
+  {
+   "sector": "Technology",
+   "count": 36,
+   "ret": 3.69,
+   "contrib": 0.59,
+   "weight": 16.0,
+   "advancers": 28
+  },
+  {
+   "sector": "Materials",
+   "count": 37,
+   "ret": 1.69,
+   "contrib": 0.1,
+   "weight": 5.8,
+   "advancers": 27
+  },
+  {
+   "sector": "Energy",
+   "count": 4,
+   "ret": 0.72,
+   "contrib": 0.01,
+   "weight": 1.0,
+   "advancers": 3
+  },
+  {
+   "sector": "ConsumerStaples",
+   "count": 17,
+   "ret": 0.22,
+   "contrib": 0.01,
+   "weight": 4.0,
+   "advancers": 10
+  },
+  {
+   "sector": "Healthcare",
+   "count": 14,
+   "ret": 0.07,
+   "contrib": 0.0,
+   "weight": 6.3,
+   "advancers": 6
+  },
+  {
+   "sector": "ConsumerDiscretionary",
+   "count": 23,
+   "ret": -0.47,
+   "contrib": -0.07,
+   "weight": 14.5,
+   "advancers": 11
+  },
+  {
+   "sector": "Financials",
+   "count": 24,
+   "ret": -2.74,
+   "contrib": -0.48,
+   "weight": 17.6,
+   "advancers": 8
+  }
+ ],
+ "gainers": [
+  {
+   "ticker": "9984",
+   "nameKo": "소프트뱅크 그룹",
+   "nameEn": "SoftBank Group",
+   "nameJp": "ソフトバンクグループ",
+   "sector": "Communication",
+   "ret": 42.02,
+   "events": [],
+   "price": 4387.0
+  },
+  {
+   "ticker": "6479",
+   "nameKo": "ミネベアミツミ",
+   "nameEn": "MINEBEA MITSUMI Inc.",
+   "nameJp": "ミネベアミツミ",
+   "sector": "Technology",
+   "ret": 34.39,
+   "events": [],
+   "price": 3800.0
+  },
+  {
+   "ticker": "6594",
+   "nameKo": "니덱",
+   "nameEn": "Nidec Corporation",
+   "nameJp": "ニデック",
+   "sector": "Industrials",
+   "ret": 33.19,
+   "events": [
+    "guidance"
+   ],
+   "price": 2179.0
+  },
+  {
+   "ticker": "6701",
+   "nameKo": "NEC",
+   "nameEn": "NEC Corporation",
+   "nameJp": "日本電気",
+   "sector": "Technology",
+   "ret": 29.39,
+   "events": [
+    "tob"
+   ],
+   "price": 6198.0
+  },
+  {
+   "ticker": "6506",
+   "nameKo": "安川電機",
+   "nameEn": "YASKAWA Electric Corporation",
+   "nameJp": "安川電機",
+   "sector": "Technology",
+   "ret": 25.79,
+   "events": [],
+   "price": 4483.0
+  },
+  {
+   "ticker": "7011",
+   "nameKo": "미쓰비시 중공업",
+   "nameEn": "Mitsubishi Heavy Industries",
+   "nameJp": "三菱重工業",
+   "sector": "Industrials",
+   "ret": 25.35,
+   "events": [
+    "buyback"
+   ],
+   "price": 3541.0
+  },
+  {
+   "ticker": "7012",
+   "nameKo": "가와사키 중공업",
+   "nameEn": "Kawasaki Heavy Industries",
+   "nameJp": "川崎重工業",
+   "sector": "Industrials",
+   "ret": 24.44,
+   "events": [],
+   "price": 2047.0
+  },
+  {
+   "ticker": "9412",
+   "nameKo": "スカパーＪＳＡＴ",
+   "nameEn": "SKY Perfect JSAT Corporation",
+   "nameJp": "スカパーＪＳＡＴ",
+   "sector": "Communication",
+   "ret": 23.08,
+   "events": [],
+   "price": 2112.0
+  },
+  {
+   "ticker": "6702",
+   "nameKo": "후지쯔",
+   "nameEn": "Fujitsu",
+   "nameJp": "富士通",
+   "sector": "Technology",
+   "ret": 20.34,
+   "events": [
+    "buyback"
+   ],
+   "price": 4308.0
+  },
+  {
+   "ticker": "6471",
+   "nameKo": "日本精工",
+   "nameEn": "NSK Ltd.",
+   "nameJp": "日本精工",
+   "sector": "Industrials",
+   "ret": 19.82,
+   "events": [],
+   "price": 1113.5
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "3099",
+   "nameKo": "三越伊勢丹ホールディングス",
+   "nameEn": "Isetan Mitsukoshi Holdings Ltd.",
+   "nameJp": "三越伊勢丹ホールディングス",
+   "sector": "ConsumerDiscretionary",
+   "ret": -16.09,
+   "events": [
+    "buyback"
+   ],
+   "price": 1608.5
+  },
+  {
+   "ticker": "3086",
+   "nameKo": "Ｊ．フロント　リテイリング",
+   "nameEn": "J. Front Retailing Co., Ltd.",
+   "nameJp": "Ｊ．フロント　リテイリング",
+   "sector": "ConsumerDiscretionary",
+   "ret": -14.34,
+   "events": [],
+   "price": 2796.0
+  },
+  {
+   "ticker": "9843",
+   "nameKo": "니토리",
+   "nameEn": "Nitori Holdings",
+   "nameJp": "ニトリホールディングス",
+   "sector": "ConsumerDiscretionary",
+   "ret": -11.31,
+   "events": [],
+   "price": 3278.0
+  },
+  {
+   "ticker": "9983",
+   "nameKo": "패스트 리테일링",
+   "nameEn": "Fast Retailing (Uniqlo)",
+   "nameJp": "ファーストリテイリング",
+   "sector": "ConsumerDiscretionary",
+   "ret": -9.89,
+   "events": [],
+   "price": 76500.0
+  },
+  {
+   "ticker": "3092",
+   "nameKo": "ＺＯＺＯ",
+   "nameEn": "ZOZO, Inc.",
+   "nameJp": "ＺＯＺＯ",
+   "sector": "ConsumerDiscretionary",
+   "ret": -8.64,
+   "events": [
+    "buyback"
+   ],
+   "price": 1105.5
+  },
+  {
+   "ticker": "4506",
+   "nameKo": "住友ファーマ",
+   "nameEn": "Sumitomo Pharma Co., Ltd.",
+   "nameJp": "住友ファーマ",
+   "sector": "Healthcare",
+   "ret": -8.6,
+   "events": [],
+   "price": 1870.0
+  },
+  {
+   "ticker": "2413",
+   "nameKo": "エムスリー",
+   "nameEn": "M3, Inc.",
+   "nameJp": "エムスリー",
+   "sector": "Industrials",
+   "ret": -8.01,
+   "events": [
+    "buyback",
+    "tob"
+   ],
+   "price": 1631.5
+  },
+  {
+   "ticker": "4751",
+   "nameKo": "サイバーエージェント",
+   "nameEn": "CyberAgent, Inc.",
+   "nameJp": "サイバーエージェント",
+   "sector": "Industrials",
+   "ret": -7.56,
+   "events": [
+    "buyback"
+   ],
+   "price": 1247.5
+  },
+  {
+   "ticker": "5831",
+   "nameKo": "しずおかフィナンシャルグループ",
+   "nameEn": "Shizuoka Financial Group,Inc.",
+   "nameJp": "しずおかフィナンシャルグループ",
+   "sector": "Financials",
+   "ret": -7.26,
+   "events": [
+    "buyback"
+   ],
+   "price": 2855.5
+  },
+  {
+   "ticker": "4911",
+   "nameKo": "시세이도",
+   "nameEn": "Shiseido",
+   "nameJp": "資生堂",
+   "sector": "ConsumerStaples",
+   "ret": -7.04,
+   "events": [],
+   "price": 3948.0
+  }
+ ],
+ "short": {
+  "covered": 133,
+  "top": [
+   {
+    "ticker": "9107",
+    "nameKo": "가와사키기선",
+    "nameEn": "Kawasaki Kisen (K Line)",
+    "nameJp": "川崎汽船",
+    "sector": "Industrials",
+    "ret": 10.86,
+    "events": [],
+    "pct": 9.86,
+    "chg": -1.26
+   },
+   {
+    "ticker": "5707",
+    "nameKo": "東邦亜鉛",
+    "nameEn": "Toho Zinc Co., Ltd.",
+    "nameJp": "東邦亜鉛",
+    "sector": "Materials",
+    "ret": 17.22,
+    "events": [],
+    "pct": 9.71,
+    "chg": -0.3
+   },
+   {
+    "ticker": "6526",
+    "nameKo": "ソシオネクスト",
+    "nameEn": "Socionext Inc.",
+    "nameJp": "ソシオネクスト",
+    "sector": "Technology",
+    "ret": 13.45,
+    "events": [],
+    "pct": 9.33,
+    "chg": -1.88
+   },
+   {
+    "ticker": "7211",
+    "nameKo": "三菱自動車工業",
+    "nameEn": "Mitsubishi Motors Corporation",
+    "nameJp": "三菱自動車工業",
+    "sector": "ConsumerDiscretionary",
+    "ret": 9.21,
+    "events": [],
+    "pct": 9.03,
+    "chg": 4.07
+   },
+   {
+    "ticker": "4911",
+    "nameKo": "시세이도",
+    "nameEn": "Shiseido",
+    "nameJp": "資生堂",
+    "sector": "ConsumerStaples",
+    "ret": -7.04,
+    "events": [],
+    "pct": 8.11,
+    "chg": 0.06
+   },
+   {
+    "ticker": "2531",
+    "nameKo": "宝ホールディングス",
+    "nameEn": "Takara Holdings Inc.",
+    "nameJp": "宝ホールディングス",
+    "sector": "ConsumerStaples",
+    "ret": 1.48,
+    "events": [],
+    "pct": 7.87,
+    "chg": 0.26
+   },
+   {
+    "ticker": "7261",
+    "nameKo": "마쓰다",
+    "nameEn": "Mazda Motor",
+    "nameJp": "マツダ",
+    "sector": "ConsumerDiscretionary",
+    "ret": -0.73,
+    "events": [],
+    "pct": 7.25,
+    "chg": 2.72
+   },
+   {
+    "ticker": "6753",
+    "nameKo": "シャープ",
+    "nameEn": "Sharp Corporation",
+    "nameJp": "シャープ",
+    "sector": "Technology",
+    "ret": 7.14,
+    "events": [],
+    "pct": 6.61,
+    "chg": -0.05
+   },
+   {
+    "ticker": "7201",
+    "nameKo": "닛산",
+    "nameEn": "Nissan Motor",
+    "nameJp": "日産自動車",
+    "sector": "ConsumerDiscretionary",
+    "ret": -0.15,
+    "events": [],
+    "pct": 6.32,
+    "chg": -5.92
+   },
+   {
+    "ticker": "9501",
+    "nameKo": "도쿄전력",
+    "nameEn": "Tokyo Electric Power (TEPCO)",
+    "nameJp": "東京電力ホールディングス",
+    "sector": "Utilities",
+    "ret": 12.85,
+    "events": [],
+    "pct": 6.23,
+    "chg": -0.49
+   }
+  ],
+  "up": [
+   {
+    "ticker": "7211",
+    "nameKo": "三菱自動車工業",
+    "nameEn": "Mitsubishi Motors Corporation",
+    "nameJp": "三菱自動車工業",
+    "sector": "ConsumerDiscretionary",
+    "ret": 9.21,
+    "events": [],
+    "pct": 9.03,
+    "chg": 4.07
+   },
+   {
+    "ticker": "7261",
+    "nameKo": "마쓰다",
+    "nameEn": "Mazda Motor",
+    "nameJp": "マツダ",
+    "sector": "ConsumerDiscretionary",
+    "ret": -0.73,
+    "events": [],
+    "pct": 7.25,
+    "chg": 2.72
+   },
+   {
+    "ticker": "2502",
+    "nameKo": "아사히",
+    "nameEn": "Asahi Group Holdings",
+    "nameJp": "アサヒグループホールディングス",
+    "sector": "ConsumerStaples",
+    "ret": 0.43,
+    "events": [
+     "buyback"
+    ],
+    "pct": 3.34,
+    "chg": 2.46
+   },
+   {
+    "ticker": "3405",
+    "nameKo": "クラレ",
+    "nameEn": "Kuraray Co., Ltd.",
+    "nameJp": "クラレ",
+    "sector": "Materials",
+    "ret": -0.89,
+    "events": [],
+    "pct": 2.78,
+    "chg": 2.18
+   },
+   {
+    "ticker": "4043",
+    "nameKo": "トクヤマ",
+    "nameEn": "Tokuyama Corporation",
+    "nameJp": "トクヤマ",
+    "sector": "Materials",
+    "ret": 7.4,
+    "events": [],
+    "pct": 4.57,
+    "chg": 1.75
+   }
+  ],
+  "down": [
+   {
+    "ticker": "7201",
+    "nameKo": "닛산",
+    "nameEn": "Nissan Motor",
+    "nameJp": "日産自動車",
+    "sector": "ConsumerDiscretionary",
+    "ret": -0.15,
+    "events": [],
+    "pct": 6.32,
+    "chg": -5.92
+   },
+   {
+    "ticker": "9202",
+    "nameKo": "ANA 홀딩스",
+    "nameEn": "ANA Holdings",
+    "nameJp": "ANAホールディングス",
+    "sector": "Industrials",
+    "ret": 9.79,
+    "events": [
+     "buyback"
+    ],
+    "pct": 0.99,
+    "chg": -2.89
+   },
+   {
+    "ticker": "2432",
+    "nameKo": "디엔에이",
+    "nameEn": "DeNA",
+    "nameJp": "ディー・エヌ・エー",
+    "sector": "Communication",
+    "ret": 1.12,
+    "events": [],
+    "pct": 4.04,
+    "chg": -2.19
+   },
+   {
+    "ticker": "6963",
+    "nameKo": "ローム",
+    "nameEn": "ROHM Co., Ltd.",
+    "nameJp": "ローム",
+    "sector": "Technology",
+    "ret": 9.8,
+    "events": [],
+    "pct": 1.23,
+    "chg": -2.08
+   },
+   {
+    "ticker": "6526",
+    "nameKo": "ソシオネクスト",
+    "nameEn": "Socionext Inc.",
+    "nameJp": "ソシオネクスト",
+    "sector": "Technology",
+    "ret": 13.45,
+    "events": [],
+    "pct": 9.33,
+    "chg": -1.88
+   }
+  ]
+ },
+ "margin": {
+  "covered": 244,
+  "asOf": "2026-12-29",
+  "baseAsOf": "2026-11-27",
+  "longB": 1953,
+  "shortB": 345,
+  "longChg": -6.23,
+  "shortChg": -1.05,
+  "ratio": 5.66,
+  "ratioBase": 5.97,
+  "up": [
+   {
+    "ticker": "9983",
+    "nameKo": "패스트 리테일링",
+    "nameEn": "Fast Retailing (Uniqlo)",
+    "nameJp": "ファーストリテイリング",
+    "sector": "ConsumerDiscretionary",
+    "ret": -9.89,
+    "events": [],
+    "chgB": 14.5,
+    "longB": 23.7,
+    "chgPct": 158.33
+   },
+   {
+    "ticker": "6857",
+    "nameKo": "어드반테스트",
+    "nameEn": "Advantest",
+    "nameJp": "アドバンテスト",
+    "sector": "Technology",
+    "ret": -3.44,
+    "events": [
+     "buyback"
+    ],
+    "chgB": 12.0,
+    "longB": 104.8,
+    "chgPct": 12.9
+   },
+   {
+    "ticker": "5803",
+    "nameKo": "フジクラ",
+    "nameEn": "Fujikura Ltd.",
+    "nameJp": "フジクラ",
+    "sector": "Materials",
+    "ret": 6.31,
+    "events": [],
+    "chgB": 4.4,
+    "longB": 63.1,
+    "chgPct": 7.43
+   },
+   {
+    "ticker": "6758",
+    "nameKo": "소니 그룹",
+    "nameEn": "Sony Group",
+    "nameJp": "ソニーグループ",
+    "sector": "ConsumerDiscretionary",
+    "ret": -3.99,
+    "events": [
+     "buyback"
+    ],
+    "chgB": 2.8,
+    "longB": 14.7,
+    "chgPct": 23.47
+   },
+   {
+    "ticker": "8766",
+    "nameKo": "도쿄해상",
+    "nameEn": "Tokio Marine Holdings",
+    "nameJp": "東京海上ホールディングス",
+    "sector": "Financials",
+    "ret": 0.25,
+    "events": [
+     "buyback"
+    ],
+    "chgB": 2.8,
+    "longB": 18.1,
+    "chgPct": 17.93
+   }
+  ],
+  "down": [
+   {
+    "ticker": "9984",
+    "nameKo": "소프트뱅크 그룹",
+    "nameEn": "SoftBank Group",
+    "nameJp": "ソフトバンクグループ",
+    "sector": "Communication",
+    "ret": 42.02,
+    "events": [],
+    "chgB": -31.5,
+    "longB": 144.7,
+    "chgPct": -17.87
+   },
+   {
+    "ticker": "8306",
+    "nameKo": "미쓰비시 UFJ 파이낸셜",
+    "nameEn": "Mitsubishi UFJ Financial",
+    "nameJp": "三菱UFJフィナンシャル",
+    "sector": "Financials",
+    "ret": -4.53,
+    "events": [
+     "buyback"
+    ],
+    "chgB": -11.4,
+    "longB": 100.7,
+    "chgPct": -10.15
+   },
+   {
+    "ticker": "7974",
+    "nameKo": "닌텐도",
+    "nameEn": "Nintendo",
+    "nameJp": "任天堂",
+    "sector": "Communication",
+    "ret": 8.02,
+    "events": [],
+    "chgB": -10.7,
+    "longB": 46.3,
+    "chgPct": -18.74
+   },
+   {
+    "ticker": "6501",
+    "nameKo": "히타치",
+    "nameEn": "Hitachi",
+    "nameJp": "日立製作所",
+    "sector": "Industrials",
+    "ret": 9.04,
+    "events": [
+     "buyback"
+    ],
+    "chgB": -8.1,
+    "longB": 14.1,
+    "chgPct": -36.31
+   },
+   {
+    "ticker": "7011",
+    "nameKo": "미쓰비시 중공업",
+    "nameEn": "Mitsubishi Heavy Industries",
+    "nameJp": "三菱重工業",
+    "sector": "Industrials",
+    "ret": 25.35,
+    "events": [
+     "buyback"
+    ],
+    "chgB": -6.6,
+    "longB": 56.2,
+    "chgPct": -10.44
+   }
+  ]
+ },
+ "skipped": []
+}

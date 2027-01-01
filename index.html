@@ -134,7 +134,7 @@ const dict = {
   navDashboard:{ ko:'대시보드', en:'Dashboard' },
   navScreener: { ko:'스크리너', en:'Screener' },
   navSectors:  { ko:'섹터', en:'Sectors' },
-  navResearch: { ko:'리서치', en:'Research' },
+  navMonthly:  { ko:'월간 리포트', en:'Monthly Report' },
   sectionIndices:{ ko:'주요 지수', en:'Key Indices' },
   sectionMarket: { ko:'시장 개요', en:'Market Overview' },
   sectionScreener:{ ko:'밸류에이션 스크리너', en:'Valuation Screener' },
@@ -916,10 +916,10 @@ function Header({ asOf }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const navItems = [
     { label: t('navDashboard'), href: '#' },
+    { label: t('navMonthly'),   href: '#monthly' },
     { label: t('navScreener'),  href: '#screener' },
     { label: t('navBook'),      href: '#book' },
     { label: t('navSectors'),   href: '#sectors' },
-    { label: t('navResearch'),  href: '#research' },
   ];
   const updatedLabel = asOf ? new Date(asOf).toLocaleString(lang === 'ko' ? 'ko-KR' : 'en-US', {
     month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
@@ -2158,6 +2158,309 @@ function StockDetailPanel({ stock, onClose }) {
 }
 
 /* ==========================================================================
+   Monthly report — reads monthly/*.json built by scripts/build_monthly.py
+   ========================================================================== */
+function useHash() {
+  const [hash, setHash] = useState(window.location.hash);
+  useEffect(() => {
+    const on = () => setHash(window.location.hash);
+    window.addEventListener('hashchange', on);
+    return () => window.removeEventListener('hashchange', on);
+  }, []);
+  return hash;
+}
+
+const fetchJson = url => fetch(url, { cache:'no-store' }).then(r => {
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return r.json();
+});
+const monthName = (m, lang) => {
+  const [y, mm] = m.split('-').map(Number);
+  return lang === 'ko' ? `${y}년 ${mm}월`
+    : new Date(y, mm-1, 1).toLocaleString('en-US', { month:'long', year:'numeric' });
+};
+const signed = (v, d=2) => v == null ? '—' : `${v > 0 ? '+' : ''}${v.toFixed(d)}`;
+const pc1 = v => v == null ? '—' : `${signed(v, 1)}%`;
+
+/* Rule-based reading of the month: every sentence is derived from the report
+   numbers, so it works for any month without a language model. */
+function readMonth(r, lang) {
+  const ko = lang === 'ko';
+  const out = [];
+  const idx = Object.fromEntries(r.indices.map(i => [i.symbol, i]));
+  const nk = idx.N225?.mtd, tp = idx['1306']?.mtd;
+  const b = r.breadth;
+
+  if (nk != null && tp != null) {
+    const gap = nk - tp;
+    const head = Math.abs(gap) < 1
+      ? (ko ? '닛케이와 TOPIX가 비슷하게 움직였습니다' : 'The Nikkei and TOPIX moved together')
+      : gap > 0
+        ? (ko ? '닛케이가 TOPIX를 앞섰습니다' : 'The Nikkei beat TOPIX')
+        : (ko ? 'TOPIX가 닛케이를 앞섰습니다' : 'TOPIX beat the Nikkei');
+    out.push({ head, body: ko
+      ? `닛케이 ${pc1(nk)}, TOPIX ${pc1(tp)}. 닛케이는 주가가 높은 종목의 비중이 크고 TOPIX는 시가총액 기준이라, 둘의 차이는 일부 고가주와 시장 전체 중 어느 쪽이 움직였는지 보여줍니다.`
+      : `Nikkei ${pc1(nk)}, TOPIX ${pc1(tp)}. The Nikkei is weighted by share price and TOPIX by market cap, so the gap shows whether a few high-priced names or the whole market moved.` });
+  }
+
+  const up = Math.round(b.advancers / b.count * 100);
+  const lead = b.lead, leadName = displayName(lead, lang);
+  const heavy = b.capWeighted !== 0 && Math.abs(lead.contrib / b.capWeighted) >= 0.25;
+  out.push({
+    head: up >= 60 ? (ko ? '오른 종목이 더 많았습니다' : 'Most stocks rose')
+      : up <= 40 ? (ko ? '내린 종목이 더 많았습니다' : 'Most stocks fell')
+      : (ko ? '오른 종목과 내린 종목이 비슷했습니다' : 'Gains and losses were evenly split'),
+    body: (ko ? `${b.count}종목 중 ${b.advancers}종목(${up}%)이 올랐고 중간값은 ${pc1(b.median)}입니다.`
+              : `${b.advancers} of ${b.count} stocks (${up}%) rose, with a median of ${pc1(b.median)}.`)
+      + (heavy ? (ko ? ` 시총가중 수익률 ${pc1(b.capWeighted)} 중 ${signed(lead.contrib)}%p가 ${leadName} 한 종목에서 나왔고, 이를 빼면 ${pc1(b.exLead)}입니다.`
+                     : ` ${leadName} alone contributed ${signed(lead.contrib)}pp of the ${pc1(b.capWeighted)} cap-weighted return. Without it: ${pc1(b.exLead)}.`) : '') });
+
+  const top = r.sectors[0], bot = r.sectors[r.sectors.length-1];
+  const main = [...r.sectors].sort((x,y) => Math.abs(y.contrib) - Math.abs(x.contrib))[0];
+  out.push({
+    head: ko ? `${localizedSector(top.sector, lang)} 강세, ${localizedSector(bot.sector, lang)} 약세`
+             : `${localizedSector(top.sector, lang)} led, ${localizedSector(bot.sector, lang)} lagged`,
+    body: ko ? `${localizedSector(top.sector, lang)} ${pc1(top.ret)}, ${localizedSector(bot.sector, lang)} ${pc1(bot.ret)}. 전체 수익률에 가장 크게 영향을 준 섹터는 ${localizedSector(main.sector, lang)}(${signed(main.contrib)}%p)입니다.`
+             : `${localizedSector(top.sector, lang)} ${pc1(top.ret)}, ${localizedSector(bot.sector, lang)} ${pc1(bot.ret)}. ${localizedSector(main.sector, lang)} had the largest effect on the overall return (${signed(main.contrib)}pp).` });
+
+  if (b.lowPbrMedian != null && b.highPbrMedian != null) {
+    const d = b.lowPbrMedian - b.highPbrMedian;
+    out.push({
+      head: Math.abs(d) < 1 ? (ko ? '저PBR과 고PBR의 차이가 작았습니다' : 'Little gap between low and high P/B')
+        : d > 0 ? (ko ? '저PBR 종목이 더 강했습니다' : 'Low P/B stocks did better')
+        : (ko ? '고PBR 종목이 더 강했습니다' : 'High P/B stocks did better'),
+      body: ko ? `PBR 하위 1/3(${b.lowPbrMax}배 이하) 중간값 ${pc1(b.lowPbrMedian)}, 상위 1/3(${b.highPbrMin}배 이상) ${pc1(b.highPbrMedian)}. 도쿄거래소가 2023년부터 자본효율 개선을 요구해 온 저평가주에 매수세가 이어지는지 보는 지표입니다.`
+               : `Median for the lowest P/B third (${b.lowPbrMax}x or less) was ${pc1(b.lowPbrMedian)}, against ${pc1(b.highPbrMedian)} for the highest third (${b.highPbrMin}x or more). This tracks demand for the cheap names the TSE has pressed on capital efficiency since 2023.` });
+  }
+
+  const fx = idx['JPY=X'];
+  if (fx?.mtd != null) out.push({
+    head: Math.abs(fx.mtd) < 1 ? (ko ? '엔화는 큰 변화가 없었습니다' : 'The yen was little changed')
+      : fx.mtd > 0 ? (ko ? '엔화가 약해졌습니다' : 'The yen weakened')
+      : (ko ? '엔화가 강해졌습니다' : 'The yen strengthened'),
+    body: ko ? `달러당 ${fx.value.toFixed(1)}엔, 한 달간 ${pc1(fx.mtd)}. 엔저는 보통 자동차·기계 같은 수출주 이익에 유리하고, 수입 비중이 큰 소매·식품에는 부담입니다.`
+             : `¥${fx.value.toFixed(1)} per dollar, ${pc1(fx.mtd)} on the month. A weak yen usually helps exporters such as autos and machinery, and hurts importers such as retail and food.` });
+
+  const m = r.margin;
+  if (m) out.push({
+    head: m.longChg > 2 ? (ko ? '빚내서 산 물량이 늘었습니다' : 'Margin buying increased')
+      : m.longChg < -2 ? (ko ? '빚내서 산 물량이 줄었습니다' : 'Margin buying decreased')
+      : (ko ? '신용 매수 물량은 비슷했습니다' : 'Margin buying was steady'),
+    body: ko ? `신용 매수잔고가 수량 기준 ${pc1(m.longChg)}, 신용배율은 ${m.ratioBase.toFixed(2)}배에서 ${m.ratio.toFixed(2)}배가 됐습니다. 신용 매수는 나중에 갚기 위해 팔아야 하므로, 줄어들면 앞으로 나올 매물 부담도 가벼워집니다.`
+             : `Margin long balances changed ${pc1(m.longChg)} by share count, and the long/short ratio went from ${m.ratioBase.toFixed(2)}x to ${m.ratio.toFixed(2)}x. Margin longs must eventually be sold or repaid, so a lower balance means less overhang.` });
+  return out;
+}
+
+function MonthlySection({ title, note, children }) {
+  return (
+    <section className="mb-12">
+      <h3 className="font-display text-[22px] leading-tight tracking-tight text-sumi-300">{title}</h3>
+      {note && <p className="mt-1.5 mb-5 text-[13px] leading-relaxed text-sumi-50 max-w-3xl">{note}</p>}
+      {children}
+    </section>
+  );
+}
+
+function MonthlyTable({ title, rows, cols, onPick }) {
+  const { lang } = useLanguage();
+  return (
+    <Card className="min-w-0">
+      <div className="px-4 py-3 border-b border-neutral-line text-sm font-semibold text-sumi-300">{title}</div>
+      {rows.length === 0
+        ? <div className="px-4 py-6 text-sm text-sumi-50">{lang === 'ko' ? '해당 종목이 없습니다.' : 'No stocks.'}</div>
+        : <table className="w-full text-[13px] tabular">
+            <thead>
+              <tr className="text-[11px] text-sumi-50">
+                <th className="text-left font-medium pl-4 pr-2 py-2">{lang === 'ko' ? '종목' : 'Stock'}</th>
+                {cols.map(c => <th key={c.label} className="text-right font-medium px-2 last:pr-4 py-2 whitespace-nowrap">{c.label}</th>)}
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map(r => (
+                <tr key={r.ticker} className="border-t border-neutral-line/70">
+                  <td className="pl-4 pr-2 py-2">
+                    <button onClick={() => onPick(r.ticker)} className="text-left text-sumi-300 hover:text-vermillion-500 transition-colors leading-snug">
+                      {displayName(r, lang)}
+                    </button>
+                    <div className="flex flex-wrap items-center gap-1 mt-0.5">
+                      <span className="text-[11px] text-sumi-50">{r.ticker} · {localizedSector(r.sector, lang)}</span>
+                      {r.events.map(e => <span key={e} className={cn('px-1 text-[10px]', catCls(e))}>{catLabel(e, lang)}</span>)}
+                    </div>
+                  </td>
+                  {cols.map(c => {
+                    const v = r[c.key];
+                    return <td key={c.label} className={cn('text-right px-2 last:pr-4 py-2 whitespace-nowrap align-top', c.color ? signColor(v) : 'text-sumi-200')}>{v == null ? '—' : c.fmt(v)}</td>;
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>}
+    </Card>
+  );
+}
+
+function SectorBars({ sectors }) {
+  const { lang } = useLanguage();
+  const ko = lang === 'ko';
+  const hi = Math.max(0, ...sectors.map(s => s.ret));
+  const lo = Math.min(0, ...sectors.map(s => s.ret));
+  const span = (hi - lo) || 1;
+  const zero = -lo / span * 100;
+  return (
+    <Card className="p-4 sm:p-5">
+      <div className="grid grid-cols-[88px_1fr_60px_60px] sm:grid-cols-[130px_1fr_80px_90px_80px] gap-x-3 text-[11px] text-sumi-50 pb-2">
+        <span>{ko ? '섹터' : 'Sector'}</span><span/>
+        <span className="text-right">{ko ? '수익률' : 'Return'}</span>
+        <span className="text-right">{ko ? '기여도' : 'Contrib.'}</span>
+        <span className="hidden sm:block text-right">{ko ? '상승 종목' : 'Advancers'}</span>
+      </div>
+      {sectors.map(s => (
+        <div key={s.sector} className="grid grid-cols-[88px_1fr_60px_60px] sm:grid-cols-[130px_1fr_80px_90px_80px] gap-x-3 items-center py-1.5 border-t border-neutral-line/70 text-[13px] tabular">
+          <span className="text-sumi-300 leading-tight">{localizedSector(s.sector, lang)}</span>
+          <div className="relative h-4">
+            <span className="absolute inset-y-0 w-px bg-sumi-50/40" style={{ left:`${zero}%` }}/>
+            <span className={cn('absolute inset-y-0.5', s.ret >= 0 ? 'bg-bull' : 'bg-bear')}
+              style={{ left:`${s.ret >= 0 ? zero : zero + s.ret / span * 100}%`, width:`${Math.abs(s.ret) / span * 100}%` }}/>
+          </div>
+          <span className={cn('text-right', signColor(s.ret))}>{pc1(s.ret)}</span>
+          <span className="text-right text-sumi-200">{signed(s.contrib)}%p</span>
+          <span className="hidden sm:block text-right text-sumi-50">{s.advancers}/{s.count}</span>
+        </div>
+      ))}
+    </Card>
+  );
+}
+
+function MonthlyReport({ stocks, onSelect }) {
+  const { lang } = useLanguage();
+  const ko = lang === 'ko';
+  const [months, setMonths] = useState([]);
+  const [month, setMonth] = useState(null);
+  const [r, setR] = useState(null);
+  const [error, setError] = useState(null);
+
+  useEffect(() => {
+    fetchJson('./monthly/index.json')
+      .then(d => { setMonths(d.months); setMonth(d.months[0]); })
+      .catch(e => setError(e.message));
+  }, []);
+  useEffect(() => {
+    if (!month) return;
+    let live = true;
+    fetchJson(`./monthly/${month}.json`)
+      .then(d => { if (live) { setR(d); setError(null); } })
+      .catch(e => { if (live) setError(e.message); });
+    return () => { live = false; };
+  }, [month]);
+
+  const pick = ticker => {
+    const s = stocks.find(x => x.ticker === ticker);
+    if (s) onSelect(s);
+  };
+  const wrap = body => <main className="flex-1 w-full max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-10 pt-8 pb-16">{body}</main>;
+  if (error) return wrap(<p className="text-sm text-sumi-100">{ko ? '월간 리포트를 불러오지 못했습니다' : 'Could not load the monthly report'} ({error})</p>);
+  if (!r) return wrap(<p className="text-sm text-sumi-50">{ko ? '불러오는 중' : 'Loading'}</p>);
+
+  const ret = { label: ko ? '월간' : 'Month', key:'ret', fmt: pc1, color: true };
+  const price = { label: ko ? '종가' : 'Close', key:'price', fmt: formatJPY };
+  const spct = { label: ko ? '잔고' : 'Balance', key:'pct', fmt: v => `${v.toFixed(2)}%` };
+  const schg = { label: ko ? '증감' : 'Change', key:'chg', fmt: v => `${signed(v)}%p` };
+  const mchg = { label: ko ? '매수잔고 증감' : 'Long change', key:'chgB', fmt: v => ko ? `${signed(v*10, 0)}억엔` : `¥${signed(v, 1)}B` };
+  const m = r.margin;
+
+  return wrap(
+    <React.Fragment>
+      <div className="flex flex-wrap items-end justify-between gap-4 mb-7">
+        <div>
+          <h2 className="font-display text-[28px] leading-tight tracking-tight text-sumi-300">
+            {ko ? `${monthName(r.month, lang)} 일본 시장` : `Japan market, ${monthName(r.month, lang)}`}
+          </h2>
+          <p className="mt-2 text-[13px] text-sumi-50">
+            {ko ? `${monthName(r.baseMonth, lang)} 말 종가 대비 ${r.priceDate} 종가 · 대시보드 ${r.breadth.count}종목`
+                : `${r.priceDate} close against the ${monthName(r.baseMonth, lang)} month-end close · ${r.breadth.count} dashboard stocks`}
+            {!r.complete && <span className="text-vermillion-600"> · {ko ? '집계 중' : 'In progress'}</span>}
+          </p>
+        </div>
+        {months.length > 1 && (
+          <select value={month} onChange={e => setMonth(e.target.value)} aria-label={ko ? '월 선택' : 'Select month'}
+            className="h-9 px-3 border border-neutral-line bg-white text-sm text-sumi-300">
+            {months.map(x => <option key={x} value={x}>{monthName(x, lang)}</option>)}
+          </select>
+        )}
+      </div>
+
+      <section className="grid grid-cols-2 lg:grid-cols-5 gap-3 mb-10">
+        {r.indices.map(i => (
+          <Card key={i.symbol} className="p-4 min-w-0">
+            <div className="text-xs text-sumi-50 leading-snug min-h-[32px]">{ko ? i.nameKo : i.nameEn.replace('NEXT FUNDS ', '')}</div>
+            <div className={cn('mt-1 font-display text-[22px] font-semibold tabular leading-tight', i.symbol === 'JPY=X' ? 'text-sumi-300' : signColor(i.mtd))}>{pc1(i.mtd)}</div>
+            <div className="text-xs text-sumi-100 tabular mt-1">{i.value.toLocaleString('en-US', { maximumFractionDigits: 2 })}</div>
+            <div className="text-xs text-sumi-50 tabular">{ko ? '연초 대비' : 'YTD'} {pc1(i.ytd)}</div>
+          </Card>
+        ))}
+      </section>
+
+      <MonthlySection title={ko ? '이번 달 읽기' : 'Reading the month'}>
+        <div className="mt-4 grid md:grid-cols-2 gap-x-10 gap-y-6">
+          {readMonth(r, lang).map(x => (
+            <div key={x.head} className="border-t border-sumi-300/70 pt-3">
+              <div className="text-[15px] font-semibold text-sumi-300 mb-1">{x.head}</div>
+              <p className="text-sm leading-relaxed text-sumi-100">{x.body}</p>
+            </div>
+          ))}
+        </div>
+      </MonthlySection>
+
+      <MonthlySection title={ko ? '섹터 수익률' : 'Sector returns'}
+        note={ko ? '시가총액 가중 수익률입니다. 기여도는 전체 수익률 중 그 섹터가 만든 몫입니다. 대시보드 종목만 집계해 TOPIX 공식 업종지수와는 다릅니다.'
+                 : 'Weighted by market cap. Contribution is the part of the overall return that sector produced. Covers dashboard stocks only, so it differs from the official TOPIX sector indices.'}>
+        <SectorBars sectors={r.sectors}/>
+      </MonthlySection>
+
+      <MonthlySection title={ko ? '상승·하락 상위 10' : 'Top 10 gainers and losers'}
+        note={ko ? '태그는 그 달에 나온 공시입니다. 주가가 움직인 이유라는 뜻은 아닙니다.' : 'Tags show disclosures made that month. They are not necessarily why the price moved.'}>
+        <div className="grid lg:grid-cols-2 gap-5">
+          <MonthlyTable title={ko ? '상승' : 'Gainers'} rows={r.gainers} cols={[price, ret]} onPick={pick}/>
+          <MonthlyTable title={ko ? '하락' : 'Losers'} rows={r.losers} cols={[price, ret]} onPick={pick}/>
+        </div>
+      </MonthlySection>
+
+      <MonthlySection title={ko ? '공매도 잔고' : 'Short balances'}
+        note={ko ? '발행주식의 0.5% 이상 보유자가 신고한 물량만 합친 값이라 실제보다 작습니다. 한국의 전체 공매도 비중과 직접 비교할 수 없습니다. 증감은 두 달 모두 신고가 있는 종목만 봅니다.'
+                 : 'Sums only positions of 0.5% or more of shares outstanding, so it understates the true total. Not comparable with Korean short-selling ratios. Changes cover stocks with disclosures in both months.'}>
+        <div className="grid lg:grid-cols-2 gap-5 items-start">
+          <MonthlyTable title={ko ? '잔고 상위 10' : 'Largest balances'} rows={r.short.top} cols={[spct, schg, ret]} onPick={pick}/>
+          <div className="space-y-5 min-w-0">
+            <MonthlyTable title={ko ? '가장 많이 늘어난 종목' : 'Largest increases'} rows={r.short.up} cols={[spct, schg, ret]} onPick={pick}/>
+            <MonthlyTable title={ko ? '가장 많이 줄어든 종목' : 'Largest decreases'} rows={r.short.down} cols={[spct, schg, ret]} onPick={pick}/>
+          </div>
+        </div>
+      </MonthlySection>
+
+      {m && <MonthlySection title={ko ? '신용거래' : 'Margin trading'}
+        note={ko ? `주로 개인이 빚내서 산 물량(매수잔고)과 빌려서 판 물량(매도잔고)입니다. ${m.baseAsOf}와 ${m.asOf} 잔고를 현재 주가로 환산해 비교했습니다. 주가가 내리는데 매수잔고가 늘면 나중에 매물 부담이 될 수 있습니다.`
+                 : `Mostly retail: shares bought with borrowed money (long) and sold short on margin (short). Compares balances on ${m.baseAsOf} and ${m.asOf}, both at current prices. A rising long balance in a falling stock can weigh on it later.`}>
+        <div className="grid grid-cols-3 gap-3 mb-5">
+          {[[ko ? '매수잔고' : 'Long', ko ? `${(m.longB/1000).toFixed(2)}조엔` : `¥${(m.longB/1000).toFixed(2)}T`, pc1(m.longChg)],
+            [ko ? '매도잔고' : 'Short', ko ? `${(m.shortB/1000).toFixed(2)}조엔` : `¥${(m.shortB/1000).toFixed(2)}T`, pc1(m.shortChg)],
+            [ko ? '신용배율' : 'Long/short', `${m.ratio.toFixed(2)}x`, `${ko ? '전월' : 'Prior'} ${m.ratioBase.toFixed(2)}x`]].map(([l, v, d]) => (
+            <Card key={l} className="p-3 sm:p-4 min-w-0">
+              <div className="text-xs text-sumi-50">{l}</div>
+              <div className="font-display text-lg sm:text-[22px] font-semibold tabular text-sumi-300 mt-1">{v}</div>
+              <div className="text-xs text-sumi-50 tabular">{d}</div>
+            </Card>
+          ))}
+        </div>
+        <div className="grid lg:grid-cols-2 gap-5 items-start">
+          <MonthlyTable title={ko ? '매수잔고가 늘어난 종목' : 'Long balance up most'} rows={m.up} cols={[mchg, ret]} onPick={pick}/>
+          <MonthlyTable title={ko ? '매수잔고가 줄어든 종목' : 'Long balance down most'} rows={m.down} cols={[mchg, ret]} onPick={pick}/>
+        </div>
+      </MonthlySection>}
+    </React.Fragment>
+  );
+}
+
+/* ==========================================================================
    Filter logic + root App
    ========================================================================== */
 const defaultFilters = { search:'', sectors:[], segments:[], perMax:null, pbrMax:null, divMin:null, roeMin:null, advMin:null, shortMin:null, belowBookOnly:false, qualityOnly:false, shortCandidatesOnly:false, recentCatalystOnly:false, activistOnly:false, watchlistOnly:false };
@@ -2242,6 +2545,17 @@ function App() {
   const [filters, setFilters] = useState(defaultFilters);
   const [selected, setSelected] = useState(null);
   const [tick, setTick] = useState(0);  // bumped on retry
+  const hash = useHash();
+  const isMonthly = hash === '#monthly';
+  const ready = !!payload;
+
+  // Coming back from the monthly view, the target section is only mounted now,
+  // so the browser's own anchor jump has already missed it.
+  useEffect(() => {
+    if (!ready) return;
+    const el = hash.length > 1 && !isMonthly ? document.getElementById(hash.slice(1)) : null;
+    if (el) el.scrollIntoView(); else window.scrollTo(0, 0);
+  }, [hash, ready]);
 
   useEffect(() => {
     let cancelled = false;
@@ -2267,6 +2581,7 @@ function App() {
   return (
     <div className="min-h-screen flex flex-col">
       <Header asOf={asOf} />
+      {isMonthly ? <MonthlyReport stocks={stocks} onSelect={setSelected}/> : (
       <main className="flex-1 w-full max-w-[1440px] mx-auto px-6 lg:px-10 pb-16">
         {isBootstrap && (
           <div className="mt-6 px-4 py-3 border border-vermillion-100 bg-vermillion-50 text-[11px] text-vermillion-600 flex items-start gap-2">
@@ -2327,6 +2642,7 @@ function App() {
         <div className="editorial-rule mb-10"/>
         
       </main>
+      )}
       <footer className="border-t border-neutral-line py-8">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-xs text-sumi-50">
           <div className="flex items-center gap-3">
