@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "asOf": "2026-12-31T15:41:09.435786+00:00",
+ "asOf": "2027-01-01T13:19:41.118819+00:00",
  "stocks": {
   "7203": {
    "price": 3627.0,
@@ -17,7 +17,7 @@
    "nameKo": "토요타 자동차",
    "nameEn": "Toyota Motor",
    "nameJp": "トヨタ自動車",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback",
     "tob"
@@ -38,7 +38,7 @@
    "nameKo": "소니 그룹",
    "nameEn": "Sony Group",
    "nameJp": "ソニーグループ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -58,7 +58,7 @@
    "nameKo": "소프트뱅크 그룹",
    "nameEn": "SoftBank Group",
    "nameJp": "ソフトバンクグループ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6861": {
@@ -76,7 +76,12 @@
    "nameKo": "키엔스",
    "nameEn": "Keyence",
    "nameJp": "キーエンス",
-   "splits": null,
+   "splits": [
+    [
+     "2026-11-19",
+     5.0
+    ]
+   ],
    "events": []
   },
   "8306": {
@@ -94,7 +99,7 @@
    "nameKo": "미쓰비시 UFJ 파이낸셜",
    "nameEn": "Mitsubishi UFJ Financial",
    "nameJp": "三菱UFJフィナンシャル",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -114,7 +119,7 @@
    "nameKo": "NTT",
    "nameEn": "Nippon Telegraph & Telephone",
    "nameJp": "日本電信電話",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -134,7 +139,7 @@
    "nameKo": "미쓰비시 상사",
    "nameEn": "Mitsubishi Corporation",
    "nameJp": "三菱商事",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -154,7 +159,7 @@
    "nameKo": "도쿄 일렉트론",
    "nameEn": "Tokyo Electron",
    "nameJp": "東京エレクトロン",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -174,7 +179,7 @@
    "nameKo": "리크루트 홀딩스",
    "nameEn": "Recruit Holdings",
    "nameJp": "リクルートホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -194,7 +199,7 @@
    "nameKo": "미쓰이 스미토모 파이낸셜",
    "nameEn": "Sumitomo Mitsui Financial",
    "nameJp": "三井住友フィナンシャル",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -214,7 +219,7 @@
    "nameKo": "신에쓰 화학",
    "nameEn": "Shin-Etsu Chemical",
    "nameJp": "信越化学工業",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -234,7 +239,7 @@
    "nameKo": "미즈호 파이낸셜",
    "nameEn": "Mizuho Financial Group",
    "nameJp": "みずほフィナンシャルグループ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -254,7 +259,7 @@
    "nameKo": "닌텐도",
    "nameEn": "Nintendo",
    "nameJp": "任天堂",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9433": {
@@ -272,7 +277,7 @@
    "nameKo": "KDDI",
    "nameEn": "KDDI Corporation",
    "nameJp": "KDDI",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7267": {
@@ -290,7 +295,7 @@
    "nameKo": "혼다 자동차",
    "nameEn": "Honda Motor",
    "nameJp": "本田技研工業",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8001": {
@@ -308,7 +313,7 @@
    "nameKo": "이토추 상사",
    "nameEn": "Itochu Corporation",
    "nameJp": "伊藤忠商事",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback",
     "tob"
@@ -329,7 +334,7 @@
    "nameKo": "히타치",
    "nameEn": "Hitachi",
    "nameJp": "日立製作所",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -349,7 +354,7 @@
    "nameKo": "다케다 제약",
    "nameEn": "Takeda Pharmaceutical",
    "nameJp": "武田薬品工業",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8031": {
@@ -367,7 +372,7 @@
    "nameKo": "미쓰이 물산",
    "nameEn": "Mitsui & Co.",
    "nameJp": "三井物産",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -387,7 +392,7 @@
    "nameKo": "패스트 리테일링",
    "nameEn": "Fast Retailing (Uniqlo)",
    "nameJp": "ファーストリテイリング",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6594": {
@@ -405,7 +410,7 @@
    "nameKo": "니덱",
    "nameEn": "Nidec Corporation",
    "nameJp": "ニデック",
-   "splits": null,
+   "splits": [],
    "events": [
     "guidance"
    ]
@@ -425,7 +430,7 @@
    "nameKo": "캐논",
    "nameEn": "Canon",
    "nameJp": "キヤノン",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4503": {
@@ -443,7 +448,7 @@
    "nameKo": "아스텔라스 제약",
    "nameEn": "Astellas Pharma",
    "nameJp": "アステラス製薬",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9020": {
@@ -461,7 +466,7 @@
    "nameKo": "JR 동일본",
    "nameEn": "East Japan Railway",
    "nameJp": "東日本旅客鉄道",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5401": {
@@ -479,7 +484,7 @@
    "nameKo": "일본제철",
    "nameEn": "Nippon Steel",
    "nameJp": "日本製鉄",
-   "splits": null,
+   "splits": [],
    "events": [
     "tob"
    ]
@@ -499,7 +504,7 @@
    "nameKo": "미쓰비시 중공업",
    "nameEn": "Mitsubishi Heavy Industries",
    "nameJp": "三菱重工業",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -519,7 +524,7 @@
    "nameKo": "일본 담배산업",
    "nameEn": "Japan Tobacco",
    "nameJp": "日本たばこ産業",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4661": {
@@ -537,7 +542,7 @@
    "nameKo": "오리엔탈 랜드",
    "nameEn": "Oriental Land",
    "nameJp": "オリエンタルランド",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8267": {
@@ -555,7 +560,7 @@
    "nameKo": "이온",
    "nameEn": "Aeon Co.",
    "nameJp": "イオン",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6902": {
@@ -573,7 +578,7 @@
    "nameKo": "덴소",
    "nameEn": "Denso Corporation",
    "nameJp": "デンソー",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -593,7 +598,7 @@
    "nameKo": "무라타 제작소",
    "nameEn": "Murata Manufacturing",
    "nameJp": "村田製作所",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -613,7 +618,7 @@
    "nameKo": "레이저테크",
    "nameEn": "Lasertec",
    "nameJp": "レーザーテック",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6857": {
@@ -631,7 +636,7 @@
    "nameKo": "어드반테스트",
    "nameEn": "Advantest",
    "nameJp": "アドバンテスト",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -651,7 +656,7 @@
    "nameKo": "교세라",
    "nameEn": "Kyocera",
    "nameJp": "京セラ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -671,7 +676,7 @@
    "nameKo": "미쓰비시 전기",
    "nameEn": "Mitsubishi Electric",
    "nameJp": "三菱電機",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -691,7 +696,7 @@
    "nameKo": "스크린 홀딩스",
    "nameEn": "SCREEN Holdings",
    "nameJp": "SCREENホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4704": {
@@ -709,7 +714,7 @@
    "nameKo": "트렌드 마이크로",
    "nameEn": "Trend Micro",
    "nameJp": "トレンドマイクロ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -729,7 +734,7 @@
    "nameKo": "후지쯔",
    "nameEn": "Fujitsu",
    "nameJp": "富士通",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -749,7 +754,7 @@
    "nameKo": "TDK",
    "nameEn": "TDK Corporation",
    "nameJp": "TDK",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6988": {
@@ -767,7 +772,7 @@
    "nameKo": "닛토덴코",
    "nameEn": "Nitto Denko",
    "nameJp": "日東電工",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -787,7 +792,7 @@
    "nameKo": "화낙",
    "nameEn": "Fanuc",
    "nameJp": "ファナック",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -807,7 +812,7 @@
    "nameKo": "르네사스",
    "nameEn": "Renesas Electronics",
    "nameJp": "ルネサスエレクトロニクス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6701": {
@@ -825,7 +830,7 @@
    "nameKo": "NEC",
    "nameEn": "NEC Corporation",
    "nameJp": "日本電気",
-   "splits": null,
+   "splits": [],
    "events": [
     "tob"
    ]
@@ -845,7 +850,7 @@
    "nameKo": "MS&AD 인슈어런스",
    "nameEn": "MS&AD Insurance",
    "nameJp": "MS&ADインシュアランス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -865,7 +870,7 @@
    "nameKo": "도쿄해상",
    "nameEn": "Tokio Marine Holdings",
    "nameJp": "東京海上ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -885,7 +890,7 @@
    "nameKo": "다이이치생명",
    "nameEn": "Dai-ichi Life Holdings",
    "nameJp": "第一生命ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8630": {
@@ -903,7 +908,7 @@
    "nameKo": "손포",
    "nameEn": "Sompo Holdings",
    "nameJp": "SOMPOホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8591": {
@@ -921,7 +926,7 @@
    "nameKo": "오릭스",
    "nameEn": "Orix Corporation",
    "nameJp": "オリックス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback",
     "tob"
@@ -942,7 +947,7 @@
    "nameKo": "다이와증권",
    "nameEn": "Daiwa Securities",
    "nameJp": "大和証券グループ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8604": {
@@ -960,7 +965,7 @@
    "nameKo": "노무라",
    "nameEn": "Nomura Holdings",
    "nameJp": "野村ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8697": {
@@ -978,7 +983,7 @@
    "nameKo": "일본 거래소",
    "nameEn": "Japan Exchange Group",
    "nameJp": "日本取引所グループ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7182": {
@@ -996,7 +1001,7 @@
    "nameKo": "일본 우편은행",
    "nameEn": "Japan Post Bank",
    "nameJp": "ゆうちょ銀行",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8473": {
@@ -1014,7 +1019,7 @@
    "nameKo": "SBI 홀딩스",
    "nameEn": "SBI Holdings",
    "nameJp": "SBIホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8308": {
@@ -1032,7 +1037,7 @@
    "nameKo": "리소나",
    "nameEn": "Resona Holdings",
    "nameJp": "りそなホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1052,7 +1057,7 @@
    "nameKo": "JR 도카이",
    "nameEn": "Central Japan Railway",
    "nameJp": "東海旅客鉄道",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9021": {
@@ -1070,7 +1075,7 @@
    "nameKo": "JR 서일본",
    "nameEn": "West Japan Railway",
    "nameJp": "西日本旅客鉄道",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9101": {
@@ -1088,7 +1093,7 @@
    "nameKo": "니폰유센",
    "nameEn": "Nippon Yusen (NYK)",
    "nameJp": "日本郵船",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9104": {
@@ -1106,7 +1111,12 @@
    "nameKo": "MOL",
    "nameEn": "Mitsui O.S.K. Lines",
    "nameJp": "商船三井",
-   "splits": null,
+   "splits": [
+    [
+     "2026-12-29",
+     3.0
+    ]
+   ],
    "events": [
     "buyback"
    ]
@@ -1126,7 +1136,7 @@
    "nameKo": "가와사키기선",
    "nameEn": "Kawasaki Kisen (K Line)",
    "nameJp": "川崎汽船",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6301": {
@@ -1144,7 +1154,7 @@
    "nameKo": "고마쓰",
    "nameEn": "Komatsu",
    "nameJp": "小松製作所",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6326": {
@@ -1162,7 +1172,7 @@
    "nameKo": "구보타",
    "nameEn": "Kubota Corporation",
    "nameJp": "クボタ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1182,7 +1192,7 @@
    "nameKo": "다이킨",
    "nameEn": "Daikin Industries",
    "nameJp": "ダイキン工業",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7012": {
@@ -1200,7 +1210,7 @@
    "nameKo": "가와사키 중공업",
    "nameEn": "Kawasaki Heavy Industries",
    "nameJp": "川崎重工業",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7013": {
@@ -1218,7 +1228,7 @@
    "nameKo": "IHI",
    "nameEn": "IHI Corporation",
    "nameJp": "IHI",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6273": {
@@ -1236,7 +1246,7 @@
    "nameKo": "SMC",
    "nameEn": "SMC Corporation",
    "nameJp": "SMC",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1256,7 +1266,12 @@
    "nameKo": "히타치 건기",
    "nameEn": "Hitachi Construction Machinery",
    "nameJp": "日立建機",
-   "splits": null,
+   "splits": [
+    [
+     "2026-12-29",
+     3.0
+    ]
+   ],
    "events": []
   },
   "8002": {
@@ -1274,7 +1289,7 @@
    "nameKo": "마루베니",
    "nameEn": "Marubeni Corporation",
    "nameJp": "丸紅",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1294,7 +1309,7 @@
    "nameKo": "스미토모 상사",
    "nameEn": "Sumitomo Corporation",
    "nameJp": "住友商事",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8015": {
@@ -1312,7 +1327,7 @@
    "nameKo": "도요타 통상",
    "nameEn": "Toyota Tsusho",
    "nameJp": "豊田通商",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9005": {
@@ -1330,7 +1345,7 @@
    "nameKo": "도큐",
    "nameEn": "Tokyu Corporation",
    "nameJp": "東急",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9202": {
@@ -1348,7 +1363,7 @@
    "nameKo": "ANA 홀딩스",
    "nameEn": "ANA Holdings",
    "nameJp": "ANAホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1368,7 +1383,7 @@
    "nameKo": "일본항공",
    "nameEn": "Japan Airlines (JAL)",
    "nameJp": "日本航空",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7261": {
@@ -1386,7 +1401,7 @@
    "nameKo": "마쓰다",
    "nameEn": "Mazda Motor",
    "nameJp": "マツダ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7269": {
@@ -1404,7 +1419,7 @@
    "nameKo": "스즈키",
    "nameEn": "Suzuki Motor",
    "nameJp": "スズキ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7270": {
@@ -1422,7 +1437,7 @@
    "nameKo": "스바루",
    "nameEn": "Subaru Corporation",
    "nameJp": "SUBARU",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1442,7 +1457,7 @@
    "nameKo": "닛산",
    "nameEn": "Nissan Motor",
    "nameJp": "日産自動車",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7272": {
@@ -1460,7 +1475,7 @@
    "nameKo": "야마하 모터",
    "nameEn": "Yamaha Motor",
    "nameJp": "ヤマハ発動機",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4755": {
@@ -1478,7 +1493,7 @@
    "nameKo": "라쿠텐",
    "nameEn": "Rakuten Group",
    "nameJp": "楽天グループ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "3382": {
@@ -1496,7 +1511,7 @@
    "nameKo": "세븐&아이",
    "nameEn": "Seven & i Holdings",
    "nameJp": "セブン&アイ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9843": {
@@ -1514,7 +1529,7 @@
    "nameKo": "니토리",
    "nameEn": "Nitori Holdings",
    "nameJp": "ニトリホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7733": {
@@ -1532,7 +1547,7 @@
    "nameKo": "올림푸스",
    "nameEn": "Olympus Corporation",
    "nameJp": "オリンパス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7752": {
@@ -1550,7 +1565,7 @@
    "nameKo": "리코",
    "nameEn": "Ricoh Company",
    "nameJp": "リコー",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1570,7 +1585,7 @@
    "nameKo": "기린",
    "nameEn": "Kirin Holdings",
    "nameJp": "キリンホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1590,7 +1605,7 @@
    "nameKo": "아사히",
    "nameEn": "Asahi Group Holdings",
    "nameJp": "アサヒグループホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1610,7 +1625,7 @@
    "nameKo": "아지노모토",
    "nameEn": "Ajinomoto",
    "nameJp": "味の素",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1630,7 +1645,7 @@
    "nameKo": "기코만",
    "nameEn": "Kikkoman",
    "nameJp": "キッコーマン",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1650,7 +1665,7 @@
    "nameKo": "닛신식품",
    "nameEn": "Nissin Foods Holdings",
    "nameJp": "日清食品ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4452": {
@@ -1668,13 +1683,13 @@
    "nameKo": "카오",
    "nameEn": "Kao Corporation",
    "nameJp": "花王",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4911": {
    "price": 3948.0,
    "priceDate": "2026-12-30",
-   "marketCapB": 1577.72,
+   "marketCapB": 1577.69,
    "sharesOutM": 399.62,
    "pbr": 2.52,
    "shortPct": 8.11,
@@ -1686,7 +1701,7 @@
    "nameKo": "시세이도",
    "nameEn": "Shiseido",
    "nameJp": "資生堂",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "2269": {
@@ -1704,7 +1719,7 @@
    "nameKo": "메이지",
    "nameEn": "Meiji Holdings",
    "nameJp": "明治ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1724,7 +1739,7 @@
    "nameKo": "유니참",
    "nameEn": "Unicharm",
    "nameJp": "ユニ・チャーム",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4568": {
@@ -1742,14 +1757,14 @@
    "nameKo": "다이이치산쿄",
    "nameEn": "Daiichi Sankyo",
    "nameJp": "第一三共",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4519": {
    "price": 7101.0,
    "priceDate": "2026-12-30",
-   "marketCapB": 11685.24,
-   "sharesOutM": 1645.58,
+   "marketCapB": 11686.56,
+   "sharesOutM": 1645.76,
    "pbr": 5.59,
    "shortPct": 0.6,
    "shortAsOf": "2026-12-15",
@@ -1760,7 +1775,7 @@
    "nameKo": "주가이제약",
    "nameEn": "Chugai Pharmaceutical",
    "nameJp": "中外製薬",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4523": {
@@ -1778,7 +1793,7 @@
    "nameKo": "에이사이",
    "nameEn": "Eisai",
    "nameJp": "エーザイ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4578": {
@@ -1796,7 +1811,7 @@
    "nameKo": "오츠카 홀딩스",
    "nameEn": "Otsuka Holdings",
    "nameJp": "大塚ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4507": {
@@ -1814,7 +1829,7 @@
    "nameKo": "시오노기",
    "nameEn": "Shionogi",
    "nameJp": "塩野義製薬",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4151": {
@@ -1832,7 +1847,7 @@
    "nameKo": "교와 기린",
    "nameEn": "Kyowa Kirin",
    "nameJp": "協和キリン",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4901": {
@@ -1850,7 +1865,7 @@
    "nameKo": "후지필름",
    "nameEn": "Fujifilm Holdings",
    "nameJp": "富士フイルム",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6869": {
@@ -1868,7 +1883,7 @@
    "nameKo": "시스멕스",
    "nameEn": "Sysmex",
    "nameJp": "シスメックス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4543": {
@@ -1886,7 +1901,7 @@
    "nameKo": "테루모",
    "nameEn": "Terumo",
    "nameJp": "テルモ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4587": {
@@ -1897,14 +1912,14 @@
    "pbr": 2.86,
    "shortPct": 1.66,
    "shortAsOf": "2026-12-28",
-   "marginLongM": 2.29,
-   "marginShortM": 0.12,
-   "marginAsOf": "2026-12-29",
+   "marginLongM": null,
+   "marginShortM": null,
+   "marginAsOf": null,
    "sector": "Healthcare",
    "nameKo": "펩티드림",
    "nameEn": "Peptidream",
    "nameJp": "ペプチドリーム",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "3407": {
@@ -1915,14 +1930,14 @@
    "pbr": 1.05,
    "shortPct": null,
    "shortAsOf": null,
-   "marginLongM": 0.88,
-   "marginShortM": 0.14,
-   "marginAsOf": "2026-12-29",
+   "marginLongM": null,
+   "marginShortM": null,
+   "marginAsOf": null,
    "sector": "Materials",
    "nameKo": "아사히카세이",
    "nameEn": "Asahi Kasei",
    "nameJp": "旭化成",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4188": {
@@ -1933,32 +1948,32 @@
    "pbr": 0.79,
    "shortPct": null,
    "shortAsOf": null,
-   "marginLongM": 1.31,
-   "marginShortM": 0.08,
-   "marginAsOf": "2026-12-29",
+   "marginLongM": null,
+   "marginShortM": null,
+   "marginAsOf": null,
    "sector": "Materials",
    "nameKo": "미쓰비시 케미칼",
    "nameEn": "Mitsubishi Chemical Group",
    "nameJp": "三菱ケミカルグループ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4005": {
-   "price": 483.7,
+   "price": 483.70001220703125,
    "priceDate": "2026-12-30",
    "marketCapB": 804.14,
    "sharesOutM": 1662.47,
    "pbr": 0.69,
    "shortPct": 0.71,
    "shortAsOf": "2026-12-28",
-   "marginLongM": 13.71,
-   "marginShortM": 0.34,
-   "marginAsOf": "2026-12-29",
+   "marginLongM": null,
+   "marginShortM": null,
+   "marginAsOf": null,
    "sector": "Materials",
    "nameKo": "스미토모 케미칼",
    "nameEn": "Sumitomo Chemical",
    "nameJp": "住友化学",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4042": {
@@ -1969,14 +1984,14 @@
    "pbr": 0.93,
    "shortPct": null,
    "shortAsOf": null,
-   "marginLongM": 0.92,
-   "marginShortM": 0.05,
-   "marginAsOf": "2026-12-29",
+   "marginLongM": null,
+   "marginShortM": null,
+   "marginAsOf": null,
    "sector": "Materials",
    "nameKo": "도소",
    "nameEn": "Tosoh Corporation",
    "nameJp": "東ソー",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -1989,14 +2004,14 @@
    "pbr": 0.78,
    "shortPct": null,
    "shortAsOf": null,
-   "marginLongM": 1.88,
-   "marginShortM": 0.09,
-   "marginAsOf": "2026-12-29",
+   "marginLongM": null,
+   "marginShortM": null,
+   "marginAsOf": null,
    "sector": "Materials",
    "nameKo": "스미토모 금속광산",
    "nameEn": "Sumitomo Metal Mining",
    "nameJp": "住友金属鉱山",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2009,14 +2024,14 @@
    "pbr": 1.14,
    "shortPct": null,
    "shortAsOf": null,
-   "marginLongM": 1.18,
-   "marginShortM": 0.22,
-   "marginAsOf": "2026-12-29",
+   "marginLongM": null,
+   "marginShortM": null,
+   "marginAsOf": null,
    "sector": "Materials",
    "nameKo": "도레이",
    "nameEn": "Toray Industries",
    "nameJp": "東レ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2036,7 +2051,7 @@
    "nameKo": "브리지스톤",
    "nameEn": "Bridgestone",
    "nameJp": "ブリヂストン",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5706": {
@@ -2054,7 +2069,7 @@
    "nameKo": "미쓰이 금속",
    "nameEn": "Mitsui Mining & Smelting",
    "nameJp": "三井金属鉱業",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9434": {
@@ -2072,7 +2087,7 @@
    "nameKo": "소프트뱅크 (통신)",
    "nameEn": "SoftBank Corp",
    "nameJp": "ソフトバンク",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "2432": {
@@ -2090,7 +2105,7 @@
    "nameKo": "디엔에이",
    "nameEn": "DeNA",
    "nameJp": "ディー・エヌ・エー",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "3659": {
@@ -2108,7 +2123,7 @@
    "nameKo": "넥슨",
    "nameEn": "Nexon",
    "nameJp": "ネクソン",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4689": {
@@ -2126,7 +2141,7 @@
    "nameKo": "LY 코퍼레이션",
    "nameEn": "LY Corporation",
    "nameJp": "LYコーポレーション",
-   "splits": null,
+   "splits": [],
    "events": [
     "tob"
    ]
@@ -2146,7 +2161,7 @@
    "nameKo": "캡콤",
    "nameEn": "Capcom",
    "nameJp": "カプコン",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9766": {
@@ -2164,7 +2179,7 @@
    "nameKo": "코나미",
    "nameEn": "Konami Group",
    "nameJp": "コナミグループ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7832": {
@@ -2182,7 +2197,7 @@
    "nameKo": "반다이남코",
    "nameEn": "Bandai Namco Holdings",
    "nameJp": "バンダイナムコホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5020": {
@@ -2200,7 +2215,7 @@
    "nameKo": "에네오스",
    "nameEn": "ENEOS Holdings",
    "nameJp": "ENEOSホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2220,7 +2235,7 @@
    "nameKo": "인펙스",
    "nameEn": "Inpex Corporation",
    "nameJp": "INPEX",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "1662": {
@@ -2238,7 +2253,7 @@
    "nameKo": "석유자원개발",
    "nameEn": "Japan Petroleum Exploration",
    "nameJp": "石油資源開発",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9501": {
@@ -2256,7 +2271,7 @@
    "nameKo": "도쿄전력",
    "nameEn": "Tokyo Electric Power (TEPCO)",
    "nameJp": "東京電力ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9503": {
@@ -2274,7 +2289,7 @@
    "nameKo": "간사이전력",
    "nameEn": "Kansai Electric Power",
    "nameJp": "関西電力",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9502": {
@@ -2292,7 +2307,7 @@
    "nameKo": "주부전력",
    "nameEn": "Chubu Electric Power",
    "nameJp": "中部電力",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9531": {
@@ -2310,7 +2325,7 @@
    "nameKo": "도쿄가스",
    "nameEn": "Tokyo Gas",
    "nameJp": "東京ガス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2330,7 +2345,7 @@
    "nameKo": "오사카가스",
    "nameEn": "Osaka Gas",
    "nameJp": "大阪ガス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2350,7 +2365,7 @@
    "nameKo": "미쓰비시지쇼",
    "nameEn": "Mitsubishi Estate",
    "nameJp": "三菱地所",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8801": {
@@ -2368,7 +2383,7 @@
    "nameKo": "미쓰이 부동산",
    "nameEn": "Mitsui Fudosan",
    "nameJp": "三井不動産",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2388,7 +2403,7 @@
    "nameKo": "스미토모 부동산",
    "nameEn": "Sumitomo Realty & Development",
    "nameJp": "住友不動産",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "3289": {
@@ -2406,14 +2421,14 @@
    "nameKo": "도큐 부동산",
    "nameEn": "Tokyu Fudosan Holdings",
    "nameJp": "東急不動産ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "3003": {
    "price": 1954.0,
    "priceDate": "2026-12-30",
-   "marketCapB": 1483.71,
-   "sharesOutM": 759.32,
+   "marketCapB": 1483.96,
+   "sharesOutM": 759.45,
    "pbr": 1.56,
    "shortPct": 1.79,
    "shortAsOf": "2026-12-29",
@@ -2424,7 +2439,7 @@
    "nameKo": "훌릭",
    "nameEn": "Hulic",
    "nameJp": "ヒューリック",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8804": {
@@ -2442,7 +2457,7 @@
    "nameKo": "도쿄 다테모노",
    "nameEn": "Tokyo Tatemono",
    "nameJp": "東京建物",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "1332": {
@@ -2460,7 +2475,7 @@
    "nameKo": "ニッスイ",
    "nameEn": "Nissui Corporation",
    "nameJp": "ニッスイ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "1721": {
@@ -2478,7 +2493,7 @@
    "nameKo": "コムシスホールディングス",
    "nameEn": "COMSYS Holdings Corporation",
    "nameJp": "コムシスホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2498,7 +2513,7 @@
    "nameKo": "大成建設",
    "nameEn": "Taisei Corporation",
    "nameJp": "大成建設",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2518,7 +2533,7 @@
    "nameKo": "大林組",
    "nameEn": "Obayashi Corporation",
    "nameJp": "大林組",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2538,7 +2553,7 @@
    "nameKo": "清水建設",
    "nameEn": "Shimizu Corporation",
    "nameJp": "清水建設",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2558,7 +2573,7 @@
    "nameKo": "長谷工コーポレーション",
    "nameEn": "HASEKO Corporation",
    "nameJp": "長谷工コーポレーション",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "1812": {
@@ -2576,7 +2591,7 @@
    "nameKo": "鹿島建設",
    "nameEn": "Kajima Corporation",
    "nameJp": "鹿島建設",
-   "splits": null,
+   "splits": [],
    "events": [
     "tob"
    ]
@@ -2596,7 +2611,7 @@
    "nameKo": "大和ハウス工業",
    "nameEn": "Daiwa House Industry Co., Ltd.",
    "nameJp": "大和ハウス工業",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "1928": {
@@ -2614,7 +2629,7 @@
    "nameKo": "積水ハウス",
    "nameEn": "Sekisui House, Ltd.",
    "nameJp": "積水ハウス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "1963": {
@@ -2632,7 +2647,7 @@
    "nameKo": "日揮ホールディングス",
    "nameEn": "JGC Holdings Corporation",
    "nameJp": "日揮ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "2002": {
@@ -2650,7 +2665,7 @@
    "nameKo": "日清製粉グループ本社",
    "nameEn": "Nisshin Seifun Group Inc.",
    "nameJp": "日清製粉グループ本社",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2670,7 +2685,7 @@
    "nameKo": "日本ハム",
    "nameEn": "NH Foods Ltd.",
    "nameJp": "日本ハム",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2690,7 +2705,7 @@
    "nameKo": "エムスリー",
    "nameEn": "M3, Inc.",
    "nameJp": "エムスリー",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback",
     "tob"
@@ -2711,7 +2726,7 @@
    "nameKo": "サッポロホールディングス",
    "nameEn": "Sapporo Breweries Limited",
    "nameJp": "サッポロホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2731,7 +2746,7 @@
    "nameKo": "宝ホールディングス",
    "nameEn": "Takara Holdings Inc.",
    "nameJp": "宝ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "2768": {
@@ -2749,7 +2764,7 @@
    "nameKo": "双日",
    "nameEn": "Sojitz Corporation",
    "nameJp": "双日",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "2871": {
@@ -2767,7 +2782,7 @@
    "nameKo": "ニチレイ",
    "nameEn": "Nichirei Corporation",
    "nameJp": "ニチレイ",
-   "splits": null,
+   "splits": [],
    "events": [
     "tob"
    ]
@@ -2787,7 +2802,7 @@
    "nameKo": "Ｊ．フロント　リテイリング",
    "nameEn": "J. Front Retailing Co., Ltd.",
    "nameJp": "Ｊ．フロント　リテイリング",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "3092": {
@@ -2805,7 +2820,7 @@
    "nameKo": "ＺＯＺＯ",
    "nameEn": "ZOZO, Inc.",
    "nameJp": "ＺＯＺＯ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2825,7 +2840,7 @@
    "nameKo": "三越伊勢丹ホールディングス",
    "nameEn": "Isetan Mitsukoshi Holdings Ltd.",
    "nameJp": "三越伊勢丹ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2845,7 +2860,7 @@
    "nameKo": "帝人",
    "nameEn": "Teijin Limited",
    "nameJp": "帝人",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "3405": {
@@ -2863,7 +2878,7 @@
    "nameKo": "クラレ",
    "nameEn": "Kuraray Co., Ltd.",
    "nameJp": "クラレ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "3436": {
@@ -2881,7 +2896,7 @@
    "nameKo": "ＳＵＭＣＯ",
    "nameEn": "Sumco Corporation",
    "nameJp": "ＳＵＭＣＯ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "3861": {
@@ -2899,7 +2914,7 @@
    "nameKo": "王子ホールディングス",
    "nameEn": "Oji Holdings Corporation",
    "nameJp": "王子ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "3863": {
@@ -2917,7 +2932,7 @@
    "nameKo": "日本製紙",
    "nameEn": "Nippon Paper Industries Co., Ltd.",
    "nameJp": "日本製紙",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4004": {
@@ -2935,7 +2950,7 @@
    "nameKo": "レゾナック・ホールディングス",
    "nameEn": "Resonac Holdings Corporation",
    "nameJp": "レゾナック・ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4021": {
@@ -2953,7 +2968,7 @@
    "nameKo": "日産化学",
    "nameEn": "Nissan Chemical Corporation",
    "nameJp": "日産化学",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -2973,7 +2988,7 @@
    "nameKo": "トクヤマ",
    "nameEn": "Tokuyama Corporation",
    "nameJp": "トクヤマ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4061": {
@@ -2991,7 +3006,7 @@
    "nameKo": "デンカ",
    "nameEn": "Denka Company Limited",
    "nameJp": "デンカ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4183": {
@@ -3009,7 +3024,7 @@
    "nameKo": "三井化学",
    "nameEn": "Mitsui Chemicals, Inc.",
    "nameJp": "三井化学",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4208": {
@@ -3027,7 +3042,7 @@
    "nameKo": "ＵＢＥ",
    "nameEn": "UBE Corporation",
    "nameJp": "ＵＢＥ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3047,7 +3062,7 @@
    "nameKo": "電通グループ",
    "nameEn": "Dentsu Group Inc.",
    "nameJp": "電通グループ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4385": {
@@ -3065,7 +3080,7 @@
    "nameKo": "メルカリ",
    "nameEn": "Mercari, Inc.",
    "nameJp": "メルカリ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4506": {
@@ -3083,7 +3098,7 @@
    "nameKo": "住友ファーマ",
    "nameEn": "Sumitomo Pharma Co., Ltd.",
    "nameJp": "住友ファーマ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4631": {
@@ -3101,7 +3116,7 @@
    "nameKo": "ＤＩＣ",
    "nameEn": "DIC Corporation",
    "nameJp": "ＤＩＣ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "4751": {
@@ -3119,7 +3134,7 @@
    "nameKo": "サイバーエージェント",
    "nameEn": "CyberAgent, Inc.",
    "nameJp": "サイバーエージェント",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3139,7 +3154,7 @@
    "nameKo": "コニカミノルタ",
    "nameEn": "Konica Minolta, Inc.",
    "nameJp": "コニカミノルタ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5019": {
@@ -3157,7 +3172,7 @@
    "nameKo": "出光興産",
    "nameEn": "Idemitsu Kosan Co.,Ltd.",
    "nameJp": "出光興産",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3177,14 +3192,14 @@
    "nameKo": "横浜ゴム",
    "nameEn": "The Yokohama Rubber Company, Limited",
    "nameJp": "横浜ゴム",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5201": {
    "price": 4905.0,
    "priceDate": "2026-12-30",
-   "marketCapB": 1041.79,
-   "sharesOutM": 212.39,
+   "marketCapB": 1041.93,
+   "sharesOutM": 212.42,
    "pbr": 0.7,
    "shortPct": 5.23,
    "shortAsOf": "2026-12-29",
@@ -3195,7 +3210,7 @@
    "nameKo": "ＡＧＣ",
    "nameEn": "AGC Inc.",
    "nameJp": "ＡＧＣ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5202": {
@@ -3231,7 +3246,7 @@
    "nameKo": "日本電気硝子",
    "nameEn": "Nippon Electric Glass Co., Ltd.",
    "nameJp": "日本電気硝子",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5233": {
@@ -3249,7 +3264,7 @@
    "nameKo": "太平洋セメント",
    "nameEn": "Taiheiyo Cement Corporation",
    "nameJp": "太平洋セメント",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5301": {
@@ -3267,7 +3282,7 @@
    "nameKo": "東海カーボン",
    "nameEn": "Tokai Carbon Co., Ltd.",
    "nameJp": "東海カーボン",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5332": {
@@ -3285,7 +3300,7 @@
    "nameKo": "ＴＯＴＯ",
    "nameEn": "TOTO LTD.",
    "nameJp": "ＴＯＴＯ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3305,7 +3320,7 @@
    "nameKo": "ＮＧＫ",
    "nameEn": "NGK Corporation",
    "nameJp": "ＮＧＫ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5406": {
@@ -3323,7 +3338,7 @@
    "nameKo": "神戸製鋼所",
    "nameEn": "Kobe Steel, Ltd.",
    "nameJp": "神戸製鋼所",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5411": {
@@ -3341,7 +3356,7 @@
    "nameKo": "ＪＦＥホールディングス",
    "nameEn": "JFE Holdings, Inc.",
    "nameJp": "ＪＦＥホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5631": {
@@ -3359,7 +3374,7 @@
    "nameKo": "日本製鋼所",
    "nameEn": "The Japan Steel Works, Ltd.",
    "nameJp": "日本製鋼所",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5703": {
@@ -3377,7 +3392,7 @@
    "nameKo": "日本軽金属ホールディングス",
    "nameEn": "Nippon Light Metal Holdings Company, Ltd.",
    "nameJp": "日本軽金属ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3397,7 +3412,7 @@
    "nameKo": "東邦亜鉛",
    "nameEn": "Toho Zinc Co., Ltd.",
    "nameJp": "東邦亜鉛",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5711": {
@@ -3415,7 +3430,7 @@
    "nameKo": "三菱マテリアル",
    "nameEn": "Mitsubishi Materials Corporation",
    "nameJp": "三菱マテリアル",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5714": {
@@ -3433,7 +3448,7 @@
    "nameKo": "ＤＯＷＡホールディングス",
    "nameEn": "Dowa Holdings Co., Ltd.",
    "nameJp": "ＤＯＷＡホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3453,7 +3468,7 @@
    "nameKo": "古河電気工業",
    "nameEn": "Furukawa Electric Co., Ltd.",
    "nameJp": "古河電気工業",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5802": {
@@ -3471,7 +3486,7 @@
    "nameKo": "住友電気工業",
    "nameEn": "Sumitomo Electric Industries, Ltd.",
    "nameJp": "住友電気工業",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5803": {
@@ -3489,7 +3504,7 @@
    "nameKo": "フジクラ",
    "nameEn": "Fujikura Ltd.",
    "nameJp": "フジクラ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "5831": {
@@ -3507,7 +3522,7 @@
    "nameKo": "しずおかフィナンシャルグループ",
    "nameEn": "Shizuoka Financial Group,Inc.",
    "nameJp": "しずおかフィナンシャルグループ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3527,7 +3542,7 @@
    "nameKo": "ちゅうぎんフィナンシャルグループ",
    "nameEn": "Chugin Financial Group,Inc.",
    "nameJp": "ちゅうぎんフィナンシャルグループ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6103": {
@@ -3545,7 +3560,7 @@
    "nameKo": "オークマ",
    "nameEn": "Okuma Corporation",
    "nameJp": "オークマ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6113": {
@@ -3563,7 +3578,7 @@
    "nameKo": "アマダ",
    "nameEn": "Amada Co., Ltd.",
    "nameJp": "アマダ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3583,7 +3598,7 @@
    "nameKo": "ディスコ",
    "nameEn": "Disco Corporation",
    "nameJp": "ディスコ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6178": {
@@ -3601,7 +3616,7 @@
    "nameKo": "日本郵政",
    "nameEn": "Japan Post Holdings Co., Ltd.",
    "nameJp": "日本郵政",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6302": {
@@ -3619,7 +3634,7 @@
    "nameKo": "住友重機械工業",
    "nameEn": "Sumitomo Heavy Industries, Ltd.",
    "nameJp": "住友重機械工業",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6361": {
@@ -3637,7 +3652,7 @@
    "nameKo": "荏原製作所",
    "nameEn": "Ebara Corporation",
    "nameJp": "荏原製作所",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3657,7 +3672,7 @@
    "nameKo": "ブラザー工業",
    "nameEn": "Brother Industries, Ltd.",
    "nameJp": "ブラザー工業",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3677,7 +3692,7 @@
    "nameKo": "グローリー",
    "nameEn": "Glory Ltd.",
    "nameJp": "グローリー",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3697,7 +3712,7 @@
    "nameKo": "セガサミーホールディングス",
    "nameEn": "Sega Sammy Holdings Inc.",
    "nameJp": "セガサミーホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6471": {
@@ -3715,7 +3730,7 @@
    "nameKo": "日本精工",
    "nameEn": "NSK Ltd.",
    "nameJp": "日本精工",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6472": {
@@ -3733,7 +3748,7 @@
    "nameKo": "ＮＴＮ",
    "nameEn": "NTN Corporation",
    "nameJp": "ＮＴＮ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6473": {
@@ -3751,7 +3766,7 @@
    "nameKo": "ジェイテクト",
    "nameEn": "JTEKT Corporation",
    "nameJp": "ジェイテクト",
-   "splits": null,
+   "splits": [],
    "events": [
     "tob"
    ]
@@ -3771,7 +3786,7 @@
    "nameKo": "ミネベアミツミ",
    "nameEn": "MINEBEA MITSUMI Inc.",
    "nameJp": "ミネベアミツミ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6504": {
@@ -3789,7 +3804,7 @@
    "nameKo": "富士電機",
    "nameEn": "Fuji Electric Co., Ltd.",
    "nameJp": "富士電機",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6506": {
@@ -3807,7 +3822,7 @@
    "nameKo": "安川電機",
    "nameEn": "YASKAWA Electric Corporation",
    "nameJp": "安川電機",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6526": {
@@ -3825,7 +3840,7 @@
    "nameKo": "ソシオネクスト",
    "nameEn": "Socionext Inc.",
    "nameJp": "ソシオネクスト",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6532": {
@@ -3843,7 +3858,7 @@
    "nameKo": "ベイカレント",
    "nameEn": "Baycurrent, Inc.",
    "nameJp": "ベイカレント",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6645": {
@@ -3861,7 +3876,7 @@
    "nameKo": "オムロン",
    "nameEn": "OMRON Corporation",
    "nameJp": "オムロン",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6724": {
@@ -3879,7 +3894,7 @@
    "nameKo": "セイコーエプソン",
    "nameEn": "Seiko Epson Corporation",
    "nameJp": "セイコーエプソン",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3899,7 +3914,7 @@
    "nameKo": "パナソニック　ホールディングス",
    "nameEn": "Panasonic Holdings Corporation",
    "nameJp": "パナソニック　ホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6753": {
@@ -3917,7 +3932,7 @@
    "nameKo": "シャープ",
    "nameEn": "Sharp Corporation",
    "nameJp": "シャープ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6754": {
@@ -3935,7 +3950,7 @@
    "nameKo": "アンリツ",
    "nameEn": "Anritsu Corporation",
    "nameJp": "アンリツ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6770": {
@@ -3953,7 +3968,7 @@
    "nameKo": "アルプスアルパイン",
    "nameEn": "Alps Alpine Co., Ltd.",
    "nameJp": "アルプスアルパイン",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -3973,7 +3988,7 @@
    "nameKo": "横河電機",
    "nameEn": "Yokogawa Electric Corporation",
    "nameJp": "横河電機",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6952": {
@@ -3991,7 +4006,7 @@
    "nameKo": "カシオ計算機",
    "nameEn": "Casio Computer Co.,Ltd.",
    "nameJp": "カシオ計算機",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6963": {
@@ -4009,7 +4024,7 @@
    "nameKo": "ローム",
    "nameEn": "ROHM Co., Ltd.",
    "nameJp": "ローム",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "6976": {
@@ -4027,7 +4042,7 @@
    "nameKo": "太陽誘電",
    "nameEn": "Taiyo Yuden Co., Ltd.",
    "nameJp": "太陽誘電",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7003": {
@@ -4045,7 +4060,7 @@
    "nameKo": "三井Ｅ＆Ｓ",
    "nameEn": "MITSUI E&S Co., Ltd.",
    "nameJp": "三井Ｅ＆Ｓ",
-   "splits": null,
+   "splits": [],
    "events": [
     "tob"
    ]
@@ -4065,7 +4080,7 @@
    "nameKo": "横浜フィナンシャルグループ",
    "nameEn": "Yokohama Financial Group, Inc.",
    "nameJp": "横浜フィナンシャルグループ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7202": {
@@ -4083,7 +4098,7 @@
    "nameKo": "いすゞ自動車",
    "nameEn": "Isuzu Motors Limited",
    "nameJp": "いすゞ自動車",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -4103,7 +4118,7 @@
    "nameKo": "三菱自動車工業",
    "nameEn": "Mitsubishi Motors Corporation",
    "nameJp": "三菱自動車工業",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7731": {
@@ -4121,7 +4136,7 @@
    "nameKo": "ニコン",
    "nameEn": "Nikon Corporation",
    "nameJp": "ニコン",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7741": {
@@ -4139,7 +4154,7 @@
    "nameKo": "ＨＯＹＡ",
    "nameEn": "HOYA Corporation",
    "nameJp": "ＨＯＹＡ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -4159,7 +4174,7 @@
    "nameKo": "シチズン時計",
    "nameEn": "Citizen Watch Co., Ltd.",
    "nameJp": "シチズン時計",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "7911": {
@@ -4177,7 +4192,7 @@
    "nameKo": "ＴＯＰＰＡＮホールディングス",
    "nameEn": "TOPPAN Holdings Inc.",
    "nameJp": "ＴＯＰＰＡＮホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback",
     "tob"
@@ -4198,7 +4213,7 @@
    "nameKo": "大日本印刷",
    "nameEn": "Dai Nippon Printing Co., Ltd.",
    "nameJp": "大日本印刷",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback",
     "tob"
@@ -4219,7 +4234,7 @@
    "nameKo": "ヤマハ",
    "nameEn": "Yamaha Corporation",
    "nameJp": "ヤマハ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8233": {
@@ -4237,7 +4252,7 @@
    "nameKo": "高島屋",
    "nameEn": "Takashimaya Company, Limited",
    "nameJp": "高島屋",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8252": {
@@ -4255,7 +4270,7 @@
    "nameKo": "丸井グループ",
    "nameEn": "Marui Group Co., Ltd.",
    "nameJp": "丸井グループ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -4275,7 +4290,7 @@
    "nameKo": "クレディセゾン",
    "nameEn": "Credit Saison Co., Ltd.",
    "nameJp": "クレディセゾン",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -4295,7 +4310,7 @@
    "nameKo": "あおぞら銀行",
    "nameEn": "Aozora Bank, Ltd.",
    "nameJp": "あおぞら銀行",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8309": {
@@ -4313,7 +4328,7 @@
    "nameKo": "三井住友トラストグループ",
    "nameEn": "Sumitomo Mitsui Trust Group, Inc.",
    "nameJp": "三井住友トラストグループ",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -4333,7 +4348,7 @@
    "nameKo": "千葉銀行",
    "nameEn": "The Chiba Bank, Ltd.",
    "nameJp": "千葉銀行",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -4353,7 +4368,7 @@
    "nameKo": "ふくおかフィナンシャルグループ",
    "nameEn": "Fukuoka Financial Group, Inc.",
    "nameJp": "ふくおかフィナンシャルグループ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8729": {
@@ -4371,7 +4386,7 @@
    "nameKo": "ソニーフィナンシャルグループ",
    "nameEn": "Sony Financial Group Inc.",
    "nameJp": "ソニーフィナンシャルグループ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "8795": {
@@ -4389,7 +4404,7 @@
    "nameKo": "Ｔ＆Ｄホールディングス",
    "nameEn": "T&D Holdings, Inc.",
    "nameJp": "Ｔ＆Ｄホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9001": {
@@ -4407,7 +4422,7 @@
    "nameKo": "東武鉄道",
    "nameEn": "Tobu Railway Co., Ltd.",
    "nameJp": "東武鉄道",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9007": {
@@ -4425,7 +4440,7 @@
    "nameKo": "小田急電鉄",
    "nameEn": "Odakyu Electric Railway Co., Ltd.",
    "nameJp": "小田急電鉄",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -4445,7 +4460,7 @@
    "nameKo": "京王電鉄",
    "nameEn": "Keio Corporation",
    "nameJp": "京王電鉄",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback",
     "guidance"
@@ -4466,7 +4481,7 @@
    "nameKo": "京成電鉄",
    "nameEn": "Keisei Electric Railway Co., Ltd.",
    "nameJp": "京成電鉄",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9064": {
@@ -4484,7 +4499,7 @@
    "nameKo": "ヤマトホールディングス",
    "nameEn": "Yamato Holdings Co., Ltd.",
    "nameJp": "ヤマトホールディングス",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9147": {
@@ -4502,7 +4517,7 @@
    "nameKo": "ＮＩＰＰＯＮ　ＥＸＰＲＥＳＳホールディングス",
    "nameEn": "Nippon Express Holdings, Inc.",
    "nameJp": "ＮＩＰＰＯＮ　ＥＸＰＲＥＳＳホールディングス",
-   "splits": null,
+   "splits": [],
    "events": [
     "buyback"
    ]
@@ -4522,7 +4537,7 @@
    "nameKo": "三菱倉庫",
    "nameEn": "Mitsubishi Logistics Corporation",
    "nameJp": "三菱倉庫",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9412": {
@@ -4540,7 +4555,7 @@
    "nameKo": "スカパーＪＳＡＴ",
    "nameEn": "SKY Perfect JSAT Corporation",
    "nameJp": "スカパーＪＳＡＴ",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9504": {
@@ -4558,7 +4573,7 @@
    "nameKo": "中国電力",
    "nameEn": "The Chugoku Electric Power Co., Inc.",
    "nameJp": "中国電力",
-   "splits": null,
+   "splits": [],
    "events": [
     "tob"
    ]
@@ -4578,7 +4593,7 @@
    "nameKo": "北陸電力",
    "nameEn": "Hokuriku Electric Power Company",
    "nameJp": "北陸電力",
-   "splits": null,
+   "splits": [],
    "events": []
   },
   "9506": {
@@ -4596,7 +4611,7 @@
    "nameKo": "東北電力",
    "nameEn": "Tohoku Electric Power Company, Incorporated",
    "nameJp": "東北電力",
-   "splits": null,
+   "splits": [],
    "events": []
   }
  }

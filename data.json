@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-31T15:41:09.435786+00:00",
+  "asOf": "2027-01-01T13:19:41.118819+00:00",
   "source": "yfinance",
   "counts": {
-    "stocks": 238,
-    "failures": 10,
+    "stocks": 245,
+    "failures": 3,
     "indices": 4
   },
   "indices": [
@@ -37,7 +37,23 @@
         59947.27,
         60755.81,
         61060.46
-      ]
+      ],
+      "monthCloses": {
+        "2025-11": 50253.91,
+        "2025-12": 50339.48,
+        "2026-01": 53322.852,
+        "2026-02": 58850.27,
+        "2026-03": 51063.719,
+        "2026-04": 59284.922,
+        "2026-05": 66329.5,
+        "2026-06": 70062.32,
+        "2026-07": 64362.02,
+        "2026-08": 66311.93,
+        "2026-09": 66753.719,
+        "2026-10": 63290.109,
+        "2026-11": 60070.75,
+        "2026-12": 61060.461
+      }
     },
     {
       "symbol": "1306",
@@ -47,7 +63,7 @@
       "change": 1.8,
       "changePercent": 0.43,
       "high52w": 442.0,
-      "low52w": 36.74,
+      "low52w": 361.9,
       "sparkline": [
         418.8,
         411.2,
@@ -69,7 +85,23 @@
         412.5,
         417.5,
         419.3
-      ]
+      ],
+      "monthCloses": {
+        "2025-11": 354.2,
+        "2025-12": 357.9,
+        "2026-01": 374.4,
+        "2026-02": 413.1,
+        "2026-03": 371.4,
+        "2026-04": 394.1,
+        "2026-05": 417.9,
+        "2026-06": 423.6,
+        "2026-07": 417.2,
+        "2026-08": 433.5,
+        "2026-09": 431.5,
+        "2026-10": 416.4,
+        "2026-11": 407.9,
+        "2026-12": 419.3
+      }
     },
     {
       "symbol": "1591",
@@ -79,7 +111,7 @@
       "change": 190.0,
       "changePercent": 0.52,
       "high52w": 38480.0,
-      "low52w": 30850.0,
+      "low52w": 31240.0,
       "sparkline": [
         36300.0,
         35780.0,
@@ -101,7 +133,23 @@
         35980.0,
         36410.0,
         36600.0
-      ]
+      ],
+      "monthCloses": {
+        "2025-11": 30440.0,
+        "2025-12": 30850.0,
+        "2026-01": 32300.0,
+        "2026-02": 35720.0,
+        "2026-03": 32180.0,
+        "2026-04": 34020.0,
+        "2026-05": 36100.0,
+        "2026-06": 36520.0,
+        "2026-07": 36330.0,
+        "2026-08": 37370.0,
+        "2026-09": 37260.0,
+        "2026-10": 36010.0,
+        "2026-11": 35440.0,
+        "2026-12": 36600.0
+      }
     },
     {
       "symbol": "2516",
@@ -133,9 +181,73 @@
         548.6,
         565.0,
         568.9
-      ]
+      ],
+      "monthCloses": {
+        "2025-11": 548.2,
+        "2025-12": 528.8,
+        "2026-01": 555.3,
+        "2026-02": 607.3,
+        "2026-03": 552.3,
+        "2026-04": 607.3,
+        "2026-05": 648.1,
+        "2026-06": 561.5,
+        "2026-07": 547.6,
+        "2026-08": 646.7,
+        "2026-09": 634.1,
+        "2026-10": 619.6,
+        "2026-11": 537.0,
+        "2026-12": 568.9
+      }
     }
   ],
+  "fx": {
+    "symbol": "JPY=X",
+    "nameKo": "달러/엔",
+    "nameEn": "USD/JPY",
+    "value": 162.55,
+    "change": 0.12,
+    "changePercent": 0.08,
+    "high52w": 163.98,
+    "low52w": 152.28,
+    "sparkline": [
+      160.93,
+      160.74,
+      160.33,
+      160.73,
+      161.09,
+      161.56,
+      161.41,
+      161.76,
+      161.79,
+      162.14,
+      161.5,
+      161.69,
+      161.69,
+      161.61,
+      161.81,
+      161.91,
+      162.58,
+      162.74,
+      162.43,
+      162.55
+    ],
+    "monthCloses": {
+      "2025-12": 156.413,
+      "2026-01": 153.162,
+      "2026-02": 155.859,
+      "2026-03": 159.841,
+      "2026-04": 160.184,
+      "2026-05": 159.27,
+      "2026-06": 161.923,
+      "2026-07": 160.183,
+      "2026-08": 160.122,
+      "2026-09": 157.404,
+      "2026-10": 157.804,
+      "2026-11": 159.561,
+      "2026-12": 162.427,
+      "2027-01": 162.55
+    }
+  },
   "stocks": [
     {
       "ticker": "7203",
@@ -181,6 +293,8 @@
         3554.0,
         3627.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 61.636,
       "advSharesM": 17.842,
       "sharesOutM": 11732.9,
@@ -199,9 +313,9 @@
       "marginRatio": 5.13,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.4,
-      "perZ": -0.76,
+      "perZ": -0.75,
       "roeZ": -0.12,
-      "valZ": -0.58,
+      "valZ": -0.57,
       "catalysts": [
         {
           "date": "2026-12-08",
@@ -243,7 +357,7 @@
       "recentCatalyst": true,
       "activistScore": 23,
       "activistSub": {
-        "value": 24,
+        "value": 23,
         "cash": 0,
         "prof": 0,
         "payout": 42,
@@ -295,6 +409,8 @@
         4261.0,
         4284.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 54.588,
       "advSharesM": 13.058,
       "sharesOutM": 5818.35,
@@ -313,9 +429,9 @@
       "marginRatio": 18.44,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.33,
-      "perZ": 0.2,
+      "perZ": 0.19,
       "roeZ": 0.21,
-      "valZ": 0.27,
+      "valZ": 0.26,
       "catalysts": [
         {
           "date": "2026-12-03",
@@ -395,6 +511,8 @@
         4377.0,
         4387.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 373.092,
       "advSharesM": 96.792,
       "sharesOutM": 5699.31,
@@ -473,6 +591,13 @@
         15615.0,
         15575.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [
+        [
+          "2026-11-19",
+          5.0
+        ]
+      ],
       "advValueB": 32.088,
       "advSharesM": 2.103,
       "sharesOutM": 1212.62,
@@ -491,7 +616,7 @@
       "marginRatio": 3.57,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.49,
-      "perZ": 0.84,
+      "perZ": 0.85,
       "roeZ": 0.09,
       "valZ": 0.67,
       "catalysts": [
@@ -559,6 +684,8 @@
         3100.0,
         3100.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 100.53,
       "advSharesM": 32.642,
       "sharesOutM": 11242.39,
@@ -604,7 +731,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 38,
       "activistSub": {
         "value": 2,
@@ -659,6 +786,8 @@
         182.4,
         187.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 29.27,
       "advSharesM": 165.764,
       "sharesOutM": 80584.41,
@@ -697,7 +826,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 12,
       "activistSub": {
         "value": 17,
@@ -752,6 +881,8 @@
         5192.0,
         5283.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 37.468,
       "advSharesM": 7.279,
       "sharesOutM": 3657.1,
@@ -790,7 +921,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 12,
       "activistSub": {
         "value": 2,
@@ -845,6 +976,8 @@
         8220.0,
         8136.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 152.785,
       "advSharesM": 18.456,
       "sharesOutM": 2257.04,
@@ -863,7 +996,7 @@
       "marginRatio": 6.4,
       "marginAsOf": "2026-12-29",
       "pbrZ": 1.41,
-      "perZ": 1.75,
+      "perZ": 1.76,
       "roeZ": 1.67,
       "valZ": 1.58,
       "catalysts": [
@@ -883,7 +1016,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 12,
       "activistSub": {
         "value": 0,
@@ -905,7 +1038,7 @@
       "change": 315.0,
       "changePercent": 1.93,
       "marketCapB": 23107.92,
-      "per": 35.5,
+      "per": 35.51,
       "pbr": 12.62,
       "dividendYield": 0.16,
       "roe": 39.71,
@@ -938,6 +1071,8 @@
         16360.0,
         16650.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 51.905,
       "advSharesM": 3.096,
       "sharesOutM": 1387.86,
@@ -1052,6 +1187,8 @@
         2998.5,
         2999.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 59.499,
       "advSharesM": 20.014,
       "sharesOutM": 7564.2,
@@ -1083,7 +1220,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 37,
       "activistSub": {
         "value": 2,
@@ -1138,6 +1275,8 @@
         5592.0,
         5590.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 26.508,
       "advSharesM": 4.701,
       "sharesOutM": 1816.24,
@@ -1155,10 +1294,10 @@
       "marginShortM": 0.1,
       "marginRatio": 23.66,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.74,
-      "perZ": 0.81,
-      "roeZ": -0.17,
-      "valZ": 0.78,
+      "pbrZ": 0.86,
+      "perZ": 0.88,
+      "roeZ": -0.1,
+      "valZ": 0.87,
       "catalysts": [
         {
           "date": "2026-12-02",
@@ -1245,6 +1384,8 @@
         7655.0,
         7630.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 61.552,
       "advSharesM": 8.204,
       "sharesOutM": 2410.03,
@@ -1276,7 +1417,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 40,
       "activistSub": {
         "value": 1,
@@ -1331,6 +1472,8 @@
         9548.0,
         9707.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 86.408,
       "advSharesM": 9.717,
       "sharesOutM": 1152.92,
@@ -1349,9 +1492,9 @@
       "marginRatio": 5.67,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.21,
-      "perZ": 0.79,
+      "perZ": 0.78,
       "roeZ": -0.08,
-      "valZ": 0.5,
+      "valZ": 0.49,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -1409,6 +1552,8 @@
         2888.5,
         2940.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 21.906,
       "advSharesM": 7.676,
       "sharesOutM": 3683.52,
@@ -1502,6 +1647,8 @@
         1891.5,
         1928.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 23.867,
       "advSharesM": 12.876,
       "sharesOutM": 3893.02,
@@ -1579,6 +1726,8 @@
         2370.5,
         2393.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 24.929,
       "advSharesM": 10.828,
       "sharesOutM": 6865.14,
@@ -1686,6 +1835,8 @@
         5949.0,
         6008.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 52.686,
       "advSharesM": 9.31,
       "sharesOutM": 4426.53,
@@ -1717,13 +1868,6 @@
         },
         {
           "date": "2026-11-04",
-          "type": "buyback",
-          "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
-          "filer": null,
-          "source": "tdnet"
-        },
-        {
-          "date": "2026-10-02",
           "type": "buyback",
           "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
           "filer": null,
@@ -1786,6 +1930,8 @@
         6996.0,
         7078.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 30.176,
       "advSharesM": 4.262,
       "sharesOutM": 1597.45,
@@ -1803,10 +1949,10 @@
       "marginShortM": 0.72,
       "marginRatio": 0.66,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.79,
+      "pbrZ": -0.85,
       "perZ": 3.44,
       "roeZ": -1.73,
-      "valZ": 1.32,
+      "valZ": 1.29,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -1864,6 +2010,8 @@
         4875.0,
         4966.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 26.624,
       "advSharesM": 5.688,
       "sharesOutM": 2809.64,
@@ -1938,7 +2086,7 @@
       "change": 580.0,
       "changePercent": 0.76,
       "marketCapB": 23475.73,
-      "per": 43.32,
+      "per": 43.33,
       "pbr": 8.25,
       "dividendYield": 1.18,
       "roe": 22.3,
@@ -1971,6 +2119,8 @@
         76110.0,
         76500.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 74.482,
       "advSharesM": 0.962,
       "sharesOutM": 306.87,
@@ -1989,9 +2139,9 @@
       "marginRatio": 1.81,
       "marginAsOf": "2026-12-29",
       "pbrZ": 2.5,
-      "perZ": 2.47,
+      "perZ": 2.41,
       "roeZ": 0.92,
-      "valZ": 2.49,
+      "valZ": 2.46,
       "catalysts": [
         {
           "date": "2026-10-08",
@@ -2057,6 +2207,8 @@
         2180.0,
         2179.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 11.762,
       "advSharesM": 6.322,
       "sharesOutM": 1146.31,
@@ -2143,6 +2295,8 @@
         5002.0,
         4987.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 13.911,
       "advSharesM": 2.832,
       "sharesOutM": 833.32,
@@ -2161,7 +2315,7 @@
       "marginRatio": 2.66,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.57,
-      "perZ": -1.0,
+      "perZ": -0.99,
       "roeZ": -0.3,
       "valZ": -0.78,
       "catalysts": [],
@@ -2221,6 +2375,8 @@
         2684.0,
         2712.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 15.992,
       "advSharesM": 5.751,
       "sharesOutM": 1793.12,
@@ -2238,16 +2394,16 @@
       "marginShortM": 0.4,
       "marginRatio": 1.39,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.07,
+      "pbrZ": 0.03,
       "perZ": -0.41,
       "roeZ": 1.45,
-      "valZ": -0.17,
+      "valZ": -0.19,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
       "activistScore": 15,
       "activistSub": {
-        "value": 3,
+        "value": 4,
         "cash": 0,
         "prof": 0,
         "payout": 25,
@@ -2299,6 +2455,8 @@
         4060.0,
         4111.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 9.599,
       "advSharesM": 2.397,
       "sharesOutM": 1128.87,
@@ -2385,6 +2543,8 @@
         725.0,
         735.8
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 17.645,
       "advSharesM": 25.413,
       "sharesOutM": 5226.27,
@@ -2402,10 +2562,10 @@
       "marginShortM": 1.25,
       "marginRatio": 20.79,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.58,
-      "perZ": -0.41,
-      "roeZ": -0.55,
-      "valZ": -0.49,
+      "pbrZ": -0.56,
+      "perZ": -0.4,
+      "roeZ": -0.5,
+      "valZ": -0.48,
       "catalysts": [
         {
           "date": "2026-12-04",
@@ -2485,6 +2645,8 @@
         3562.0,
         3541.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 59.896,
       "advSharesM": 18.677,
       "sharesOutM": 3361.72,
@@ -2585,6 +2747,8 @@
         6109.0,
         6169.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 28.936,
       "advSharesM": 4.823,
       "sharesOutM": 1775.43,
@@ -2638,7 +2802,7 @@
       "change": 1.0,
       "changePercent": 0.03,
       "marketCapB": 5682.19,
-      "per": 42.35,
+      "per": 43.88,
       "pbr": 4.99,
       "dividendYield": 0.51,
       "roe": 12.44,
@@ -2671,6 +2835,8 @@
         3489.0,
         3498.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 15.198,
       "advSharesM": 4.22,
       "sharesOutM": 1624.41,
@@ -2689,9 +2855,9 @@
       "marginRatio": 0.95,
       "marginAsOf": "2026-12-29",
       "pbrZ": 1.17,
-      "perZ": 2.37,
+      "perZ": 2.47,
       "roeZ": -0.04,
-      "valZ": 1.77,
+      "valZ": 1.82,
       "catalysts": [
         {
           "date": "2026-11-25",
@@ -2731,12 +2897,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 20,
+      "activistScore": 19,
       "activistSub": {
         "value": 0,
         "cash": 12,
         "prof": 0,
-        "payout": 57,
+        "payout": 55,
         "float": 82
       },
       "activistCandidate": false
@@ -2785,6 +2951,8 @@
         1178.0,
         1184.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 11.241,
       "advSharesM": 9.848,
       "sharesOutM": 2768.1,
@@ -2830,7 +2998,7 @@
       "change": 48.0,
       "changePercent": 2.32,
       "marketCapB": 5258.91,
-      "per": 13.45,
+      "per": 13.24,
       "pbr": 1.03,
       "dividendYield": 3.5,
       "roe": 8.93,
@@ -2863,6 +3031,8 @@
         2088.0,
         2115.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 17.415,
       "advSharesM": 8.667,
       "sharesOutM": 2485.9,
@@ -2881,9 +3051,9 @@
       "marginRatio": 5.96,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.44,
-      "perZ": -0.47,
+      "perZ": -0.49,
       "roeZ": -0.38,
-      "valZ": -0.45,
+      "valZ": -0.46,
       "catalysts": [
         {
           "date": "2026-12-04",
@@ -2928,7 +3098,7 @@
         "value": 29,
         "cash": 3,
         "prof": 0,
-        "payout": 6,
+        "payout": 7,
         "float": 9
       },
       "activistCandidate": false
@@ -2977,6 +3147,8 @@
         5324.0,
         5291.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 80.011,
       "advSharesM": 14.708,
       "sharesOutM": 1800.88,
@@ -2995,7 +3167,7 @@
       "marginRatio": 20.53,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.04,
-      "perZ": 0.73,
+      "perZ": 0.74,
       "roeZ": -0.33,
       "valZ": 0.39,
       "catalysts": [
@@ -3077,6 +3249,8 @@
         37850.0,
         37700.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 223.747,
       "advSharesM": 5.94,
       "sharesOutM": 89.71,
@@ -3163,6 +3337,8 @@
         27200.0,
         27210.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 490.261,
       "advSharesM": 17.782,
       "sharesOutM": 717.4,
@@ -3284,6 +3460,8 @@
         2978.5,
         2983.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 11.345,
       "advSharesM": 3.884,
       "sharesOutM": 1264.37,
@@ -3302,9 +3480,9 @@
       "marginRatio": 8.04,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.6,
-      "perZ": 0.02,
+      "perZ": 0.03,
       "roeZ": -0.83,
-      "valZ": -0.29,
+      "valZ": -0.28,
       "catalysts": [
         {
           "date": "2026-12-03",
@@ -3391,6 +3569,8 @@
         5424.0,
         5364.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 30.909,
       "advSharesM": 6.103,
       "sharesOutM": 2031.26,
@@ -3409,9 +3589,9 @@
       "marginRatio": 11.99,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.27,
-      "perZ": -0.28,
+      "perZ": -0.27,
       "roeZ": -0.21,
-      "valZ": -0.28,
+      "valZ": -0.27,
       "catalysts": [
         {
           "date": "2026-12-03",
@@ -3432,7 +3612,7 @@
       "recentCatalyst": true,
       "activistScore": 23,
       "activistSub": {
-        "value": 6,
+        "value": 5,
         "cash": 14,
         "prof": 0,
         "payout": 52,
@@ -3484,6 +3664,8 @@
         7485.0,
         7415.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 18.255,
       "advSharesM": 2.411,
       "sharesOutM": 189.29,
@@ -3502,9 +3684,9 @@
       "marginRatio": 13.7,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.17,
-      "perZ": -0.86,
+      "perZ": -0.85,
       "roeZ": 0.52,
-      "valZ": -0.52,
+      "valZ": -0.51,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -3562,6 +3744,8 @@
         8231.0,
         8404.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 11.599,
       "advSharesM": 1.428,
       "sharesOutM": 130.15,
@@ -3662,6 +3846,8 @@
         4198.0,
         4308.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 29.942,
       "advSharesM": 7.565,
       "sharesOutM": 1713.11,
@@ -3680,9 +3866,9 @@
       "marginRatio": 10.21,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.09,
-      "perZ": 0.28,
+      "perZ": 0.29,
       "roeZ": -0.09,
-      "valZ": 0.18,
+      "valZ": 0.19,
       "catalysts": [
         {
           "date": "2026-12-02",
@@ -3693,13 +3879,6 @@
         },
         {
           "date": "2026-11-04",
-          "type": "buyback",
-          "title": "自己株式の取得状況に関するお知らせ",
-          "filer": null,
-          "source": "tdnet"
-        },
-        {
-          "date": "2026-10-02",
           "type": "buyback",
           "title": "自己株式の取得状況に関するお知らせ",
           "filer": null,
@@ -3762,6 +3941,8 @@
         2733.5,
         2735.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 23.977,
       "advSharesM": 9.42,
       "sharesOutM": 1898.33,
@@ -3780,7 +3961,7 @@
       "marginRatio": 15.28,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.3,
-      "perZ": -0.89,
+      "perZ": -0.88,
       "roeZ": -0.18,
       "valZ": -0.59,
       "catalysts": [
@@ -3848,6 +4029,8 @@
         3611.0,
         3628.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.61,
       "advSharesM": 2.359,
       "sharesOutM": 655.03,
@@ -3866,9 +4049,9 @@
       "marginRatio": 6.46,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.34,
-      "perZ": -0.62,
+      "perZ": -0.61,
       "roeZ": -0.15,
-      "valZ": -0.48,
+      "valZ": -0.47,
       "catalysts": [
         {
           "date": "2026-12-10",
@@ -3889,7 +4072,7 @@
       "recentCatalyst": true,
       "activistScore": 26,
       "activistSub": {
-        "value": 10,
+        "value": 9,
         "cash": 35,
         "prof": 0,
         "payout": 32,
@@ -3941,6 +4124,8 @@
         6330.0,
         6275.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 28.049,
       "advSharesM": 4.799,
       "sharesOutM": 922.23,
@@ -4041,6 +4226,8 @@
         2541.5,
         2522.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 34.602,
       "advSharesM": 12.992,
       "sharesOutM": 1827.49,
@@ -4059,7 +4246,7 @@
       "marginRatio": 7.67,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.48,
-      "perZ": -1.41,
+      "perZ": -1.4,
       "roeZ": 0.78,
       "valZ": -0.94,
       "catalysts": [],
@@ -4086,7 +4273,7 @@
       "change": 171.0,
       "changePercent": 2.84,
       "marketCapB": 8234.73,
-      "per": 26.53,
+      "per": 26.25,
       "pbr": 3.65,
       "dividendYield": 0.65,
       "roe": 14.47,
@@ -4119,6 +4306,8 @@
         6018.0,
         6198.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 39.934,
       "advSharesM": 7.231,
       "sharesOutM": 1328.61,
@@ -4137,7 +4326,7 @@
       "marginRatio": 4.75,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.09,
-      "perZ": 0.16,
+      "perZ": 0.14,
       "roeZ": -0.01,
       "valZ": 0.12,
       "catalysts": [
@@ -4186,7 +4375,7 @@
       "change": 69.0,
       "changePercent": 1.3,
       "marketCapB": 7603.55,
-      "per": 11.69,
+      "per": 11.84,
       "pbr": 1.18,
       "dividendYield": 2.6,
       "roe": 7.1,
@@ -4219,6 +4408,8 @@
         5312.0,
         5382.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 22.327,
       "advSharesM": 4.284,
       "sharesOutM": 1412.77,
@@ -4237,9 +4428,9 @@
       "marginRatio": 16.45,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.28,
-      "perZ": -0.33,
+      "perZ": -0.32,
       "roeZ": -0.79,
-      "valZ": -0.31,
+      "valZ": -0.3,
       "catalysts": [
         {
           "date": "2026-12-02",
@@ -4261,13 +4452,6 @@
           "title": "自己株式の取得状況および取得終了に関するお知らせ",
           "filer": null,
           "source": "tdnet"
-        },
-        {
-          "date": "2026-10-02",
-          "type": "buyback",
-          "title": "自己株式の取得状況に関するお知らせ",
-          "filer": null,
-          "source": "tdnet"
         }
       ],
       "reformDisclosed": null,
@@ -4277,7 +4461,7 @@
         "value": 15,
         "cash": 24,
         "prof": 11,
-        "payout": 39,
+        "payout": 38,
         "float": 100
       },
       "activistCandidate": false
@@ -4326,6 +4510,8 @@
         588.4,
         597.2
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 41.858,
       "advSharesM": 72.739,
       "sharesOutM": 27929.2,
@@ -4439,6 +4625,8 @@
         1813.0,
         1833.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 13.573,
       "advSharesM": 7.737,
       "sharesOutM": 3603.59,
@@ -4517,6 +4705,8 @@
         7316.0,
         7467.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 17.3,
       "advSharesM": 2.426,
       "sharesOutM": 879.25,
@@ -4624,6 +4814,8 @@
         5475.0,
         5528.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 16.001,
       "advSharesM": 3.001,
       "sharesOutM": 1068.12,
@@ -4738,6 +4930,8 @@
         1698.5,
         1704.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 7.456,
       "advSharesM": 4.434,
       "sharesOutM": 1388.57,
@@ -4783,7 +4977,7 @@
       "change": 9.0,
       "changePercent": 0.63,
       "marketCapB": 4173.46,
-      "per": 10.39,
+      "per": 10.51,
       "pbr": 1.11,
       "dividendYield": 4.9,
       "roe": 11.51,
@@ -4816,6 +5010,8 @@
         1417.0,
         1428.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 12.259,
       "advSharesM": 8.814,
       "sharesOutM": 2922.59,
@@ -4834,13 +5030,13 @@
       "marginRatio": 26.79,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.34,
-      "perZ": -0.41,
+      "perZ": -0.4,
       "roeZ": 0.02,
-      "valZ": -0.38,
+      "valZ": -0.37,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 17,
+      "activistScore": 16,
       "activistSub": {
         "value": 22,
         "cash": 0,
@@ -4894,6 +5090,8 @@
         2249.5,
         2271.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 7.095,
       "advSharesM": 3.218,
       "sharesOutM": 1009.21,
@@ -4980,6 +5178,8 @@
         2874.0,
         2866.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 15.998,
       "advSharesM": 5.595,
       "sharesOutM": 3552.55,
@@ -4998,9 +5198,9 @@
       "marginRatio": 12.52,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.35,
-      "perZ": -0.12,
+      "perZ": -0.13,
       "roeZ": -0.77,
-      "valZ": -0.23,
+      "valZ": -0.24,
       "catalysts": [
         {
           "date": "2026-11-17",
@@ -5073,6 +5273,8 @@
         2745.5,
         2759.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 9.526,
       "advSharesM": 3.602,
       "sharesOutM": 646.5,
@@ -5173,6 +5375,8 @@
         1980.0,
         1976.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 17.251,
       "advSharesM": 8.794,
       "sharesOutM": 2221.14,
@@ -5280,6 +5484,8 @@
         4439.0,
         4485.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.988,
       "advSharesM": 2.046,
       "sharesOutM": 947.15,
@@ -5387,6 +5593,8 @@
         3348.0,
         3389.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 7.773,
       "advSharesM": 2.394,
       "sharesOutM": 455.14,
@@ -5440,7 +5648,7 @@
       "change": 288.0,
       "changePercent": 3.95,
       "marketCapB": 3057.76,
-      "per": 9.63,
+      "per": 10.0,
       "pbr": 0.96,
       "dividendYield": 4.36,
       "roe": 10.24,
@@ -5473,6 +5681,8 @@
         7299.0,
         7576.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 14.71,
       "advSharesM": 2.128,
       "sharesOutM": 403.61,
@@ -5491,9 +5701,9 @@
       "marginRatio": 2.53,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.39,
-      "perZ": -0.41,
+      "perZ": -0.39,
       "roeZ": -0.27,
-      "valZ": -0.4,
+      "valZ": -0.39,
       "catalysts": [
         {
           "date": "2026-11-30",
@@ -5521,10 +5731,10 @@
       "recentCatalyst": false,
       "activistScore": 22,
       "activistSub": {
-        "value": 34,
+        "value": 33,
         "cash": 0,
         "prof": 0,
-        "payout": 16,
+        "payout": 13,
         "float": 100
       },
       "activistCandidate": false
@@ -5573,6 +5783,13 @@
         2467.0,
         2587.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [
+        [
+          "2026-12-29",
+          3.0
+        ]
+      ],
       "advValueB": 12.65,
       "advSharesM": 5.472,
       "sharesOutM": 1026.98,
@@ -5618,7 +5835,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 44,
       "activistSub": {
         "value": 72,
@@ -5673,6 +5890,8 @@
         3368.0,
         3542.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.011,
       "advSharesM": 2.502,
       "sharesOutM": 587.82,
@@ -5699,13 +5918,6 @@
           "date": "2026-10-23",
           "type": "guidance",
           "title": "2027年3月期 業績予想の修正に関するお知らせ",
-          "filer": null,
-          "source": "tdnet"
-        },
-        {
-          "date": "2026-10-02",
-          "type": "buyback",
-          "title": "自己株式の消却完了に関するお知らせ",
           "filer": null,
           "source": "tdnet"
         }
@@ -5766,6 +5978,8 @@
         6199.0,
         6270.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 11.603,
       "advSharesM": 1.924,
       "sharesOutM": 885.86,
@@ -5852,6 +6066,8 @@
         2571.0,
         2558.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 7.26,
       "advSharesM": 2.975,
       "sharesOutM": 1126.39,
@@ -5973,6 +6189,8 @@
         23445.0,
         23510.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 15.559,
       "advSharesM": 0.659,
       "sharesOutM": 278.21,
@@ -6059,6 +6277,8 @@
         2050.0,
         2047.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 22.791,
       "advSharesM": 12.294,
       "sharesOutM": 873.55,
@@ -6137,6 +6357,8 @@
         2874.5,
         2856.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 29.259,
       "advSharesM": 11.168,
       "sharesOutM": 1060.9,
@@ -6223,6 +6445,8 @@
         65660.0,
         64880.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 14.54,
       "advSharesM": 0.229,
       "sharesOutM": 62.31,
@@ -6309,6 +6533,13 @@
         1773.5,
         1780.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [
+        [
+          "2026-12-29",
+          3.0
+        ]
+      ],
       "advValueB": 4.219,
       "advSharesM": 2.513,
       "sharesOutM": 620.28,
@@ -6342,13 +6573,6 @@
           "date": "2026-10-09",
           "type": "buyback",
           "title": "自己株式の取得状況及び取得終了に関するお知らせ",
-          "filer": null,
-          "source": "tdnet"
-        },
-        {
-          "date": "2026-10-02",
-          "type": "buyback",
-          "title": "自己株式の取得状況に関するお知らせ (会社法459条第1項の規定による定款の定めに基づく自己株式の取得)",
           "filer": null,
           "source": "tdnet"
         }
@@ -6409,6 +6633,8 @@
         4748.0,
         4784.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 16.211,
       "advSharesM": 3.509,
       "sharesOutM": 1620.09,
@@ -6454,7 +6680,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 16,
       "activistSub": {
         "value": 4,
@@ -6509,6 +6735,8 @@
         1696.0,
         1723.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 13.481,
       "advSharesM": 8.253,
       "sharesOutM": 4725.55,
@@ -6595,6 +6823,8 @@
         6327.0,
         6415.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 10.478,
       "advSharesM": 1.688,
       "sharesOutM": 937.77,
@@ -6673,6 +6903,8 @@
         1610.0,
         1620.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.269,
       "advSharesM": 2.091,
       "sharesOutM": 558.69,
@@ -6759,6 +6991,8 @@
         3579.0,
         3621.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 10.042,
       "advSharesM": 2.928,
       "sharesOutM": 424.07,
@@ -6873,6 +7107,8 @@
         3720.0,
         3757.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 6.885,
       "advSharesM": 1.892,
       "sharesOutM": 429.95,
@@ -6951,6 +7187,8 @@
         1078.5,
         1088.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.878,
       "advSharesM": 8.596,
       "sharesOutM": 631.08,
@@ -6969,15 +7207,15 @@
       "marginRatio": 7.33,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.71,
-      "perZ": -1.25,
+      "perZ": -1.24,
       "roeZ": -0.59,
-      "valZ": -0.98,
+      "valZ": -0.97,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
       "activistScore": 68,
       "activistSub": {
-        "value": 80,
+        "value": 79,
         "cash": 100,
         "prof": 15,
         "payout": 44,
@@ -7029,6 +7267,8 @@
         2190.0,
         2224.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 12.605,
       "advSharesM": 5.845,
       "sharesOutM": 1929.38,
@@ -7047,9 +7287,9 @@
       "marginRatio": 23.47,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.36,
-      "perZ": -0.95,
+      "perZ": -0.94,
       "roeZ": 0.16,
-      "valZ": -0.66,
+      "valZ": -0.65,
       "catalysts": [
         {
           "date": "2026-10-14",
@@ -7115,6 +7355,8 @@
         2928.0,
         2961.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 9.808,
       "advSharesM": 3.499,
       "sharesOutM": 688.17,
@@ -7133,9 +7375,9 @@
       "marginRatio": 2.06,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.56,
-      "perZ": 0.2,
+      "perZ": 0.19,
       "roeZ": -0.89,
-      "valZ": -0.18,
+      "valZ": -0.19,
       "catalysts": [
         {
           "date": "2026-12-01",
@@ -7160,7 +7402,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 52,
       "activistSub": {
         "value": 46,
@@ -7215,6 +7457,8 @@
         268.3,
         271.3
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 16.494,
       "advSharesM": 64.246,
       "sharesOutM": 3500.08,
@@ -7292,6 +7536,8 @@
         1733.0,
         1753.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 7.516,
       "advSharesM": 4.366,
       "sharesOutM": 970.62,
@@ -7310,9 +7556,9 @@
       "marginRatio": 4.24,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.31,
-      "perZ": -1.21,
+      "perZ": -1.19,
       "roeZ": 0.06,
-      "valZ": -0.76,
+      "valZ": -0.75,
       "catalysts": [
         {
           "date": "2026-11-06",
@@ -7378,6 +7624,8 @@
         602.4,
         600.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 10.228,
       "advSharesM": 18.09,
       "sharesOutM": 2181.99,
@@ -7455,6 +7703,8 @@
         2282.5,
         2314.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 15.582,
       "advSharesM": 7.028,
       "sharesOutM": 2267.08,
@@ -7541,6 +7791,8 @@
         3249.0,
         3278.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 6.282,
       "advSharesM": 1.835,
       "sharesOutM": 565.06,
@@ -7559,7 +7811,7 @@
       "marginRatio": 1.39,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.12,
-      "perZ": 0.18,
+      "perZ": 0.17,
       "roeZ": -0.34,
       "valZ": 0.03,
       "catalysts": [],
@@ -7619,6 +7871,8 @@
         1985.0,
         2000.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 6.261,
       "advSharesM": 3.151,
       "sharesOutM": 1062.85,
@@ -7636,10 +7890,10 @@
       "marginShortM": 0.14,
       "marginRatio": 2.84,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.4,
+      "pbrZ": 0.38,
       "perZ": -0.27,
       "roeZ": 0.05,
-      "valZ": 0.07,
+      "valZ": 0.05,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -7664,7 +7918,7 @@
       "change": 28.0,
       "changePercent": 1.65,
       "marketCapB": 952.89,
-      "per": 11.24,
+      "per": 11.03,
       "pbr": 0.84,
       "dividendYield": 2.56,
       "roe": 7.74,
@@ -7697,6 +7951,8 @@
         1694.0,
         1721.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.494,
       "advSharesM": 1.54,
       "sharesOutM": 553.69,
@@ -7715,7 +7971,7 @@
       "marginRatio": 1.43,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.69,
-      "perZ": -1.12,
+      "perZ": -1.13,
       "roeZ": -0.59,
       "valZ": -0.91,
       "catalysts": [
@@ -7762,7 +8018,7 @@
         "value": 53,
         "cash": 0,
         "prof": 3,
-        "payout": 42,
+        "payout": 44,
         "float": 92
       },
       "activistCandidate": false
@@ -7811,6 +8067,8 @@
         2914.0,
         2927.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.013,
       "advSharesM": 2.637,
       "sharesOutM": 786.32,
@@ -7829,9 +8087,9 @@
       "marginRatio": 1.84,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.41,
-      "perZ": -0.71,
+      "perZ": -0.7,
       "roeZ": 1.25,
-      "valZ": -0.56,
+      "valZ": -0.55,
       "catalysts": [
         {
           "date": "2026-12-03",
@@ -7911,6 +8169,8 @@
         1744.5,
         1759.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.546,
       "advSharesM": 4.83,
       "sharesOutM": 1462.66,
@@ -7929,7 +8189,7 @@
       "marginRatio": 20.71,
       "marginAsOf": "2026-12-29",
       "pbrZ": -1.28,
-      "perZ": -0.62,
+      "perZ": -0.61,
       "roeZ": -0.92,
       "valZ": -0.95,
       "catalysts": [
@@ -7997,6 +8257,8 @@
         4294.0,
         4301.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 11.248,
       "advSharesM": 2.628,
       "sharesOutM": 948.93,
@@ -8015,7 +8277,7 @@
       "marginRatio": 10.56,
       "marginAsOf": "2026-12-29",
       "pbrZ": 3.05,
-      "perZ": -0.17,
+      "perZ": -0.16,
       "roeZ": 2.64,
       "valZ": 1.44,
       "catalysts": [
@@ -8042,13 +8304,6 @@
         },
         {
           "date": "2026-11-04",
-          "type": "buyback",
-          "title": "自己株式の取得状況に関するお知らせ",
-          "filer": null,
-          "source": "tdnet"
-        },
-        {
-          "date": "2026-10-02",
           "type": "buyback",
           "title": "自己株式の取得状況に関するお知らせ",
           "filer": null,
@@ -8111,6 +8366,8 @@
         1793.5,
         1809.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 5.267,
       "advSharesM": 2.97,
       "sharesOutM": 926.84,
@@ -8232,6 +8489,8 @@
         2853.5,
         2867.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.714,
       "advSharesM": 0.954,
       "sharesOutM": 287.14,
@@ -8310,6 +8569,8 @@
         4024.0,
         4020.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 10.461,
       "advSharesM": 2.551,
       "sharesOutM": 904.76,
@@ -8354,8 +8615,8 @@
       "price": 3948.0,
       "change": -8.0,
       "changePercent": -0.2,
-      "marketCapB": 1577.72,
-      "per": 33.69,
+      "marketCapB": 1577.69,
+      "per": 33.09,
       "pbr": 2.52,
       "dividendYield": 1.52,
       "roe": 7.9,
@@ -8388,6 +8649,8 @@
         3947.0,
         3948.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.438,
       "advSharesM": 2.044,
       "sharesOutM": 399.62,
@@ -8406,9 +8669,9 @@
       "marginRatio": 1.46,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.34,
-      "perZ": 0.11,
+      "perZ": 0.09,
       "roeZ": -0.47,
-      "valZ": 0.23,
+      "valZ": 0.22,
       "catalysts": [
         {
           "date": "2026-11-10",
@@ -8474,6 +8737,8 @@
         4795.0,
         4831.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.931,
       "advSharesM": 1.03,
       "sharesOutM": 271.18,
@@ -8512,7 +8777,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 17,
       "activistSub": {
         "value": 5,
@@ -8534,7 +8799,7 @@
       "change": 9.0,
       "changePercent": 0.88,
       "marketCapB": 1784.47,
-      "per": 30.02,
+      "per": 29.39,
       "pbr": 2.24,
       "dividendYield": 2.12,
       "roe": 7.87,
@@ -8567,6 +8832,8 @@
         1026.5,
         1037.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.006,
       "advSharesM": 3.793,
       "sharesOutM": 1720.8,
@@ -8585,9 +8852,9 @@
       "marginRatio": 7.79,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.07,
-      "perZ": -0.03,
+      "perZ": -0.05,
       "roeZ": -0.48,
-      "valZ": 0.02,
+      "valZ": 0.01,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -8645,6 +8912,8 @@
         3015.0,
         3067.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 17.057,
       "advSharesM": 5.744,
       "sharesOutM": 1822.07,
@@ -8662,10 +8931,10 @@
       "marginShortM": 0.17,
       "marginRatio": 15.1,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.74,
+      "pbrZ": 0.73,
       "perZ": -0.32,
       "roeZ": 0.86,
-      "valZ": 0.21,
+      "valZ": 0.2,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -8689,7 +8958,7 @@
       "price": 7101.0,
       "change": -28.0,
       "changePercent": -0.39,
-      "marketCapB": 11685.24,
+      "marketCapB": 11686.56,
       "per": 23.2,
       "pbr": 5.59,
       "dividendYield": 1.86,
@@ -8723,9 +8992,11 @@
         7113.0,
         7101.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 14.574,
       "advSharesM": 2.035,
-      "sharesOutM": 1645.58,
+      "sharesOutM": 1645.76,
       "freeFloatPct": 38.9,
       "netCashB": 868.99,
       "netCashPct": 7.4,
@@ -8740,10 +9011,10 @@
       "marginShortM": 0.04,
       "marginRatio": 19.37,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 2.95,
+      "pbrZ": 3.01,
       "perZ": -0.28,
       "roeZ": 2.04,
-      "valZ": 1.33,
+      "valZ": 1.36,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -8801,6 +9072,8 @@
         5235.0,
         5252.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 5.192,
       "advSharesM": 0.969,
       "sharesOutM": 281.89,
@@ -8818,16 +9091,16 @@
       "marginShortM": 0.08,
       "marginRatio": 7.77,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.67,
+      "pbrZ": -0.72,
       "perZ": -0.15,
       "roeZ": -1.04,
-      "valZ": -0.41,
+      "valZ": -0.43,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
       "activistScore": 22,
       "activistSub": {
-        "value": 8,
+        "value": 9,
         "cash": 11,
         "prof": 36,
         "payout": 0,
@@ -8879,6 +9152,8 @@
         12130.0,
         12185.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 11.893,
       "advSharesM": 0.951,
       "sharesOutM": 538.45,
@@ -8896,10 +9171,10 @@
       "marginShortM": 0.03,
       "marginRatio": 3.32,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.37,
+      "pbrZ": -0.41,
       "perZ": -0.36,
       "roeZ": 0.1,
-      "valZ": -0.36,
+      "valZ": -0.39,
       "catalysts": [
         {
           "date": "2026-10-30",
@@ -8913,7 +9188,7 @@
       "recentCatalyst": false,
       "activistScore": 22,
       "activistSub": {
-        "value": 7,
+        "value": 8,
         "cash": 11,
         "prof": 0,
         "payout": 45,
@@ -8965,6 +9240,8 @@
         3300.0,
         3335.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.652,
       "advSharesM": 2.586,
       "sharesOutM": 851.17,
@@ -8982,10 +9259,10 @@
       "marginShortM": 0.03,
       "marginRatio": 11.48,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.69,
+      "pbrZ": -0.74,
       "perZ": -0.42,
       "roeZ": 0.5,
-      "valZ": -0.55,
+      "valZ": -0.58,
       "catalysts": [
         {
           "date": "2026-10-30",
@@ -9006,7 +9283,7 @@
       "recentCatalyst": false,
       "activistScore": 19,
       "activistSub": {
-        "value": 11,
+        "value": 12,
         "cash": 0,
         "prof": 0,
         "payout": 35,
@@ -9058,6 +9335,8 @@
         2526.0,
         2543.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.604,
       "advSharesM": 1.003,
       "sharesOutM": 523.59,
@@ -9075,16 +9354,16 @@
       "marginShortM": 0.06,
       "marginRatio": 2.38,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.84,
+      "pbrZ": -0.89,
       "perZ": -0.37,
       "roeZ": -0.32,
-      "valZ": -0.6,
+      "valZ": -0.63,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 19,
+      "activistScore": 20,
       "activistSub": {
-        "value": 12,
+        "value": 13,
         "cash": 45,
         "prof": 0,
         "payout": 10,
@@ -9136,6 +9415,8 @@
         4287.0,
         4326.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 14.803,
       "advSharesM": 3.69,
       "sharesOutM": 1196.08,
@@ -9153,10 +9434,10 @@
       "marginShortM": 0.21,
       "marginRatio": 4.74,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.94,
+      "pbrZ": -1.0,
       "perZ": -0.32,
       "roeZ": -0.72,
-      "valZ": -0.63,
+      "valZ": -0.66,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -9214,6 +9495,8 @@
         2220.0,
         2240.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.748,
       "advSharesM": 1.691,
       "sharesOutM": 602.07,
@@ -9231,10 +9514,10 @@
       "marginShortM": 0.04,
       "marginRatio": 12.55,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.39,
+      "pbrZ": 0.37,
       "perZ": -0.07,
       "roeZ": -0.73,
-      "valZ": 0.16,
+      "valZ": 0.15,
       "catalysts": [
         {
           "date": "2026-11-10",
@@ -9307,6 +9590,8 @@
         2749.0,
         2747.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 12.92,
       "advSharesM": 4.988,
       "sharesOutM": 1475.23,
@@ -9324,10 +9609,10 @@
       "marginShortM": 0.14,
       "marginRatio": 1.51,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.15,
+      "pbrZ": 0.12,
       "perZ": -0.12,
       "roeZ": -0.67,
-      "valZ": 0.01,
+      "valZ": 0.0,
       "catalysts": [
         {
           "date": "2026-11-12",
@@ -9352,6 +9637,668 @@
         "cash": 0,
         "prof": 6,
         "payout": 7,
+        "float": 100
+      },
+      "activistCandidate": false
+    },
+    {
+      "ticker": "4587",
+      "nameEn": "Peptidream",
+      "nameKo": "펩티드림",
+      "nameJp": "ペプチドリーム",
+      "sector": "Healthcare",
+      "segment": "Prime",
+      "price": 1074.0,
+      "change": 0.0,
+      "changePercent": 0.0,
+      "marketCapB": 138.08,
+      "per": null,
+      "pbr": 2.86,
+      "dividendYield": 0.0,
+      "roe": -5.74,
+      "roa": -3.21,
+      "operatingMargin": -18.66,
+      "debtToEquity": 0.31,
+      "revenueGrowthYoY": 29.7,
+      "epsGrowthYoY": null,
+      "belowBook": false,
+      "perf1Y": -35.16,
+      "sparkline": [
+        1224.0,
+        1163.0,
+        1134.0,
+        1038.0,
+        847.0,
+        860.0,
+        825.0,
+        852.0,
+        852.0,
+        849.0,
+        952.0,
+        952.0,
+        948.0,
+        1045.0,
+        1013.0,
+        1006.0,
+        1021.0,
+        1045.0,
+        1077.0,
+        1074.0
+      ],
+      "priceDate": "2026-12-30",
+      "splits": [],
+      "advValueB": 1.56,
+      "advSharesM": 1.623,
+      "sharesOutM": 128.57,
+      "freeFloatPct": 74.2,
+      "netCashB": 5.25,
+      "netCashPct": 3.8,
+      "shortPct": 1.66,
+      "shortSharesM": 2.18,
+      "shortDtc": 1.3,
+      "shortReporters": 2,
+      "shortPctChange": null,
+      "shortAsOf": "2026-12-28",
+      "shortCandidate": false,
+      "marginLongM": null,
+      "marginShortM": null,
+      "marginRatio": null,
+      "marginAsOf": null,
+      "pbrZ": 0.42,
+      "perZ": null,
+      "roeZ": null,
+      "valZ": 0.42,
+      "catalysts": [],
+      "reformDisclosed": null,
+      "recentCatalyst": false,
+      "activistScore": 20,
+      "activistSub": {
+        "value": 0,
+        "cash": 10,
+        "prof": 30,
+        "float": 88
+      },
+      "activistCandidate": false
+    },
+    {
+      "ticker": "3407",
+      "nameEn": "Asahi Kasei",
+      "nameKo": "아사히카세이",
+      "nameJp": "旭化成",
+      "sector": "Materials",
+      "segment": "Prime",
+      "price": 1647.5,
+      "change": -6.5,
+      "changePercent": -0.39,
+      "marketCapB": 2197.44,
+      "per": 11.47,
+      "pbr": 1.05,
+      "dividendYield": 2.91,
+      "roe": 9.69,
+      "roa": 4.3,
+      "operatingMargin": 8.82,
+      "debtToEquity": 0.56,
+      "revenueGrowthYoY": 15.4,
+      "epsGrowthYoY": 5.6,
+      "belowBook": false,
+      "perf1Y": 18.61,
+      "sparkline": [
+        1721.0,
+        1664.5,
+        1633.0,
+        1615.5,
+        1608.0,
+        1614.0,
+        1533.0,
+        1560.0,
+        1572.5,
+        1556.5,
+        1588.0,
+        1610.0,
+        1611.0,
+        1608.5,
+        1602.0,
+        1619.0,
+        1621.5,
+        1648.0,
+        1656.5,
+        1647.5
+      ],
+      "priceDate": "2026-12-30",
+      "splits": [],
+      "advValueB": 6.702,
+      "advSharesM": 4.154,
+      "sharesOutM": 1333.81,
+      "freeFloatPct": 97.2,
+      "netCashB": -864.08,
+      "netCashPct": -39.3,
+      "shortPct": null,
+      "shortSharesM": null,
+      "shortDtc": null,
+      "shortReporters": null,
+      "shortPctChange": null,
+      "shortAsOf": null,
+      "shortCandidate": false,
+      "marginLongM": null,
+      "marginShortM": null,
+      "marginRatio": null,
+      "marginAsOf": null,
+      "pbrZ": -0.21,
+      "perZ": -0.3,
+      "roeZ": -0.28,
+      "valZ": -0.26,
+      "catalysts": [
+        {
+          "date": "2026-11-12",
+          "type": "tob",
+          "title": "当社子会社(旭化成ホームズ株式会社)による株式会社森組株式(証券コード:1853)に対する公開買付けの開始に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "dividend",
+          "title": "剰余金の配当(中間配当の増配)および期末配当予想の修正に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        },
+        {
+          "date": "2026-10-16",
+          "type": "buyback",
+          "title": "自己株式の消却に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        }
+      ],
+      "reformDisclosed": null,
+      "recentCatalyst": false,
+      "activistScore": 22,
+      "activistSub": {
+        "value": 24,
+        "cash": 0,
+        "prof": 0,
+        "payout": 33,
+        "float": 100
+      },
+      "activistCandidate": false
+    },
+    {
+      "ticker": "4188",
+      "nameEn": "Mitsubishi Chemical Group",
+      "nameKo": "미쓰비시 케미칼",
+      "nameJp": "三菱ケミカルグループ",
+      "sector": "Materials",
+      "segment": "Prime",
+      "price": 1063.5,
+      "change": 9.5,
+      "changePercent": 0.9,
+      "marketCapB": 1445.03,
+      "per": null,
+      "pbr": 0.79,
+      "dividendYield": 3.01,
+      "roe": 2.99,
+      "roa": 3.96,
+      "operatingMargin": 9.2,
+      "debtToEquity": 0.71,
+      "revenueGrowthYoY": 12.5,
+      "epsGrowthYoY": -64.1,
+      "belowBook": true,
+      "perf1Y": 16.22,
+      "sparkline": [
+        1148.5,
+        1102.5,
+        1103.0,
+        1107.5,
+        1090.0,
+        1090.5,
+        1022.0,
+        1043.0,
+        1046.5,
+        1042.5,
+        1064.5,
+        1056.5,
+        1068.0,
+        1061.5,
+        1061.0,
+        1069.0,
+        1058.0,
+        1060.0,
+        1053.0,
+        1063.5
+      ],
+      "priceDate": "2026-12-30",
+      "splits": [],
+      "advValueB": 4.865,
+      "advSharesM": 4.539,
+      "sharesOutM": 1358.75,
+      "freeFloatPct": 100.0,
+      "netCashB": -1342.81,
+      "netCashPct": -92.9,
+      "shortPct": null,
+      "shortSharesM": null,
+      "shortDtc": null,
+      "shortReporters": null,
+      "shortPctChange": null,
+      "shortAsOf": null,
+      "shortCandidate": false,
+      "marginLongM": null,
+      "marginShortM": null,
+      "marginRatio": null,
+      "marginAsOf": null,
+      "pbrZ": -0.45,
+      "perZ": null,
+      "roeZ": -0.86,
+      "valZ": -0.45,
+      "catalysts": [
+        {
+          "date": "2026-11-05",
+          "type": "guidance",
+          "title": "2027 年3月期通期業績予想の修正に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        }
+      ],
+      "reformDisclosed": null,
+      "recentCatalyst": false,
+      "activistScore": 43,
+      "activistSub": {
+        "value": 47,
+        "cash": 0,
+        "prof": 63,
+        "float": 100
+      },
+      "activistCandidate": false
+    },
+    {
+      "ticker": "4005",
+      "nameEn": "Sumitomo Chemical",
+      "nameKo": "스미토모 케미칼",
+      "nameJp": "住友化学",
+      "sector": "Materials",
+      "segment": "Prime",
+      "price": 483.70001220703125,
+      "change": 0.2,
+      "changePercent": 0.04,
+      "marketCapB": 804.14,
+      "per": 7.68,
+      "pbr": 0.69,
+      "dividendYield": 3.72,
+      "roe": 9.77,
+      "roa": 1.38,
+      "operatingMargin": 3.2,
+      "debtToEquity": 0.73,
+      "revenueGrowthYoY": 4.5,
+      "epsGrowthYoY": -6.1,
+      "belowBook": true,
+      "perf1Y": 8.55,
+      "sparkline": [
+        489.5,
+        471.0,
+        469.7,
+        472.4,
+        474.3,
+        476.7,
+        448.4,
+        460.6,
+        464.3,
+        456.1,
+        464.6,
+        467.6,
+        472.5,
+        471.9,
+        474.8,
+        481.6,
+        476.0,
+        479.0,
+        482.9,
+        483.7
+      ],
+      "priceDate": "2026-12-30",
+      "splits": [],
+      "advValueB": 4.616,
+      "advSharesM": 9.817,
+      "sharesOutM": 1662.47,
+      "freeFloatPct": 98.0,
+      "netCashB": -878.93,
+      "netCashPct": -109.3,
+      "shortPct": 0.71,
+      "shortSharesM": 11.86,
+      "shortDtc": 1.2,
+      "shortReporters": 1,
+      "shortPctChange": null,
+      "shortAsOf": "2026-12-28",
+      "shortCandidate": false,
+      "marginLongM": null,
+      "marginShortM": null,
+      "marginRatio": null,
+      "marginAsOf": null,
+      "pbrZ": -0.54,
+      "perZ": -0.79,
+      "roeZ": -0.27,
+      "valZ": -0.67,
+      "catalysts": [
+        {
+          "date": "2026-11-02",
+          "type": "dividend",
+          "title": "2027年3月期通期業績予想及び配当予想の修正に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        }
+      ],
+      "reformDisclosed": null,
+      "recentCatalyst": false,
+      "activistScore": 34,
+      "activistSub": {
+        "value": 59,
+        "cash": 0,
+        "prof": 0,
+        "payout": 43,
+        "float": 100
+      },
+      "activistCandidate": false
+    },
+    {
+      "ticker": "4042",
+      "nameEn": "Tosoh Corporation",
+      "nameKo": "도소",
+      "nameJp": "東ソー",
+      "sector": "Materials",
+      "segment": "Prime",
+      "price": 2586.5,
+      "change": 2.0,
+      "changePercent": 0.08,
+      "marketCapB": 790.24,
+      "per": 13.19,
+      "pbr": 0.93,
+      "dividendYield": 3.87,
+      "roe": 8.35,
+      "roa": 4.48,
+      "operatingMargin": 9.1,
+      "debtToEquity": 0.28,
+      "revenueGrowthYoY": 20.3,
+      "epsGrowthYoY": 789.1,
+      "belowBook": true,
+      "perf1Y": 9.97,
+      "sparkline": [
+        2537.5,
+        2483.0,
+        2480.0,
+        2496.5,
+        2509.5,
+        2523.0,
+        2440.5,
+        2468.5,
+        2491.0,
+        2475.5,
+        2508.0,
+        2528.5,
+        2550.5,
+        2524.0,
+        2538.0,
+        2555.5,
+        2556.0,
+        2569.5,
+        2589.5,
+        2586.5
+      ],
+      "priceDate": "2026-12-30",
+      "splits": [],
+      "advValueB": 2.55,
+      "advSharesM": 1.014,
+      "sharesOutM": 305.53,
+      "freeFloatPct": 98.9,
+      "netCashB": -102.62,
+      "netCashPct": -13.0,
+      "shortPct": null,
+      "shortSharesM": null,
+      "shortDtc": null,
+      "shortReporters": null,
+      "shortPctChange": null,
+      "shortAsOf": null,
+      "shortCandidate": false,
+      "marginLongM": null,
+      "marginShortM": null,
+      "marginRatio": null,
+      "marginAsOf": null,
+      "pbrZ": -0.32,
+      "perZ": -0.08,
+      "roeZ": -0.39,
+      "valZ": -0.2,
+      "catalysts": [
+        {
+          "date": "2026-12-03",
+          "type": "buyback",
+          "title": "自己株式の取得状況に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "guidance",
+          "title": "連結業績予想の修正に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "buyback",
+          "title": "自己株式取得に係る事項の決定に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        }
+      ],
+      "reformDisclosed": null,
+      "recentCatalyst": true,
+      "activistScore": 20,
+      "activistSub": {
+        "value": 32,
+        "cash": 0,
+        "prof": 0,
+        "payout": 0,
+        "float": 100
+      },
+      "activistCandidate": false
+    },
+    {
+      "ticker": "5713",
+      "nameEn": "Sumitomo Metal Mining",
+      "nameKo": "스미토모 금속광산",
+      "nameJp": "住友金属鉱山",
+      "sector": "Materials",
+      "segment": "Prime",
+      "price": 6212.0,
+      "change": -2.0,
+      "changePercent": -0.03,
+      "marketCapB": 1639.76,
+      "per": 7.9,
+      "pbr": 0.78,
+      "dividendYield": 3.35,
+      "roe": 10.7,
+      "roa": 4.27,
+      "operatingMargin": 11.42,
+      "debtToEquity": 0.29,
+      "revenueGrowthYoY": 27.8,
+      "epsGrowthYoY": -91.9,
+      "belowBook": true,
+      "perf1Y": -2.28,
+      "sparkline": [
+        6622.0,
+        6273.0,
+        6323.0,
+        6464.0,
+        6328.0,
+        6432.0,
+        6039.0,
+        6059.0,
+        5916.0,
+        6000.0,
+        6190.0,
+        6158.0,
+        6182.0,
+        6008.0,
+        6027.0,
+        6149.0,
+        6149.0,
+        6113.0,
+        6237.0,
+        6212.0
+      ],
+      "priceDate": "2026-12-30",
+      "splits": [],
+      "advValueB": 12.925,
+      "advSharesM": 2.081,
+      "sharesOutM": 263.97,
+      "freeFloatPct": 96.1,
+      "netCashB": -548.09,
+      "netCashPct": -33.4,
+      "shortPct": null,
+      "shortSharesM": null,
+      "shortDtc": null,
+      "shortReporters": null,
+      "shortPctChange": null,
+      "shortAsOf": null,
+      "shortCandidate": false,
+      "marginLongM": null,
+      "marginShortM": null,
+      "marginRatio": null,
+      "marginAsOf": null,
+      "pbrZ": -0.46,
+      "perZ": -0.76,
+      "roeZ": -0.19,
+      "valZ": -0.61,
+      "catalysts": [
+        {
+          "date": "2026-12-21",
+          "type": "buyback",
+          "title": "自己株式の消却に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "buyback",
+          "title": "自己株式の取得状況および取得終了に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        },
+        {
+          "date": "2026-11-10",
+          "type": "buyback",
+          "title": "自己株式取得に係る事項等の決定および自己株式の保有方針の決定に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        }
+      ],
+      "reformDisclosed": null,
+      "recentCatalyst": true,
+      "activistScore": 32,
+      "activistSub": {
+        "value": 51,
+        "cash": 0,
+        "prof": 0,
+        "payout": 47,
+        "float": 100
+      },
+      "activistCandidate": false
+    },
+    {
+      "ticker": "3402",
+      "nameEn": "Toray Industries",
+      "nameKo": "도레이",
+      "nameJp": "東レ",
+      "sector": "Materials",
+      "segment": "Prime",
+      "price": 1447.0,
+      "change": -0.5,
+      "changePercent": -0.03,
+      "marketCapB": 2101.34,
+      "per": 19.02,
+      "pbr": 1.14,
+      "dividendYield": 1.38,
+      "roe": 6.44,
+      "roa": 3.28,
+      "operatingMargin": 6.53,
+      "debtToEquity": 0.43,
+      "revenueGrowthYoY": 12.9,
+      "epsGrowthYoY": 98.6,
+      "belowBook": false,
+      "perf1Y": 41.86,
+      "sparkline": [
+        1520.0,
+        1477.0,
+        1460.0,
+        1463.0,
+        1445.0,
+        1452.5,
+        1389.0,
+        1413.0,
+        1443.5,
+        1436.5,
+        1434.0,
+        1451.0,
+        1464.0,
+        1462.5,
+        1456.0,
+        1447.0,
+        1451.5,
+        1446.0,
+        1447.0,
+        1447.0
+      ],
+      "priceDate": "2026-12-30",
+      "splits": [],
+      "advValueB": 7.099,
+      "advSharesM": 4.892,
+      "sharesOutM": 1452.2,
+      "freeFloatPct": 100.3,
+      "netCashB": -571.9,
+      "netCashPct": -27.2,
+      "shortPct": null,
+      "shortSharesM": null,
+      "shortDtc": null,
+      "shortReporters": null,
+      "shortPctChange": null,
+      "shortAsOf": null,
+      "shortCandidate": false,
+      "marginLongM": null,
+      "marginShortM": null,
+      "marginRatio": null,
+      "marginAsOf": null,
+      "pbrZ": -0.13,
+      "perZ": 0.68,
+      "roeZ": -0.56,
+      "valZ": 0.28,
+      "catalysts": [
+        {
+          "date": "2026-12-02",
+          "type": "buyback",
+          "title": "自己株式の取得状況に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        },
+        {
+          "date": "2026-11-10",
+          "type": "buyback",
+          "title": "自己株式取得に係る事項の決定に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "guidance",
+          "title": "業績予想の修正に関するお知らせ",
+          "filer": null,
+          "source": "tdnet"
+        }
+      ],
+      "reformDisclosed": null,
+      "recentCatalyst": true,
+      "activistScore": 25,
+      "activistSub": {
+        "value": 12,
+        "cash": 0,
+        "prof": 19,
+        "payout": 48,
         "float": 100
       },
       "activistCandidate": false
@@ -9400,6 +10347,8 @@
         4324.0,
         4356.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 13.117,
       "advSharesM": 3.052,
       "sharesOutM": 1234.12,
@@ -9417,10 +10366,10 @@
       "marginShortM": 0.46,
       "marginRatio": 0.88,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.08,
-      "perZ": 0.69,
-      "roeZ": -0.14,
-      "valZ": 0.38,
+      "pbrZ": 0.15,
+      "perZ": 0.76,
+      "roeZ": -0.07,
+      "valZ": 0.46,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -9445,7 +10394,7 @@
       "change": 9.0,
       "changePercent": 0.69,
       "marketCapB": 753.51,
-      "per": 6.32,
+      "per": 6.74,
       "pbr": 1.71,
       "dividendYield": 2.73,
       "roe": 28.28,
@@ -9478,6 +10427,8 @@
         1309.0,
         1317.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 16.807,
       "advSharesM": 13.375,
       "sharesOutM": 572.14,
@@ -9495,10 +10446,10 @@
       "marginShortM": 0.4,
       "marginRatio": 32.14,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.29,
-      "perZ": -0.95,
-      "roeZ": 1.17,
-      "valZ": -0.33,
+      "pbrZ": 0.38,
+      "perZ": -0.91,
+      "roeZ": 1.34,
+      "valZ": -0.27,
       "catalysts": [
         {
           "date": "2026-11-10",
@@ -9510,12 +10461,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 22,
+      "activistScore": 21,
       "activistSub": {
-        "value": 7,
+        "value": 5,
         "cash": 0,
         "prof": 0,
-        "payout": 65,
+        "payout": 63,
         "float": 100
       },
       "activistCandidate": false
@@ -9564,6 +10515,8 @@
         252.2,
         258.1
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 15.975,
       "advSharesM": 64.908,
       "sharesOutM": 47918.02,
@@ -9642,6 +10595,8 @@
         2593.5,
         2615.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.92,
       "advSharesM": 0.728,
       "sharesOutM": 92.51,
@@ -9728,6 +10683,8 @@
         3352.0,
         3413.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 5.914,
       "advSharesM": 1.766,
       "sharesOutM": 779.97,
@@ -9806,6 +10763,8 @@
         523.2,
         528.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 5.634,
       "advSharesM": 10.821,
       "sharesOutM": 6890.03,
@@ -9906,6 +10865,8 @@
         4598.0,
         4708.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 7.469,
       "advSharesM": 1.661,
       "sharesOutM": 418.34,
@@ -9924,7 +10885,7 @@
       "marginRatio": 0.76,
       "marginAsOf": "2026-12-29",
       "pbrZ": 1.67,
-      "perZ": 1.29,
+      "perZ": 1.28,
       "roeZ": 1.33,
       "valZ": 1.48,
       "catalysts": [],
@@ -9951,7 +10912,7 @@
       "change": 780.0,
       "changePercent": 2.45,
       "marketCapB": 4425.91,
-      "per": 24.41,
+      "per": 24.69,
       "pbr": 7.1,
       "dividendYield": 0.77,
       "roe": 23.32,
@@ -9984,6 +10945,8 @@
         32030.0,
         32650.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 19.209,
       "advSharesM": 0.611,
       "sharesOutM": 135.56,
@@ -10002,9 +10965,9 @@
       "marginRatio": 0.33,
       "marginAsOf": "2026-12-29",
       "pbrZ": 1.93,
-      "perZ": 0.65,
+      "perZ": 0.69,
       "roeZ": 1.0,
-      "valZ": 1.29,
+      "valZ": 1.31,
       "catalysts": [
         {
           "date": "2026-10-29",
@@ -10070,6 +11033,8 @@
         7149.0,
         7293.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 15.104,
       "advSharesM": 2.109,
       "sharesOutM": 641.04,
@@ -10088,7 +11053,7 @@
       "marginRatio": 1.79,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.85,
-      "perZ": 1.47,
+      "perZ": 1.46,
       "roeZ": 0.31,
       "valZ": 1.16,
       "catalysts": [],
@@ -10148,6 +11113,8 @@
         1247.5,
         1264.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 9.611,
       "advSharesM": 8.009,
       "sharesOutM": 2611.21,
@@ -10166,9 +11133,9 @@
       "marginRatio": 7.88,
       "marginAsOf": "2026-12-29",
       "pbrZ": 1.1,
-      "perZ": -0.49,
+      "perZ": -1.29,
       "roeZ": 0.45,
-      "valZ": 0.31,
+      "valZ": -0.09,
       "catalysts": [
         {
           "date": "2026-12-18",
@@ -10194,9 +11161,9 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 30,
+      "activistScore": 31,
       "activistSub": {
-        "value": 32,
+        "value": 33,
         "cash": 0,
         "prof": 0,
         "payout": 71,
@@ -10248,6 +11215,8 @@
         3387.0,
         3418.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 12.373,
       "advSharesM": 3.757,
       "sharesOutM": 1124.53,
@@ -10266,9 +11235,9 @@
       "marginRatio": 14.23,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.08,
-      "perZ": 1.14,
+      "perZ": 0.06,
       "roeZ": -0.83,
-      "valZ": 0.61,
+      "valZ": 0.07,
       "catalysts": [
         {
           "date": "2026-11-26",
@@ -10348,6 +11317,8 @@
         1575.0,
         1577.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.347,
       "advSharesM": 0.893,
       "sharesOutM": 256.03,
@@ -10366,9 +11337,9 @@
       "marginRatio": 20.47,
       "marginAsOf": "2026-12-29",
       "pbrZ": -1.61,
-      "perZ": 0.73,
+      "perZ": -0.28,
       "roeZ": -1.04,
-      "valZ": -0.44,
+      "valZ": -0.95,
       "catalysts": [
         {
           "date": "2026-11-12",
@@ -10380,9 +11351,9 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 39,
+      "activistScore": 42,
       "activistSub": {
-        "value": 58,
+        "value": 68,
         "cash": 28,
         "prof": 0,
         "payout": 60,
@@ -10434,6 +11405,8 @@
         489.2,
         490.1
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 15.461,
       "advSharesM": 33.826,
       "sharesOutM": 1602.69,
@@ -10512,6 +11485,8 @@
         2806.0,
         2842.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 6.157,
       "advSharesM": 2.25,
       "sharesOutM": 1114.21,
@@ -10590,6 +11565,8 @@
         2691.5,
         2707.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 6.397,
       "advSharesM": 2.501,
       "sharesOutM": 755.69,
@@ -10675,6 +11652,8 @@
         7120.0,
         7223.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 6.568,
       "advSharesM": 0.926,
       "sharesOutM": 323.49,
@@ -10768,6 +11747,8 @@
         6200.0,
         6266.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.742,
       "advSharesM": 0.777,
       "sharesOutM": 373.67,
@@ -10868,6 +11849,8 @@
         4368.0,
         4384.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 15.545,
       "advSharesM": 3.771,
       "sharesOutM": 1193.39,
@@ -10961,6 +11944,8 @@
         1650.0,
         1659.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 11.351,
       "advSharesM": 7.271,
       "sharesOutM": 2692.32,
@@ -10999,7 +11984,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 14,
       "activistSub": {
         "value": 0,
@@ -11054,6 +12039,8 @@
         3726.0,
         3730.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 9.873,
       "advSharesM": 2.756,
       "sharesOutM": 923.68,
@@ -11140,6 +12127,8 @@
         1253.5,
         1258.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.81,
       "advSharesM": 2.348,
       "sharesOutM": 714.27,
@@ -11184,7 +12173,7 @@
       "price": 1954.0,
       "change": 4.5,
       "changePercent": 0.23,
-      "marketCapB": 1483.71,
+      "marketCapB": 1483.96,
       "per": 12.05,
       "pbr": 1.56,
       "dividendYield": 3.74,
@@ -11218,9 +12207,11 @@
         1944.5,
         1954.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.941,
       "advSharesM": 2.055,
-      "sharesOutM": 759.32,
+      "sharesOutM": 759.45,
       "freeFloatPct": 87.7,
       "netCashB": -2080.15,
       "netCashPct": -140.2,
@@ -11325,6 +12316,8 @@
         3497.0,
         3505.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.398,
       "advSharesM": 0.715,
       "sharesOutM": 207.14,
@@ -11403,6 +12396,8 @@
         1172.0,
         1173.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.356,
       "advSharesM": 1.2,
       "sharesOutM": 303.38,
@@ -11481,6 +12476,8 @@
         5957.0,
         5987.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.81,
       "advSharesM": 0.318,
       "sharesOutM": 113.97,
@@ -11595,6 +12592,8 @@
         12880.0,
         12770.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 9.194,
       "advSharesM": 0.768,
       "sharesOutM": 162.8,
@@ -11695,6 +12694,8 @@
         3620.0,
         3618.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 7.968,
       "advSharesM": 2.288,
       "sharesOutM": 685.19,
@@ -11781,6 +12782,8 @@
         2438.5,
         2438.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 7.61,
       "advSharesM": 3.309,
       "sharesOutM": 671.42,
@@ -11895,6 +12898,8 @@
         2625.5,
         2631.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.906,
       "advSharesM": 0.748,
       "sharesOutM": 264.89,
@@ -11973,6 +12978,8 @@
         5080.0,
         5072.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.781,
       "advSharesM": 1.803,
       "sharesOutM": 460.76,
@@ -12066,6 +13073,8 @@
         2385.0,
         2412.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.027,
       "advSharesM": 3.464,
       "sharesOutM": 1239.08,
@@ -12152,6 +13161,8 @@
         3332.0,
         3352.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 10.569,
       "advSharesM": 3.225,
       "sharesOutM": 648.4,
@@ -12238,6 +13249,8 @@
         2344.5,
         2347.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.626,
       "advSharesM": 1.203,
       "sharesOutM": 242.08,
@@ -12316,6 +13329,8 @@
         2368.0,
         2387.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.124,
       "advSharesM": 0.887,
       "sharesOutM": 276.67,
@@ -12334,9 +13349,9 @@
       "marginRatio": 0.64,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.84,
-      "perZ": -0.53,
+      "perZ": -0.52,
       "roeZ": -0.46,
-      "valZ": -0.69,
+      "valZ": -0.68,
       "catalysts": [
         {
           "date": "2026-12-03",
@@ -12409,6 +13424,8 @@
         2080.0,
         2103.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.35,
       "advSharesM": 1.146,
       "sharesOutM": 266.69,
@@ -12454,7 +13471,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 24,
       "activistSub": {
         "value": 28,
@@ -12509,6 +13526,8 @@
         1648.0,
         1631.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.647,
       "advSharesM": 2.73,
       "sharesOutM": 664.65,
@@ -12637,6 +13656,8 @@
         2017.5,
         2030.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.227,
       "advSharesM": 1.062,
       "sharesOutM": 389.81,
@@ -12743,6 +13764,8 @@
         2718.0,
         2741.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 0.919,
       "advSharesM": 0.337,
       "sharesOutM": 191.44,
@@ -12836,6 +13859,8 @@
         5329.0,
         5381.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.661,
       "advSharesM": 0.922,
       "sharesOutM": 208.03,
@@ -12914,6 +13939,8 @@
         2559.0,
         2552.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.921,
       "advSharesM": 1.607,
       "sharesOutM": 250.67,
@@ -13000,6 +14027,8 @@
         2729.5,
         2796.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 6.081,
       "advSharesM": 2.116,
       "sharesOutM": 244.33,
@@ -13018,9 +14047,9 @@
       "marginRatio": 3.39,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.2,
-      "perZ": 0.54,
+      "perZ": 0.52,
       "roeZ": -0.59,
-      "valZ": 0.17,
+      "valZ": 0.16,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -13078,6 +14107,8 @@
         1109.5,
         1105.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.13,
       "advSharesM": 2.696,
       "sharesOutM": 860.88,
@@ -13096,7 +14127,7 @@
       "marginRatio": 4.82,
       "marginAsOf": "2026-12-29",
       "pbrZ": 3.39,
-      "perZ": 0.19,
+      "perZ": 0.18,
       "roeZ": 3.81,
       "valZ": 1.79,
       "catalysts": [
@@ -13123,13 +14154,6 @@
         },
         {
           "date": "2026-11-04",
-          "type": "buyback",
-          "title": "自己株式の取得状況に関するお知らせ",
-          "filer": null,
-          "source": "tdnet"
-        },
-        {
-          "date": "2026-10-02",
           "type": "buyback",
           "title": "自己株式の取得状況に関するお知らせ",
           "filer": null,
@@ -13192,6 +14216,8 @@
         1606.0,
         1608.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 6.192,
       "advSharesM": 3.639,
       "sharesOutM": 688.8,
@@ -13230,7 +14256,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 17,
       "activistSub": {
         "value": 6,
@@ -13285,6 +14311,8 @@
         1747.5,
         1737.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 0.844,
       "advSharesM": 0.483,
       "sharesOutM": 193.07,
@@ -13363,6 +14391,8 @@
         1759.0,
         1774.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.212,
       "advSharesM": 1.263,
       "sharesOutM": 301.3,
@@ -13380,10 +14410,10 @@
       "marginShortM": 0.07,
       "marginRatio": 3.56,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.54,
-      "perZ": 0.79,
+      "pbrZ": -0.52,
+      "perZ": 0.87,
       "roeZ": null,
-      "valZ": 0.12,
+      "valZ": 0.17,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -13440,6 +14470,8 @@
         2412.0,
         2397.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 22.889,
       "advSharesM": 10.05,
       "sharesOutM": 349.73,
@@ -13457,10 +14489,10 @@
       "marginShortM": 0.69,
       "marginRatio": 4.43,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.1,
+      "pbrZ": 0.17,
       "perZ": null,
       "roeZ": null,
-      "valZ": 0.1,
+      "valZ": 0.17,
       "catalysts": [
         {
           "date": "2026-11-11",
@@ -13525,6 +14557,8 @@
         869.1,
         870.2
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.35,
       "advSharesM": 2.765,
       "sharesOutM": 850.02,
@@ -13542,10 +14576,10 @@
       "marginShortM": 0.09,
       "marginRatio": 11.8,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.57,
-      "perZ": -0.03,
-      "roeZ": -0.69,
-      "valZ": -0.3,
+      "pbrZ": -0.54,
+      "perZ": 0.01,
+      "roeZ": -0.66,
+      "valZ": -0.27,
       "catalysts": [
         {
           "date": "2026-11-06",
@@ -13611,6 +14645,8 @@
         1200.0,
         1194.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 0.591,
       "advSharesM": 0.489,
       "sharesOutM": 115.33,
@@ -13629,8 +14665,8 @@
       "marginRatio": 1.99,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.92,
-      "perZ": -0.68,
-      "roeZ": -0.85,
+      "perZ": -0.69,
+      "roeZ": -0.83,
       "valZ": -0.8,
       "catalysts": [
         {
@@ -13697,6 +14733,8 @@
         14440.0,
         14480.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 47.863,
       "advSharesM": 3.39,
       "sharesOutM": 189.71,
@@ -13714,10 +14752,10 @@
       "marginShortM": 0.15,
       "marginRatio": 5.35,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 1.82,
-      "perZ": 4.36,
-      "roeZ": 0.29,
-      "valZ": 3.09,
+      "pbrZ": 2.03,
+      "perZ": 4.64,
+      "roeZ": 0.4,
+      "valZ": 3.33,
       "catalysts": [
         {
           "date": "2026-11-11",
@@ -13783,6 +14821,8 @@
         6506.0,
         6482.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.467,
       "advSharesM": 0.529,
       "sharesOutM": 133.25,
@@ -13800,10 +14840,10 @@
       "marginShortM": 0.02,
       "marginRatio": 3.98,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 1.62,
-      "perZ": 0.31,
-      "roeZ": 0.59,
-      "valZ": 0.97,
+      "pbrZ": 1.81,
+      "perZ": 0.36,
+      "roeZ": 0.72,
+      "valZ": 1.08,
       "catalysts": [
         {
           "date": "2026-12-02",
@@ -13876,6 +14916,8 @@
         3923.0,
         3904.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.366,
       "advSharesM": 0.364,
       "sharesOutM": 71.11,
@@ -13893,10 +14935,10 @@
       "marginShortM": 0.05,
       "marginRatio": 31.61,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.34,
-      "perZ": -0.0,
-      "roeZ": -0.57,
-      "valZ": -0.17,
+      "pbrZ": -0.29,
+      "perZ": 0.03,
+      "roeZ": -0.52,
+      "valZ": -0.13,
       "catalysts": [
         {
           "date": "2026-10-29",
@@ -13908,9 +14950,9 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 22,
+      "activistScore": 21,
       "activistSub": {
-        "value": 29,
+        "value": 28,
         "cash": 0,
         "prof": 15,
         "payout": 0,
@@ -13962,6 +15004,8 @@
         3217.0,
         3223.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.62,
       "advSharesM": 0.54,
       "sharesOutM": 86.17,
@@ -13979,10 +15023,10 @@
       "marginShortM": 0.01,
       "marginRatio": 35.04,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.4,
-      "perZ": 0.1,
-      "roeZ": -0.77,
-      "valZ": -0.15,
+      "pbrZ": -0.37,
+      "perZ": 0.14,
+      "roeZ": -0.73,
+      "valZ": -0.11,
       "catalysts": [
         {
           "date": "2026-11-09",
@@ -14048,6 +15092,8 @@
         1787.0,
         1788.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.273,
       "advSharesM": 2.49,
       "sharesOutM": 361.53,
@@ -14065,10 +15111,10 @@
       "marginShortM": 0.09,
       "marginRatio": 16.06,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.53,
-      "perZ": -0.78,
-      "roeZ": -0.3,
-      "valZ": -0.66,
+      "pbrZ": -0.5,
+      "perZ": -0.79,
+      "roeZ": -0.24,
+      "valZ": -0.65,
       "catalysts": [
         {
           "date": "2026-11-11",
@@ -14134,6 +15180,8 @@
         3476.0,
         3510.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.619,
       "advSharesM": 0.478,
       "sharesOutM": 97.18,
@@ -14151,10 +15199,10 @@
       "marginShortM": 0.04,
       "marginRatio": 18.76,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.49,
-      "perZ": 0.06,
-      "roeZ": -0.68,
-      "valZ": -0.21,
+      "pbrZ": -0.46,
+      "perZ": 0.1,
+      "roeZ": -0.64,
+      "valZ": -0.18,
       "catalysts": [
         {
           "date": "2026-12-18",
@@ -14173,9 +15221,9 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": true,
-      "activistScore": 30,
+      "activistScore": 29,
       "activistSub": {
-        "value": 44,
+        "value": 43,
         "cash": 0,
         "prof": 32,
         "payout": 0,
@@ -14227,6 +15275,8 @@
         3475.0,
         3494.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.349,
       "advSharesM": 0.956,
       "sharesOutM": 259.59,
@@ -14304,6 +15354,8 @@
         3793.0,
         3721.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 5.296,
       "advSharesM": 1.434,
       "sharesOutM": 163.26,
@@ -14382,6 +15434,8 @@
         1880.5,
         1870.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.428,
       "advSharesM": 2.353,
       "sharesOutM": 448.59,
@@ -14399,10 +15453,10 @@
       "marginShortM": 0.11,
       "marginRatio": 24.52,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.39,
+      "pbrZ": -0.44,
       "perZ": -0.35,
       "roeZ": 0.21,
-      "valZ": -0.37,
+      "valZ": -0.4,
       "catalysts": [
         {
           "date": "2026-10-30",
@@ -14421,9 +15475,9 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 13,
+      "activistScore": 14,
       "activistSub": {
-        "value": 7,
+        "value": 8,
         "cash": 0,
         "prof": 0,
         "payout": 43,
@@ -14475,6 +15529,8 @@
         5176.0,
         5172.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.687,
       "advSharesM": 0.339,
       "sharesOutM": 92.68,
@@ -14492,10 +15548,10 @@
       "marginShortM": 0.03,
       "marginRatio": 13.94,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.32,
-      "perZ": -0.78,
-      "roeZ": -0.0,
-      "valZ": -0.55,
+      "pbrZ": -0.28,
+      "perZ": -0.79,
+      "roeZ": 0.09,
+      "valZ": -0.54,
       "catalysts": [
         {
           "date": "2026-11-27",
@@ -14543,13 +15599,6 @@
           "date": "2026-10-09",
           "type": "tob",
           "title": "(開示事項の経過)KJ005株式会社による持分法適用関連会社(太陽ホールディングス株式会社)の株式に対する公開買付けの開始予定の変更に関するお知らせ",
-          "filer": null,
-          "source": "tdnet"
-        },
-        {
-          "date": "2026-10-02",
-          "type": "buyback",
-          "title": "自己株式の取得状況に関するお知らせ",
           "filer": null,
           "source": "tdnet"
         }
@@ -14610,6 +15659,8 @@
         1261.0,
         1247.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.317,
       "advSharesM": 3.405,
       "sharesOutM": 502.45,
@@ -14710,6 +15761,8 @@
         613.7,
         620.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.25,
       "advSharesM": 2.173,
       "sharesOutM": 495.33,
@@ -14728,7 +15781,7 @@
       "marginRatio": 6.73,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.76,
-      "perZ": -1.23,
+      "perZ": -1.22,
       "roeZ": -0.74,
       "valZ": -0.99,
       "catalysts": [],
@@ -14755,7 +15808,7 @@
       "change": 4.5,
       "changePercent": 0.38,
       "marketCapB": 1414.68,
-      "per": 3.13,
+      "per": 11.08,
       "pbr": 0.82,
       "dividendYield": 3.71,
       "roe": 26.1,
@@ -14788,6 +15841,8 @@
         1182.5,
         1185.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 6.32,
       "advSharesM": 5.508,
       "sharesOutM": 1193.32,
@@ -14806,9 +15861,9 @@
       "marginRatio": 12.92,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.42,
-      "perZ": -1.39,
+      "perZ": 1.51,
       "roeZ": 1.42,
-      "valZ": -0.48,
+      "valZ": 0.96,
       "catalysts": [
         {
           "date": "2026-12-01",
@@ -14826,13 +15881,13 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
-      "activistScore": 35,
+      "recentCatalyst": false,
+      "activistScore": 23,
       "activistSub": {
-        "value": 46,
+        "value": 36,
         "cash": 0,
         "prof": 0,
-        "payout": 77,
+        "payout": 18,
         "float": 100
       },
       "activistCandidate": false
@@ -14881,6 +15936,8 @@
         7520.0,
         7565.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 5.847,
       "advSharesM": 0.8,
       "sharesOutM": 157.75,
@@ -14899,9 +15956,9 @@
       "marginRatio": 19.61,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.42,
-      "perZ": -0.93,
+      "perZ": -0.92,
       "roeZ": 0.06,
-      "valZ": -0.68,
+      "valZ": -0.67,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -14925,7 +15982,7 @@
       "price": 4905.0,
       "change": -21.0,
       "changePercent": -0.43,
-      "marketCapB": 1041.79,
+      "marketCapB": 1041.93,
       "per": 16.51,
       "pbr": 0.7,
       "dividendYield": 4.28,
@@ -14959,10 +16016,12 @@
         4928.0,
         4905.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 7.113,
       "advSharesM": 1.466,
-      "sharesOutM": 212.39,
-      "freeFloatPct": 96.2,
+      "sharesOutM": 212.42,
+      "freeFloatPct": 96.1,
       "netCashB": -581.27,
       "netCashPct": -55.8,
       "shortPct": 5.23,
@@ -14976,10 +16035,10 @@
       "marginShortM": 0.05,
       "marginRatio": 19.94,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.55,
-      "perZ": 0.3,
-      "roeZ": -0.77,
-      "valZ": -0.13,
+      "pbrZ": -0.53,
+      "perZ": 0.35,
+      "roeZ": -0.74,
+      "valZ": -0.09,
       "catalysts": [
         {
           "date": "2026-11-05",
@@ -14993,7 +16052,7 @@
       "recentCatalyst": false,
       "activistScore": 33,
       "activistSub": {
-        "value": 48,
+        "value": 47,
         "cash": 0,
         "prof": 45,
         "payout": 0,
@@ -15024,6 +16083,8 @@
       "belowBook": true,
       "perf1Y": -14.04,
       "sparkline": [],
+      "priceDate": null,
+      "splits": [],
       "advValueB": null,
       "advSharesM": null,
       "sharesOutM": 509.21,
@@ -15041,16 +16102,16 @@
       "marginShortM": null,
       "marginRatio": null,
       "marginAsOf": null,
-      "pbrZ": -0.74,
-      "perZ": 0.26,
-      "roeZ": -0.86,
-      "valZ": -0.24,
+      "pbrZ": -0.73,
+      "perZ": 0.31,
+      "roeZ": -0.84,
+      "valZ": -0.21,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
       "activistScore": 46,
       "activistSub": {
-        "value": 65,
+        "value": 64,
         "cash": 0,
         "prof": 59,
         "payout": 100,
@@ -15102,6 +16163,8 @@
         5246.0,
         5204.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.957,
       "advSharesM": 0.396,
       "sharesOutM": 71.64,
@@ -15119,10 +16182,10 @@
       "marginShortM": 0.03,
       "marginRatio": 5.15,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.49,
-      "perZ": 0.47,
-      "roeZ": -0.73,
-      "valZ": -0.01,
+      "pbrZ": -0.46,
+      "perZ": 0.53,
+      "roeZ": -0.69,
+      "valZ": 0.04,
       "catalysts": [
         {
           "date": "2026-11-06",
@@ -15141,7 +16204,7 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 35,
+      "activistScore": 34,
       "activistSub": {
         "value": 39,
         "cash": 20,
@@ -15162,7 +16225,7 @@
       "change": 12.0,
       "changePercent": 0.3,
       "marketCapB": 439.33,
-      "per": 11.66,
+      "per": 11.74,
       "pbr": 0.62,
       "dividendYield": 2.98,
       "roe": 5.64,
@@ -15195,6 +16258,8 @@
         4012.0,
         4022.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.169,
       "advSharesM": 0.299,
       "sharesOutM": 109.23,
@@ -15212,10 +16277,10 @@
       "marginShortM": 0.03,
       "marginRatio": 16.65,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.62,
-      "perZ": -0.29,
-      "roeZ": -0.67,
-      "valZ": -0.45,
+      "pbrZ": -0.6,
+      "perZ": -0.26,
+      "roeZ": -0.63,
+      "valZ": -0.43,
       "catalysts": [
         {
           "date": "2026-11-10",
@@ -15232,7 +16297,7 @@
         "value": 60,
         "cash": 0,
         "prof": 30,
-        "payout": 31,
+        "payout": 30,
         "float": 100
       },
       "activistCandidate": false
@@ -15281,6 +16346,8 @@
         1589.5,
         1574.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.837,
       "advSharesM": 1.189,
       "sharesOutM": 202.34,
@@ -15298,10 +16365,10 @@
       "marginShortM": 0.09,
       "marginRatio": 5.24,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.29,
-      "perZ": 0.32,
-      "roeZ": -0.54,
-      "valZ": 0.02,
+      "pbrZ": -0.24,
+      "perZ": 0.37,
+      "roeZ": -0.49,
+      "valZ": 0.07,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -15359,6 +16426,8 @@
         5278.0,
         5218.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.76,
       "advSharesM": 0.711,
       "sharesOutM": 163.07,
@@ -15376,10 +16445,10 @@
       "marginShortM": 0.06,
       "marginRatio": 7.93,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.17,
-      "perZ": 0.28,
-      "roeZ": -0.3,
-      "valZ": 0.23,
+      "pbrZ": 0.25,
+      "perZ": 0.33,
+      "roeZ": -0.24,
+      "valZ": 0.29,
       "catalysts": [
         {
           "date": "2026-12-01",
@@ -15404,7 +16473,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 20,
       "activistSub": {
         "value": 0,
@@ -15459,6 +16528,8 @@
         4886.0,
         4861.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.157,
       "advSharesM": 0.88,
       "sharesOutM": 281.58,
@@ -15476,10 +16547,10 @@
       "marginShortM": 0.02,
       "marginRatio": 20.15,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.25,
-      "perZ": 0.04,
-      "roeZ": -0.14,
-      "valZ": 0.14,
+      "pbrZ": 0.34,
+      "perZ": 0.07,
+      "roeZ": -0.06,
+      "valZ": 0.21,
       "catalysts": [
         {
           "date": "2026-11-20",
@@ -15559,6 +16630,8 @@
         2050.0,
         2077.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.794,
       "advSharesM": 1.42,
       "sharesOutM": 398.09,
@@ -15576,10 +16649,10 @@
       "marginShortM": 0.19,
       "marginRatio": 6.93,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.61,
-      "perZ": -0.35,
-      "roeZ": -0.64,
-      "valZ": -0.48,
+      "pbrZ": -0.59,
+      "perZ": -0.34,
+      "roeZ": -0.6,
+      "valZ": -0.46,
       "catalysts": [
         {
           "date": "2026-11-10",
@@ -15593,7 +16666,7 @@
       "recentCatalyst": false,
       "activistScore": 35,
       "activistSub": {
-        "value": 60,
+        "value": 59,
         "cash": 0,
         "prof": 26,
         "payout": 14,
@@ -15645,6 +16718,8 @@
         1953.0,
         1989.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 6.068,
       "advSharesM": 3.259,
       "sharesOutM": 636.12,
@@ -15662,16 +16737,16 @@
       "marginShortM": 0.86,
       "marginRatio": 3.09,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.73,
-      "perZ": -0.05,
-      "roeZ": -0.81,
-      "valZ": -0.39,
+      "pbrZ": -0.72,
+      "perZ": -0.02,
+      "roeZ": -0.78,
+      "valZ": -0.37,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
       "activistScore": 41,
       "activistSub": {
-        "value": 68,
+        "value": 67,
         "cash": 0,
         "prof": 52,
         "payout": 0,
@@ -15723,6 +16798,8 @@
         5861.0,
         5821.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.612,
       "advSharesM": 0.673,
       "sharesOutM": 73.62,
@@ -15776,7 +16853,7 @@
       "change": 3.0,
       "changePercent": 0.12,
       "marketCapB": 159.74,
-      "per": 7.29,
+      "per": 7.37,
       "pbr": 0.62,
       "dividendYield": 4.05,
       "roe": 9.25,
@@ -15809,6 +16886,8 @@
         2588.0,
         2590.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 0.515,
       "advSharesM": 0.207,
       "sharesOutM": 61.67,
@@ -15826,10 +16905,10 @@
       "marginShortM": 0.01,
       "marginRatio": 77.38,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.62,
+      "pbrZ": -0.6,
       "perZ": -0.83,
-      "roeZ": -0.38,
-      "valZ": -0.72,
+      "roeZ": -0.32,
+      "valZ": -0.71,
       "catalysts": [
         {
           "date": "2026-12-25",
@@ -15867,7 +16946,7 @@
         "value": 65,
         "cash": 0,
         "prof": 0,
-        "payout": 41,
+        "payout": 40,
         "float": 100
       },
       "activistCandidate": false
@@ -15916,6 +16995,8 @@
         619.0,
         640.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 0.277,
       "advSharesM": 0.482,
       "sharesOutM": 19.3,
@@ -15933,9 +17014,9 @@
       "marginShortM": 0.57,
       "marginRatio": 2.62,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.58,
-      "perZ": -1.35,
-      "roeZ": 3.42,
+      "pbrZ": -0.55,
+      "perZ": -1.39,
+      "roeZ": 3.76,
       "valZ": -0.97,
       "catalysts": [],
       "reformDisclosed": null,
@@ -15994,6 +17075,8 @@
         3969.0,
         3964.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.144,
       "advSharesM": 1.089,
       "sharesOutM": 130.66,
@@ -16011,10 +17094,10 @@
       "marginShortM": 0.04,
       "marginRatio": 81.36,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.62,
-      "perZ": -1.32,
-      "roeZ": 0.68,
-      "valZ": -0.97,
+      "pbrZ": -0.6,
+      "perZ": -1.35,
+      "roeZ": 0.82,
+      "valZ": -0.98,
       "catalysts": [
         {
           "date": "2026-11-11",
@@ -16028,7 +17111,7 @@
       "recentCatalyst": false,
       "activistScore": 43,
       "activistSub": {
-        "value": 70,
+        "value": 71,
         "cash": 0,
         "prof": 0,
         "payout": 81,
@@ -16080,6 +17163,8 @@
         8040.0,
         8105.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.861,
       "advSharesM": 0.637,
       "sharesOutM": 58.78,
@@ -16097,9 +17182,9 @@
       "marginShortM": 0.02,
       "marginRatio": 33.22,
       "marginAsOf": "2026-12-29",
-      "pbrZ": -0.31,
-      "perZ": -1.07,
-      "roeZ": 0.52,
+      "pbrZ": -0.27,
+      "perZ": -1.1,
+      "roeZ": 0.65,
       "valZ": -0.69,
       "catalysts": [
         {
@@ -16147,7 +17232,7 @@
       "change": -13.0,
       "changePercent": -0.62,
       "marketCapB": 1465.78,
-      "per": 11.74,
+      "per": 12.39,
       "pbr": 3.22,
       "dividendYield": 1.06,
       "roe": 28.45,
@@ -16180,6 +17265,8 @@
         2097.5,
         2083.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 82.047,
       "advSharesM": 39.456,
       "sharesOutM": 703.69,
@@ -16197,10 +17284,10 @@
       "marginShortM": 1.13,
       "marginRatio": 14.66,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 1.54,
-      "perZ": -0.28,
-      "roeZ": 1.18,
-      "valZ": 0.63,
+      "pbrZ": 1.73,
+      "perZ": -0.18,
+      "roeZ": 1.35,
+      "valZ": 0.78,
       "catalysts": [
         {
           "date": "2026-11-09",
@@ -16217,7 +17304,7 @@
         "value": 0,
         "cash": 0,
         "prof": 0,
-        "payout": 75,
+        "payout": 74,
         "float": 100
       },
       "activistCandidate": false
@@ -16266,6 +17353,8 @@
         1596.0,
         1589.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 27.281,
       "advSharesM": 18.109,
       "sharesOutM": 3120.28,
@@ -16283,10 +17372,10 @@
       "marginShortM": 0.55,
       "marginRatio": 19.68,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 0.3,
-      "perZ": 0.23,
-      "roeZ": 0.19,
-      "valZ": 0.27,
+      "pbrZ": 0.39,
+      "perZ": 0.28,
+      "roeZ": 0.29,
+      "valZ": 0.34,
       "catalysts": [
         {
           "date": "2026-10-30",
@@ -16319,7 +17408,7 @@
       "change": 29.5,
       "changePercent": 1.17,
       "marketCapB": 4229.1,
-      "per": 15.32,
+      "per": 15.64,
       "pbr": 6.1,
       "dividendYield": 2.42,
       "roe": 45.12,
@@ -16352,6 +17441,8 @@
         2522.0,
         2553.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 129.849,
       "advSharesM": 53.921,
       "sharesOutM": 1656.2,
@@ -16369,10 +17460,10 @@
       "marginShortM": 1.89,
       "marginRatio": 13.05,
       "marginAsOf": "2026-12-29",
-      "pbrZ": 3.94,
-      "perZ": 0.16,
-      "roeZ": 2.53,
-      "valZ": 2.05,
+      "pbrZ": 4.31,
+      "perZ": 0.24,
+      "roeZ": 2.8,
+      "valZ": 2.27,
       "catalysts": [
         {
           "date": "2026-11-30",
@@ -16396,7 +17487,7 @@
         "value": 0,
         "cash": 8,
         "prof": 0,
-        "payout": 26,
+        "payout": 24,
         "float": 100
       },
       "activistCandidate": false
@@ -16445,6 +17536,8 @@
         2881.0,
         2855.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 5.215,
       "advSharesM": 1.821,
       "sharesOutM": 524.59,
@@ -16545,6 +17638,8 @@
         3372.0,
         3355.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.206,
       "advSharesM": 0.372,
       "sharesOutM": 177.88,
@@ -16563,7 +17658,7 @@
       "marginRatio": 46.56,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.52,
-      "perZ": -0.34,
+      "perZ": -0.35,
       "roeZ": -0.58,
       "valZ": -0.43,
       "catalysts": [
@@ -16638,6 +17733,8 @@
         4200.0,
         4150.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.353,
       "advSharesM": 0.334,
       "sharesOutM": 58.17,
@@ -16716,6 +17813,8 @@
         2548.0,
         2547.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.432,
       "advSharesM": 1.405,
       "sharesOutM": 297.68,
@@ -16823,6 +17922,8 @@
         46660.0,
         46500.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 91.351,
       "advSharesM": 1.991,
       "sharesOutM": 108.51,
@@ -16841,9 +17942,9 @@
       "marginRatio": 4.77,
       "marginAsOf": "2026-12-29",
       "pbrZ": 1.83,
-      "perZ": 0.3,
+      "perZ": 0.31,
       "roeZ": 2.13,
-      "valZ": 1.06,
+      "valZ": 1.07,
       "catalysts": [],
       "reformDisclosed": null,
       "recentCatalyst": false,
@@ -16901,6 +18002,8 @@
         2299.0,
         2317.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.275,
       "advSharesM": 3.654,
       "sharesOutM": 2734.48,
@@ -16979,6 +18082,8 @@
         5730.0,
         5711.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.588,
       "advSharesM": 0.495,
       "sharesOutM": 118.31,
@@ -17072,6 +18177,8 @@
         3765.0,
         3707.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.649,
       "advSharesM": 2.382,
       "sharesOutM": 455.08,
@@ -17165,6 +18272,8 @@
         4676.0,
         4713.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.969,
       "advSharesM": 0.659,
       "sharesOutM": 245.72,
@@ -17183,9 +18292,9 @@
       "marginRatio": 1.95,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.52,
-      "perZ": -1.05,
+      "perZ": -1.04,
       "roeZ": -0.14,
-      "valZ": -0.79,
+      "valZ": -0.78,
       "catalysts": [
         {
           "date": "2026-12-04",
@@ -17272,6 +18381,8 @@
         5565.0,
         5621.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 0.833,
       "advSharesM": 0.153,
       "sharesOutM": 50.49,
@@ -17310,7 +18421,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 16,
       "activistSub": {
         "value": 6,
@@ -17332,7 +18443,7 @@
       "change": 79.0,
       "changePercent": 2.51,
       "marketCapB": 655.56,
-      "per": 240.07,
+      "per": 239.01,
       "pbr": 1.82,
       "dividendYield": 1.7,
       "roe": 0.66,
@@ -17365,6 +18476,8 @@
         3158.0,
         3229.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.49,
       "advSharesM": 0.77,
       "sharesOutM": 203.02,
@@ -17443,6 +18556,8 @@
         1115.0,
         1113.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.192,
       "advSharesM": 2.151,
       "sharesOutM": 489.32,
@@ -17496,7 +18611,7 @@
       "change": -2.1,
       "changePercent": -0.56,
       "marketCapB": 222.71,
-      "per": 14.67,
+      "per": 14.25,
       "pbr": 0.75,
       "dividendYield": 3.47,
       "roe": 5.74,
@@ -17529,6 +18644,8 @@
         378.0,
         374.6
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.229,
       "advSharesM": 3.53,
       "sharesOutM": 594.53,
@@ -17547,9 +18664,9 @@
       "marginRatio": 2.73,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.46,
-      "perZ": -0.24,
+      "perZ": -0.26,
       "roeZ": -0.88,
-      "valZ": -0.35,
+      "valZ": -0.36,
       "catalysts": [
         {
           "date": "2026-10-30",
@@ -17566,7 +18683,7 @@
         "value": 48,
         "cash": 0,
         "prof": 28,
-        "payout": 0,
+        "payout": 1,
         "float": 100
       },
       "activistCandidate": false
@@ -17615,6 +18732,8 @@
         2310.0,
         2328.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.564,
       "advSharesM": 1.192,
       "sharesOutM": 318.38,
@@ -17682,7 +18801,7 @@
       "change": -42.0,
       "changePercent": -1.09,
       "marketCapB": 1526.06,
-      "per": 12.57,
+      "per": 11.9,
       "pbr": 1.64,
       "dividendYield": 1.58,
       "roe": 13.97,
@@ -17715,6 +18834,8 @@
         3853.0,
         3800.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 18.113,
       "advSharesM": 5.558,
       "sharesOutM": 401.6,
@@ -17733,9 +18854,9 @@
       "marginRatio": 11.14,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.47,
-      "perZ": -1.01,
+      "perZ": -1.05,
       "roeZ": -0.05,
-      "valZ": -0.74,
+      "valZ": -0.76,
       "catalysts": [
         {
           "date": "2026-11-06",
@@ -17754,12 +18875,12 @@
       ],
       "reformDisclosed": null,
       "recentCatalyst": false,
-      "activistScore": 23,
+      "activistScore": 24,
       "activistSub": {
         "value": 15,
         "cash": 0,
         "prof": 0,
-        "payout": 60,
+        "payout": 62,
         "float": 100
       },
       "activistCandidate": false
@@ -17775,7 +18896,7 @@
       "change": -85.0,
       "changePercent": -0.66,
       "marketCapB": 1879.75,
-      "per": 16.68,
+      "per": 16.26,
       "pbr": 2.31,
       "dividendYield": 1.7,
       "roe": 14.69,
@@ -17808,6 +18929,8 @@
         12950.0,
         12870.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 7.696,
       "advSharesM": 0.65,
       "sharesOutM": 146.06,
@@ -17826,9 +18949,9 @@
       "marginRatio": 18.01,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.28,
-      "perZ": -0.66,
+      "perZ": -0.69,
       "roeZ": 0.01,
-      "valZ": -0.47,
+      "valZ": -0.48,
       "catalysts": [
         {
           "date": "2026-10-29",
@@ -17842,10 +18965,10 @@
       "recentCatalyst": false,
       "activistScore": 20,
       "activistSub": {
-        "value": 9,
+        "value": 10,
         "cash": 2,
         "prof": 0,
-        "payout": 43,
+        "payout": 45,
         "float": 100
       },
       "activistCandidate": false
@@ -17894,6 +19017,8 @@
         4536.0,
         4483.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 17.668,
       "advSharesM": 4.279,
       "sharesOutM": 259.44,
@@ -17972,6 +19097,8 @@
         1936.5,
         1910.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 9.273,
       "advSharesM": 5.118,
       "sharesOutM": 175.46,
@@ -18058,6 +19185,8 @@
         15395.0,
         16055.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 28.035,
       "advSharesM": 1.872,
       "sharesOutM": 146.98,
@@ -18136,6 +19265,8 @@
         5082.0,
         4981.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.818,
       "advSharesM": 0.971,
       "sharesOutM": 196.63,
@@ -18154,9 +19285,9 @@
       "marginRatio": 20.58,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.6,
-      "perZ": -0.56,
+      "perZ": -0.55,
       "roeZ": -0.71,
-      "valZ": -0.58,
+      "valZ": -0.57,
       "catalysts": [
         {
           "date": "2026-11-10",
@@ -18222,6 +19353,8 @@
         3000.0,
         2986.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.518,
       "advSharesM": 1.211,
       "sharesOutM": 314.24,
@@ -18240,7 +19373,7 @@
       "marginRatio": 1.66,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.62,
-      "perZ": -0.25,
+      "perZ": -0.24,
       "roeZ": -0.81,
       "valZ": -0.43,
       "catalysts": [
@@ -18322,6 +19455,8 @@
         3000.0,
         3023.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 27.344,
       "advSharesM": 9.125,
       "sharesOutM": 2335.1,
@@ -18340,9 +19475,9 @@
       "marginRatio": 8.28,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.55,
-      "perZ": -0.24,
+      "perZ": -0.23,
       "roeZ": -0.7,
-      "valZ": -0.4,
+      "valZ": -0.39,
       "catalysts": [
         {
           "date": "2026-10-30",
@@ -18408,6 +19543,8 @@
         477.0,
         465.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.636,
       "advSharesM": 3.653,
       "sharesOutM": 649.31,
@@ -18486,6 +19623,8 @@
         2496.5,
         2471.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.841,
       "advSharesM": 1.187,
       "sharesOutM": 128.3,
@@ -18572,6 +19711,8 @@
         2006.5,
         2016.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.423,
       "advSharesM": 1.244,
       "sharesOutM": 185.7,
@@ -18590,9 +19731,9 @@
       "marginRatio": 1.63,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.68,
-      "perZ": -0.07,
+      "perZ": -0.06,
       "roeZ": -0.92,
-      "valZ": -0.38,
+      "valZ": -0.37,
       "catalysts": [
         {
           "date": "2026-12-04",
@@ -18679,6 +19820,8 @@
         4579.0,
         4550.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.813,
       "advSharesM": 0.851,
       "sharesOutM": 248.71,
@@ -18757,6 +19900,8 @@
         2212.0,
         2245.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.176,
       "advSharesM": 0.994,
       "sharesOutM": 219.3,
@@ -18775,7 +19920,7 @@
       "marginRatio": 2.07,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.34,
-      "perZ": -0.48,
+      "perZ": -0.47,
       "roeZ": -0.25,
       "valZ": -0.41,
       "catalysts": [
@@ -18843,6 +19988,8 @@
         3249.0,
         3239.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.613,
       "advSharesM": 2.812,
       "sharesOutM": 386.07,
@@ -18928,6 +20075,8 @@
         7656.0,
         7694.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 126.347,
       "advSharesM": 16.767,
       "sharesOutM": 133.13,
@@ -19014,6 +20163,8 @@
         4099.0,
         4084.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 5.148,
       "advSharesM": 1.392,
       "sharesOutM": 100.93,
@@ -19114,6 +20265,8 @@
         1609.5,
         1609.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 5.541,
       "advSharesM": 3.563,
       "sharesOutM": 1101.16,
@@ -19214,6 +20367,8 @@
         2242.0,
         2264.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.863,
       "advSharesM": 2.288,
       "sharesOutM": 671.99,
@@ -19232,7 +20387,7 @@
       "marginRatio": 6.33,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.45,
-      "perZ": -0.7,
+      "perZ": -0.69,
       "roeZ": -0.15,
       "valZ": -0.57,
       "catalysts": [
@@ -19266,7 +20421,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 21,
       "activistSub": {
         "value": 32,
@@ -19321,6 +20476,8 @@
         309.5,
         310.7
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.882,
       "advSharesM": 9.956,
       "sharesOutM": 1338.84,
@@ -19339,9 +20496,9 @@
       "marginRatio": 9.12,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.67,
-      "perZ": 0.72,
+      "perZ": 0.7,
       "roeZ": -0.96,
-      "valZ": 0.02,
+      "valZ": 0.01,
       "catalysts": [
         {
           "date": "2026-11-06",
@@ -19407,6 +20564,8 @@
         1736.5,
         1700.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.732,
       "advSharesM": 1.688,
       "sharesOutM": 329.47,
@@ -19459,7 +20618,7 @@
       "change": -285.0,
       "changePercent": -1.14,
       "marketCapB": 8196.28,
-      "per": 29.56,
+      "per": 29.17,
       "pbr": 8.14,
       "dividendYield": 1.33,
       "roe": 27.73,
@@ -19492,6 +20651,8 @@
         25075.0,
         24800.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 17.659,
       "advSharesM": 0.707,
       "sharesOutM": 330.5,
@@ -19510,9 +20671,9 @@
       "marginRatio": 5.03,
       "marginAsOf": "2026-12-29",
       "pbrZ": 1.34,
-      "perZ": 0.41,
+      "perZ": 0.38,
       "roeZ": 1.14,
-      "valZ": 0.88,
+      "valZ": 0.86,
       "catalysts": [
         {
           "date": "2026-12-01",
@@ -19530,13 +20691,13 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 17,
       "activistSub": {
         "value": 0,
         "cash": 16,
         "prof": 0,
-        "payout": 21,
+        "payout": 22,
         "float": 100
       },
       "activistCandidate": false
@@ -19585,6 +20746,8 @@
         1955.0,
         1952.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.384,
       "advSharesM": 1.229,
       "sharesOutM": 244.0,
@@ -19603,7 +20766,7 @@
       "marginRatio": 9.64,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.49,
-      "perZ": -1.14,
+      "perZ": -1.13,
       "roeZ": 0.02,
       "valZ": -0.81,
       "catalysts": [
@@ -19671,6 +20834,8 @@
         2049.5,
         2063.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 6.324,
       "advSharesM": 3.274,
       "sharesOutM": 554.69,
@@ -19689,7 +20854,7 @@
       "marginRatio": 21.4,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.43,
-      "perZ": -0.06,
+      "perZ": -0.05,
       "roeZ": -0.86,
       "valZ": -0.24,
       "catalysts": [
@@ -19738,7 +20903,7 @@
       "change": 7.5,
       "changePercent": 0.28,
       "marketCapB": 1135.44,
-      "per": 12.76,
+      "per": 12.59,
       "pbr": 0.91,
       "dividendYield": 1.64,
       "roe": 7.47,
@@ -19771,6 +20936,8 @@
         2685.0,
         2691.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.14,
       "advSharesM": 1.582,
       "sharesOutM": 421.94,
@@ -19789,9 +20956,9 @@
       "marginRatio": 8.23,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.41,
-      "perZ": -0.3,
+      "perZ": -0.31,
       "roeZ": -0.64,
-      "valZ": -0.35,
+      "valZ": -0.36,
       "catalysts": [
         {
           "date": "2026-12-15",
@@ -19829,7 +20996,7 @@
         "value": 36,
         "cash": 13,
         "prof": 7,
-        "payout": 58,
+        "payout": 59,
         "float": 100
       },
       "activistCandidate": false
@@ -19878,6 +21045,8 @@
         1347.5,
         1335.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.28,
       "advSharesM": 1.709,
       "sharesOutM": 439.9,
@@ -19956,6 +21125,8 @@
         1982.5,
         2038.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.689,
       "advSharesM": 1.84,
       "sharesOutM": 293.02,
@@ -20041,6 +21212,8 @@
         2970.0,
         2988.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.201,
       "advSharesM": 0.768,
       "sharesOutM": 174.03,
@@ -20059,7 +21232,7 @@
       "marginRatio": 11.28,
       "marginAsOf": "2026-12-29",
       "pbrZ": 0.06,
-      "perZ": -0.05,
+      "perZ": -0.06,
       "roeZ": -0.02,
       "valZ": 0.0,
       "catalysts": [
@@ -20100,7 +21273,7 @@
         }
       ],
       "reformDisclosed": null,
-      "recentCatalyst": true,
+      "recentCatalyst": false,
       "activistScore": 10,
       "activistSub": {
         "value": 0,
@@ -20155,6 +21328,8 @@
         4966.0,
         4959.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.771,
       "advSharesM": 0.794,
       "sharesOutM": 144.46,
@@ -20208,7 +21383,7 @@
       "change": 3.5,
       "changePercent": 0.12,
       "marketCapB": 388.81,
-      "per": 12.56,
+      "per": 12.54,
       "pbr": 0.77,
       "dividendYield": 3.46,
       "roe": 6.65,
@@ -20241,6 +21416,8 @@
         2812.5,
         2807.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.599,
       "advSharesM": 0.931,
       "sharesOutM": 138.49,
@@ -20319,6 +21496,8 @@
         1652.0,
         1652.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 14.864,
       "advSharesM": 9.075,
       "sharesOutM": 2738.65,
@@ -20426,6 +21605,8 @@
         2369.0,
         2356.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.91,
       "advSharesM": 2.112,
       "sharesOutM": 682.52,
@@ -20540,6 +21721,8 @@
         6696.0,
         6680.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 4.942,
       "advSharesM": 0.775,
       "sharesOutM": 189.0,
@@ -20626,6 +21809,8 @@
         154.8,
         154.1
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 8.052,
       "advSharesM": 55.571,
       "sharesOutM": 6708.49,
@@ -20712,6 +21897,8 @@
         4822.0,
         4862.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 5.604,
       "advSharesM": 1.191,
       "sharesOutM": 476.46,
@@ -20790,6 +21977,8 @@
         2885.5,
         2905.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.36,
       "advSharesM": 0.476,
       "sharesOutM": 195.55,
@@ -20808,7 +21997,7 @@
       "marginRatio": 34.94,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.42,
-      "perZ": -0.42,
+      "perZ": -0.43,
       "roeZ": -0.26,
       "valZ": -0.42,
       "catalysts": [],
@@ -20835,7 +22024,7 @@
       "change": 7.0,
       "changePercent": 0.38,
       "marketCapB": 615.58,
-      "per": 15.34,
+      "per": 15.4,
       "pbr": 1.21,
       "dividendYield": 3.28,
       "roe": 8.18,
@@ -20868,6 +22057,8 @@
         1819.5,
         1826.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.982,
       "advSharesM": 1.115,
       "sharesOutM": 337.03,
@@ -20968,6 +22159,8 @@
         736.3,
         740.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.66,
       "advSharesM": 2.274,
       "sharesOutM": 579.05,
@@ -21035,7 +22228,7 @@
       "change": 13.0,
       "changePercent": 0.84,
       "marketCapB": 753.26,
-      "per": 15.28,
+      "per": 15.2,
       "pbr": 1.32,
       "dividendYield": 1.79,
       "roe": 8.99,
@@ -21068,6 +22261,8 @@
         1550.5,
         1562.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.411,
       "advSharesM": 1.537,
       "sharesOutM": 482.24,
@@ -21086,9 +22281,9 @@
       "marginRatio": 2.47,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.28,
-      "perZ": -0.22,
+      "perZ": -0.23,
       "roeZ": -0.44,
-      "valZ": -0.25,
+      "valZ": -0.26,
       "catalysts": [
         {
           "date": "2026-11-27",
@@ -21119,7 +22314,7 @@
         "value": 5,
         "cash": 0,
         "prof": 0,
-        "payout": 45,
+        "payout": 46,
         "float": 100
       },
       "activistCandidate": false
@@ -21168,6 +22363,8 @@
         2355.5,
         2380.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.385,
       "advSharesM": 1.019,
       "sharesOutM": 316.71,
@@ -21186,7 +22383,7 @@
       "marginRatio": 0.59,
       "marginAsOf": "2026-12-29",
       "pbrZ": -0.27,
-      "perZ": 2.37,
+      "perZ": 2.38,
       "roeZ": -1.46,
       "valZ": 1.05,
       "catalysts": [
@@ -21221,7 +22418,7 @@
       "change": -12.0,
       "changePercent": -0.21,
       "marketCapB": 1341.24,
-      "per": 35.35,
+      "per": 35.24,
       "pbr": 1.68,
       "dividendYield": 1.74,
       "roe": 5.1,
@@ -21254,6 +22451,8 @@
         5771.0,
         5752.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.626,
       "advSharesM": 0.632,
       "sharesOutM": 233.18,
@@ -21368,6 +22567,8 @@
         1338.5,
         1346.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.217,
       "advSharesM": 0.928,
       "sharesOutM": 337.4,
@@ -21408,13 +22609,6 @@
           "date": "2026-10-30",
           "type": "buyback",
           "title": "自己株式の取得状況及び取得終了並びに自己株式の消却に関するお知らせ",
-          "filer": null,
-          "source": "tdnet"
-        },
-        {
-          "date": "2026-10-02",
-          "type": "buyback",
-          "title": "自己株式の取得状況に関するお知らせ",
           "filer": null,
           "source": "tdnet"
         }
@@ -21475,6 +22669,8 @@
         2093.0,
         2112.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 3.74,
       "advSharesM": 1.939,
       "sharesOutM": 283.52,
@@ -21561,6 +22757,8 @@
         1191.5,
         1194.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 1.81,
       "advSharesM": 1.593,
       "sharesOutM": 358.63,
@@ -21667,6 +22865,8 @@
         1104.0,
         1109.5
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 0.598,
       "advSharesM": 0.565,
       "sharesOutM": 208.96,
@@ -21753,6 +22953,8 @@
         1305.5,
         1316.0
       ],
+      "priceDate": "2026-12-30",
+      "splits": [],
       "advValueB": 2.48,
       "advSharesM": 1.978,
       "sharesOutM": 500.41,
@@ -21804,16 +23006,16 @@
       "count": 63
     },
     {
+      "sector": "Materials",
+      "changePercent": 0.32,
+      "avgPbr": 1.29,
+      "count": 37
+    },
+    {
       "sector": "Technology",
       "changePercent": -0.09,
       "avgPbr": 3.32,
       "count": 36
-    },
-    {
-      "sector": "Materials",
-      "changePercent": 0.37,
-      "avgPbr": 1.36,
-      "count": 31
     },
     {
       "sector": "Financials",
@@ -21834,15 +23036,15 @@
       "count": 17
     },
     {
+      "sector": "Healthcare",
+      "changePercent": 0.6,
+      "avgPbr": 2.41,
+      "count": 14
+    },
+    {
       "sector": "Communication",
       "changePercent": 1.53,
       "avgPbr": 3.35,
-      "count": 13
-    },
-    {
-      "sector": "Healthcare",
-      "changePercent": 0.65,
-      "avgPbr": 2.38,
       "count": 13
     },
     {
@@ -21865,73 +23067,73 @@
     }
   ],
   "marketSummary": {
-    "advancers": 166,
-    "decliners": 68,
-    "unchanged": 4,
-    "belowBookCount": 61,
-    "avgPer": 21.81,
-    "avgPbr": 2.16,
-    "avgDiv": 2.46,
-    "totalListings": 238
+    "advancers": 169,
+    "decliners": 71,
+    "unchanged": 5,
+    "belowBookCount": 65,
+    "avgPer": 21.62,
+    "avgPbr": 2.13,
+    "avgDiv": 2.47,
+    "totalListings": 245
   },
   "headlines": [
     {
-      "title": "Cuba Strike, Japanese Yen, And Butterfly Effect On S&P 500 (DJI)",
-      "publisher": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd0xwR1FjdEgtVEt6UncyZXdJcEc2OE9LOTFWRmRtcDhQbm1abGQ0dXkyc3RLR2J1YnROckp5S0FYVHpkdjdJYlY0el9IYURFRUhQN18xVjkySFNiMkdCaW1iMS1MNEpPUnJ1ZTNKbVFoZTNCcTVFUGFkRmpzb3ptSl9vT1poeE5OTUxRMFQtVGdMZDhvSDFLNklhYUdEdHQxendZ?oc=5",
-      "publishedTs": 1798723076
-    },
-    {
-      "title": "Japanese Yen treads water as traders weigh Fed outlook, intervention risks",
-      "publisher": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYUhPVDlMUjNsTzhOWFJFWTl5RGR2TjdEQkpJTF83R2czTEx2TFFNWk9jTkJMNUg5amFzMjZSRXR3anhGRGdFaGZzWmRDd1hlUEhMSHRhZnpnSFJ0TGhma0IwVnZwZFdLOWFrMzJJbUVueC1TUmx5NkpRRUhfTlpsdlk4Y3VYcEFwTjZQeWNtUWZjRUNWNmJvRlQ4QWhsMHEtMDMxYTEtYkZZZGlKNU15Ti1nbmVPMVU?oc=5",
-      "publishedTs": 1798717839
-    },
-    {
-      "title": "Euro rises as Japanese Yen weakens as ECB, BoJ paths diverge",
-      "publisher": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXBpdnVudC1CLUZJVjVvQUI2SUdtYkl0RjNNQW1VOE5JZ1RVS25kMXpyRk1hdDFGTUc0NlU1TlRLcGpZUVZyei1pNjVNeTNRei0zZFZibWd2cFpZdEp5emp5OGs5ZjY0dGR1X0ZhS2ZqSGFMN3VQTGdKNUFadU9SZmt6eW0zanJKcFhld1lzenR3NHFRRDBSdWg5ck44aUtJS3BWTU1Pdw?oc=5",
-      "publishedTs": 1798713286
-    },
-    {
-      "title": "Toho tops tech stocks with a little help from anime hits and Godzilla",
-      "publisher": "The Japan Times",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeVI2SHdKajJzdDh4VC1HVjdOcmxkOHowVVpVcUVHVlpUdEZYQmJwVlBBWUp3eGFnMXJja1IwMmhiSkJNdHFRNFYzM3A1Q0t6aGhGWHE3YzRtNVZVXzgtTzZvSHBlNGZOLWV6cU12alRUejdldU5XelFjMEdlMGNyNHRGNWtqcmM?oc=5",
-      "publishedTs": 1798709520
-    },
-    {
-      "title": "Why 2026 disappointed mainland China, Hong Kong investors – and what lies ahead",
-      "publisher": "South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVHBCQ1BHWnFidHdkMnJvZnFfWXNkcnREcDJQeEtROE1MUmswOVBwZEVtWHI0bXFUSXAyX2lyOUFSZlpHLV9kMEkyZ0NvRFFCZTRkWFl1bmFUazdnUV94ODctV0MtWWFPSHY4ZEp0c0JUOTBZNVAxc3owNnc4N3UxaDRCN3VMdFNHc01VSndmYzFUUERzbWs3UkN1MTRMNWczdThBU3VfV19qZ3pKQXlWZERaUWlDZjRPR1NvNjFQRmFPS1ZZaGtuVjIxNmFzX2YyT1g4cU52eU9WYlVCaVpZetIB4AFBVV95cUxQVTQwc0ExWk5scTVNOFBxMVRYM3lMLWU4bWNiR21NcmxQZ0F6U1RqOVk1QUJwWU1teGxyLUR1TDdOWTQtT1JzbXZSYW1RTHM0QVA0SVhCcEFsSW1oV0NXWXdkSUd3Skc3RG5NMjBwUjh6WXdFMkNfVU1oUDBiZWxFOG9HUXg0eTJIbE5kSEpjNW9sWFFSQzdBcDFCSGswUzJpUjR3WUdxc1V5SVBuSjhtUjRnUWZSczRtbjU4V0RaVG5SQ3Vqc25uSXBOTm9SRXVXYnAwYnpPbjhXVTh5eWdNYQ?oc=5",
-      "publishedTs": 1798707611
-    },
-    {
-      "title": "Stocks dip, dollar stands tall as AI worries loom over 2027",
-      "publisher": "WTVB",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFkwMWt0eDFKajZrY09TWVRUbFlZdkVpTngzVm5SUTVPRGpQUF95TkZteTdQX1dvVl83Y2Y5a20wVnlkSW5rY0J1QTJ2OFgwdGFZTVRzWEdkNngydXpwX0NjVWluR1lJdUxMOXowcnJJZjdXTW1Oam9UeXZub2d2UFpQM1VBeTlNdThKZ1Q3d3AzQjA?oc=5",
-      "publishedTs": 1798697937
-    },
-    {
-      "title": "Japan job experience game app developer seeks growth in Southeast Asia",
+      "title": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
       "publisher": "Nikkei Asia",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2g2VHZ3LThPRVBYQTJScENlUUgwU205SjNoYWlSdWQ3Vzh2c09CalF6YXJKQVRLbUpKMjVVM0pIXzZXNk9VR0JmZk1TVTlPeWJIbjFiUDYtVVpmaXQwQVFRLS1nZE1ZM1BOa0FqR28xR25QWnVyY1JfTXlxNkFTSDZaMnJqQ0hzRm0tQ2VNdk01UjFYbU9aVHpSelpZY1kzMTJCTzY4Rm5LZ3RxVmNVaXBTSQ?oc=5",
-      "publishedTs": 1798696320
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWN3VEVZUE1xQmFDZGRkaWRoZWJIV24xbFh0elhqRzFoRGwwT3Y4RnJPbWh1MjR2SmxHbWE4VlV1dUFsd0hFU0JDRXducUZMOC1tcDdNZUlWWnhLbl9HalNlLVM3UjNIMXlNVW1RclkwdVJaZ0t3elBFbjFEbzFQR01zUFl4UGMwdV9jNmZmQ2x5TFh3M3hWVnFOLVpoSDRaaTQwckRhdmt5QlFWSEt2MkR0ckpqWFB5TWNjdS1XVQ?oc=5",
+      "publishedTs": 1798795920
+    },
+    {
+      "title": "Markets are closed in Asia, set to reopen next week for the new year",
+      "publisher": "InformNNY.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXZKZnlBUTJoZkZfemEtN04yWnRPczRVZjJ1UkQxa2ZJZDQ2WEowck1WN1FGQmhMNzRfRDBtV3drTkgyWU91Q3pkTTMwY2FIYl91eEo5QzJ0VGMzeGhIaWw3Ymc5X1N5T3A5a1ByeW4yNE9FWkdmNWZQa2l0UkxLSGNRTmQ0Z1hhd1F0R1gxSHhVTWstNTAtWGZqSVRzckc4b3dvLTQ2U01GRDUtZ2hDU9IBtgFBVV95cUxOVWVJMHIyemtUZ2N2WlZnT0lhQjZKY3hYY2VaVU5jSTVtZXFNNEF2RFZiZXA2MHlmeml5b0FvTDlpRTFxaFRNRnQxTTZiUVAxR1g4dHRyRE1pU2Vka3RHMzJ1YVJxQjN2a0c3dG5VMS0xejFsSFVKbzRqODk2ajQzQ0I1Q1lUbU8wMkx6U2FnTWtuTW1BM2RCNkdEZHotcXRjdXk4R3NNTHlnY3lmUGNuZmM4aFRkUQ?oc=5",
+      "publishedTs": 1798791081
+    },
+    {
+      "title": "Japan opens door to robotaxis, but can they save aging communities?",
+      "publisher": "Nikkei Asia",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeW9NbHJ6OXl5UU1qYWNqX3ZpdV9zbzB5aHMzd245VkJBLVNFWjdMS3QwV0pQVWt2a0VCYnBDNjhIQ0YtRkUyTHlPM0FHblRYVUdZSWJEOEZrWWhKSWFuendnLU5fNzl1ZUlKdFpQaW5zYzk3aExJbmdLZE1fOHJzUUtwbFlqYjUyRXVtNk94bV9hRXR0MFZUOGZMaWJ2ZjlSYktfaTlKX2ZsZGU5bVlN?oc=5",
+      "publishedTs": 1798775160
+    },
+    {
+      "title": "10 Nikkei 225 Stocks to Watch in 2027 After a Record Year-End Close: Kioxia, SoftBank, Toyota and More",
+      "publisher": "International Business Times Australia",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kYnhSVnNZdG1peDhyN0xuX2k3cmYtV1pVdVM2Smo3U1hmOGp3bkVHdWVtdXNLWW4tNGNjQy1pOXRwbWt6RE0wWHh1TlJ4am1sNkNRNU1YZjB3aF93SWE1M2ZESDNxZXJTOUV6d1BybUNtQ28?oc=5",
+      "publishedTs": 1798772754
+    },
+    {
+      "title": "Why Japan’s yen could stage a comeback in 2027 – despite a hawkish Fed",
+      "publisher": "South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjJHR3F0VFBLZ2ljNkhlV3B3Q0xyTVl1bVBjWnRsbFI2clZYdHpBSWRHTW9CSFhGa1dmQ3hyeDI4a1lnZmVqUzBPakNub3kwLTBqLXg5bHpoVXdIYVpMaTJYU3gxRHlmLUl1VzJ5clF2ZU1mN0pLaTNrVF9maUpqYVFsb1dqTHJiTFdLcHNqaDk4eS0zSlA0ME5OSnFCQms0Z0lIdThJREF6cU5fZFdfMVZudWFQRndkaHRsNVJqZ9IBvwFBVV95cUxOX3ZHU08xdktMZE5GNmd4YnlwcnY5ck41U2lldTg1VTFteThVaFY0VFYwSUM0YTZ6a0lxX0VBeFdKMGV0VXlSME4tY2FheVIwYkJhVEpqS0xGTkRKWFJFUFZXUUpJWHhGaGQweFVsd19XRzZZMXBrN3d4UXlJazdSRXlQVTFIR2pfT19JWTFMb3RiYTF1ZjJhNVA0TnJ3NXZlMFRFTDMzUGZ6cFhHWkdXUG9RUm4zbktSX3l0MVVTcw?oc=5",
+      "publishedTs": 1798758015
+    },
+    {
+      "title": "Nikkei likely to struggle to replicate AI-led rally in coming year",
+      "publisher": "Japan Today",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmd4M2JYVV9EYkI4ZHctNHhVSkhtT0FZMHNucVlMMTlyaTJkRHFTelEycXBJcGR0RUJ0cnpSNmpOV3JseGtxNGZNZXRQSENGeHpMUmJQSEozWXNULWZNVTN2akJCOHF3WHJwRWxpbGt3X1loeHJfQUhidDNwQktibDBGdjhIVjRRZHRmODJSUzNGZm5kbWJqd0NOYnhjdnRPNk9BVGZyTjRLZzVHZmdfLUhwVQ?oc=5",
+      "publishedTs": 1798749480
+    },
+    {
+      "title": "After 2.8 Billion Yen at Japan Box Office, 'Apothecary Diaries' Film Heads to US",
+      "publisher": "Animation World Network",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzBtUkowajUtSnRYZExfZWdYdDd6V1doRlV2anRsR1lmRkJkWU1TUzdZcFRhM18tM09yRDY2ZTRfeWo1SmpnbUEyUzkyMUtuU1ptSldQemlWRzVOV0p1dlAyS0ZNRjJBS3hmcHhvMlhpWWZyQk9EYXI0aE1qSzYyQld0aTN6SUZpTVEzeGlqaWRZWlNhdm9RLXZFMA?oc=5",
+      "publishedTs": 1798745974
     }
   ],
   "marketTone": null,
   "shortData": {
     "ok": true,
     "asOf": "2026-12-29",
-    "coveredStocks": 131
+    "coveredStocks": 133
   },
   "marginData": {
-    "ok": true,
-    "asOf": "2026-12-29",
-    "coveredStocks": 237
+    "ok": false,
+    "asOf": null,
+    "coveredStocks": 0
   },
   "catalystData": {
-    "edinet": false,
-    "tdnet": false,
+    "edinet": true,
+    "tdnet": true,
     "reform": false
   }
 }
